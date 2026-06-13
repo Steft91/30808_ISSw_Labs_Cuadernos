@@ -1,0 +1,531 @@
+\documentclass[journal]{IEEEtran}
+
+%%\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{tikz}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{ref.bib}
+
+\usepackage{hyperref}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+\begin{titlepage}
+    \centering
+    \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 5\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Certificados digitales en Linux con OpenSSL\par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\clearpage
+\onecolumn
+
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+\tableofcontents
+\clearpage
+
+\listoffigures
+\clearpage
+
+\twocolumn
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% --- INICIO DEL CONTENIDO DEL TRABAJO ---
+
+\section{Introducción}
+
+Los certificados digitales son elementos fundamentales dentro de la seguridad informática, ya que permiten asociar una identidad con una clave pública mediante mecanismos criptográficos. Estos certificados forman parte de la Infraestructura de Clave Pública, conocida como PKI, y son utilizados en comunicaciones seguras, autenticación de servidores, firmas digitales y validación de identidad.
+
+En esta práctica de laboratorio se trabajó con certificados digitales en Kali Linux utilizando OpenSSL. Primero, se generó una clave privada, luego se creó una solicitud de firma de certificado o CSR y posteriormente se emitió un certificado autofirmado. Este procedimiento permitió comprender la relación entre la clave privada, la clave pública, la identidad digital y el certificado X.509.
+
+Además, se aplicaron mecanismos de criptografía simétrica y asimétrica para cifrar información, y se realizaron pruebas de firma digital para verificar integridad, autenticidad y no repudio. Finalmente, se comprobó que cualquier modificación sobre un archivo firmado invalida la verificación de la firma.
+
+\subsection{Objetivo}
+
+Aplicar certificados digitales, criptografía simétrica, criptografía asimétrica y firmas digitales mediante OpenSSL en Kali Linux, comprendiendo su relación con la Infraestructura de Clave Pública y la protección de información.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender los componentes fundamentales de una Infraestructura de Clave Pública.
+    \item Generar una clave privada utilizando OpenSSL en Kali Linux.
+    \item Crear una solicitud de firma de certificado o CSR.
+    \item Emitir un certificado digital autofirmado.
+    \item Inspeccionar los componentes de un certificado X.509.
+    \item Aplicar cifrado asimétrico utilizando claves asociadas al certificado.
+    \item Aplicar cifrado simétrico mediante AES con OpenSSL.
+    \item Generar y verificar firmas digitales sobre archivos.
+    \item Comprobar el fallo de verificación cuando un archivo firmado es modificado.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtual controlado con Linux. Aunque la guía menciona varias máquinas virtuales, el desarrollo principal se puede realizar en Kali Linux utilizando OpenSSL como herramienta central de trabajo.
+
+\begin{itemize}
+    \item \textbf{Kali Linux:} máquina principal utilizada para generar claves, crear CSR, emitir certificados autofirmados, cifrar archivos y verificar firmas digitales.
+    
+    \item \textbf{OpenSSL:} herramienta utilizada para gestionar claves privadas, solicitudes CSR, certificados X.509, cifrado, descifrado y firmas digitales.
+    
+    \item \textbf{Clave privada:} archivo sensible utilizado para firmar certificados, descifrar información y generar firmas digitales.
+    
+    \item \textbf{Certificado digital:} archivo X.509 utilizado para representar la identidad asociada a una clave pública.
+    
+    \item \textbf{Archivos de prueba:} documentos utilizados para aplicar cifrado simétrico, cifrado asimétrico y firma digital.
+\end{itemize}
+
+El uso de este entorno permitió simular un flujo básico de PKI: generación de clave privada, creación de CSR, emisión de certificado autofirmado, inspección del certificado, cifrado de información y verificación de firmas digitales.
+
+
+\section{Marco Teórico}
+
+\subsection{Criptografía y protección de la información}
+
+La criptografía permite proteger información mediante técnicas que transforman los datos originales en información no legible para usuarios no autorizados. En el contexto de certificados digitales, esta protección se relaciona con la autenticidad, confidencialidad, integridad y no repudio.
+
+Según \textcite{paredes2006criptografia}, ``la criptografía se ocupa de transformar mensajes para ocultar su significado''. Esto significa que su finalidad principal es evitar que terceros no autorizados comprendan o alteren la información protegida.
+
+En esta práctica, la criptografía se aplicó mediante OpenSSL para generar claves, certificados, cifrar información y verificar firmas digitales dentro de un entorno Linux controlado.
+
+\subsection{Infraestructura de Clave Pública}
+
+La Infraestructura de Clave Pública, conocida como PKI, es un modelo de seguridad que permite gestionar claves públicas, claves privadas, certificados digitales y autoridades de certificación. Su finalidad es establecer confianza entre usuarios, servidores o sistemas mediante certificados que vinculan una identidad con una clave pública.
+
+Según \textcite{nash2001pki}, ``PKI permite implementar y administrar seguridad electrónica''. Esto significa que una PKI no solo depende de algoritmos criptográficos, sino también de procesos para emitir, validar y administrar certificados.
+
+En el laboratorio se simuló una PKI básica mediante OpenSSL. Para ello, se generó una clave privada, se creó una solicitud de firma de certificado y se emitió un certificado digital autofirmado.
+
+% Imagen sugerida: esquema de PKI con clave privada, CSR, certificado y clave pública.
+% Archivo sugerido: img/esquema_pki.png
+
+\subsection{Certificado digital}
+
+Un certificado digital es un documento electrónico que vincula una identidad con una clave pública. Este archivo permite comprobar que una clave pública pertenece a una entidad específica, como un servidor, usuario o sistema.
+
+Según \textcite{castillo2015certificados}, ``los certificados digitales permiten garantizar integridad, autenticidad y no repudio''. Esto significa que su uso no se limita a identificar una entidad, sino que también ayuda a verificar que la información no fue alterada y que proviene de un emisor reconocido.
+
+En la práctica, el certificado generado fue de tipo X.509 y se almacenó en el archivo \texttt{server\_certificate.crt}. Este certificado fue creado a partir de una CSR y firmado con la clave privada generada previamente.
+
+\subsection{Claves públicas y privadas}
+
+Los certificados digitales se basan en criptografía asimétrica, donde se utiliza un par de claves: una pública y una privada. La clave pública puede compartirse con otros usuarios, mientras que la clave privada debe permanecer protegida.
+
+Según \textcite{mendoza2008cifrado}, ``el cifrado asimétrico utiliza una clave pública y una clave privada''. Esto significa que ambas claves cumplen funciones diferentes, pero están relacionadas matemáticamente.
+
+En esta práctica, la clave privada se utilizó para firmar el certificado y generar firmas digitales. Por otro lado, la clave pública se utilizó para verificar firmas y aplicar cifrado asimétrico en el mensaje de prueba.
+
+\subsection{Solicitud de Firma de Certificado}
+
+La Solicitud de Firma de Certificado, conocida como CSR, es un archivo que contiene información de identidad y la clave pública asociada a una entidad. Este archivo se envía normalmente a una autoridad certificadora para que emita un certificado digital.
+
+Según \textcite{chen2025csr}, ``una CSR transporta información necesaria para solicitar un certificado''. Esto significa que la CSR funciona como un paso intermedio entre la generación de claves y la emisión del certificado.
+
+En el laboratorio, la CSR se generó con el comando \texttt{openssl req -new}, utilizando la clave privada \texttt{server\_private.key}. Posteriormente, esta solicitud fue usada para crear un certificado autofirmado.
+
+\subsection{Certificados autofirmados}
+
+Un certificado autofirmado es aquel que es firmado por la misma entidad que lo genera, sin intervención de una autoridad certificadora externa. Este tipo de certificado resulta útil en laboratorios, pruebas internas o entornos controlados, aunque no ofrece el mismo nivel de confianza que un certificado emitido por una CA reconocida.
+
+Según \textcite{esteban2014openssl}, ``OpenSSL permite crear y administrar certificados de seguridad''. Esto se relaciona directamente con la práctica, ya que OpenSSL fue la herramienta utilizada para generar el certificado autofirmado.
+
+En esta práctica, el certificado fue firmado con la clave privada local mediante el comando \texttt{openssl x509 -req}. Esta acción permitió simular el proceso de emisión de un certificado dentro de una PKI básica.
+
+\subsection{Certificados X.509}
+
+X.509 es un estándar utilizado para representar certificados digitales. Un certificado X.509 contiene campos como el propietario, la entidad emisora, la clave pública, el período de validez, la huella digital y la firma digital.
+
+Según \textcite{esteban2014openssl}, ``los certificados contienen información de identidad y claves públicas''. Esto significa que un certificado digital permite verificar a quién pertenece una clave pública y bajo qué condiciones es válida.
+
+En el laboratorio, el certificado X.509 se inspeccionó mediante comandos de OpenSSL, permitiendo revisar campos como \texttt{Subject}, \texttt{Issuer}, la clave pública y la huella digital SHA-256.
+
+% Imagen sugerida: esquema de campos principales de un certificado X.509.
+% Archivo sugerido: img/certificado_x509.png
+
+\subsection{OpenSSL}
+
+OpenSSL es una herramienta ampliamente utilizada en sistemas Linux para aplicar operaciones criptográficas. Permite generar claves, crear CSR, emitir certificados, cifrar información, descifrar archivos y generar firmas digitales.
+
+Según \textcite{esteban2014openssl}, ``OpenSSL facilita la creación y administración de certificados''. Esto significa que puede utilizarse como una herramienta práctica para simular y comprender los componentes de una PKI.
+
+En esta práctica, OpenSSL se utilizó en todas las fases: generación de clave privada, creación de CSR, emisión de certificado autofirmado, inspección del certificado, cifrado simétrico, cifrado asimétrico y verificación de firmas digitales.
+
+\subsection{Criptografía simétrica y asimétrica en PKI}
+
+La criptografía simétrica utiliza la misma clave para cifrar y descifrar, mientras que la criptografía asimétrica emplea un par de claves pública y privada. En entornos PKI, ambas técnicas suelen complementarse.
+
+Según \textcite{mendoza2008cifrado}, ``la criptografía simétrica y asimétrica tienen usos complementarios''. Esto significa que la simétrica suele ser eficiente para cifrar datos, mientras que la asimétrica permite proteger claves, autenticar identidades y verificar firmas.
+
+En esta práctica, el cifrado simétrico se aplicó mediante AES-256-CBC para proteger un archivo con una contraseña. El cifrado asimétrico se aplicó mediante una clave pública extraída del proceso PKI.
+
+\subsection{Firma digital}
+
+La firma digital permite garantizar integridad, autenticidad y no repudio. Para generarla, se calcula un resumen del archivo y se firma con la clave privada del emisor. Luego, la verificación se realiza con la clave pública o certificado correspondiente.
+
+Según \textcite{cuno2015firma}, ``la firma digital permite identificar al autor de un documento''. Esto significa que, además de detectar alteraciones, permite relacionar el documento firmado con el poseedor de la clave privada.
+
+Según \textcite{castillo2015certificados}, ``las firmas digitales garantizan integridad, autenticidad y no repudio''. En el laboratorio, esto se comprobó al firmar el archivo \texttt{code\_release.txt} y verificar que la firma fallaba cuando el archivo era modificado.
+
+% Imagen sugerida: documento -> hash SHA-256 -> firma con clave privada -> verificación con certificado.
+% Archivo sugerido: img/esquema_firma_digital.png
+
+\subsection{Integridad, autenticidad y no repudio}
+
+La integridad asegura que el contenido no fue modificado. La autenticidad permite comprobar quién generó o firmó la información. El no repudio evita que el firmante niegue posteriormente su participación en la emisión del documento.
+
+Según \textcite{sanjuan2012criptografia}, ``la criptografía busca proteger la información frente a accesos o modificaciones no autorizadas''. Esto se relaciona con el objetivo de la práctica, ya que los certificados y firmas digitales permiten detectar alteraciones y validar la identidad del emisor.
+
+En la fase final del laboratorio, se modificó el archivo firmado para verificar el comportamiento del sistema. Como resultado, la validación de la firma falló, demostrando que cualquier alteración rompe la integridad del documento.
+
+\subsection{Seguridad de claves y factorización}
+
+La protección de la clave privada es un aspecto crítico dentro de una PKI. Si esta clave se expone, un atacante podría firmar documentos, descifrar información o hacerse pasar por la entidad legítima.
+
+Según \textcite{cipriano2008factorizacion}, ``la recuperación de factores primos puede comprometer claves criptográficas''. Esto muestra que la seguridad de los sistemas basados en claves depende tanto de la protección de archivos sensibles como de la fortaleza matemática de los algoritmos utilizados.
+
+En consecuencia, los certificados digitales deben gestionarse junto con buenas prácticas de seguridad, como proteger claves privadas, usar longitudes de clave adecuadas y verificar la validez de los certificados antes de confiar en ellos.
+
+\section{Desarrollo}
+
+\subsection{Fase I: Creación y gestión de certificados digitales}
+
+En esta fase se generó una clave privada, una solicitud de firma de certificado y un certificado digital autofirmado utilizando OpenSSL en Kali Linux. Este procedimiento permitió simular los componentes básicos de una Infraestructura de Clave Pública.
+
+\subsubsection{Generación de la clave privada}
+
+Primero, se generó una clave privada RSA de 2048 bits mediante el siguiente comando:
+
+\begin{verbatim}
+openssl genrsa -out server_private.key 2048
+\end{verbatim}
+
+Posteriormente, se verificó la creación del archivo y se visualizaron sus primeras líneas.
+
+\begin{verbatim}
+ls -l server_private.key
+head server_private.key
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_clave_privada.png}
+    \caption{Generación y verificación de la clave privada RSA en Kali Linux.}
+    \label{fig:cert_clave_privada}
+\end{figure}
+
+\subsubsection{Generación de la solicitud CSR}
+
+Después, se generó una Solicitud de Firma de Certificado o CSR utilizando la clave privada creada previamente.
+
+\begin{verbatim}
+openssl req -new -key server_private.key 
+-out server.csr
+\end{verbatim}
+
+Durante este proceso se ingresaron los datos de identidad solicitados por OpenSSL, como país, organización, unidad organizacional y nombre común. Luego, se inspeccionó la CSR generada con el siguiente comando:
+
+\begin{verbatim}
+openssl req -in server.csr -text -noout
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_csr.png}
+    \caption{Generación e inspección de la solicitud de firma de certificado.}
+    \label{fig:cert_csr}
+\end{figure}
+
+\subsubsection{Creación del certificado autofirmado}
+
+A partir de la CSR se generó un certificado digital autofirmado válido por 365 días. Para ello, se utilizó la clave privada local como clave de firma.
+
+\begin{verbatim}
+openssl x509 -req -days 365 -in 
+server.csr -signkey server_private.key 
+-out server_certificate.crt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_autofirmado.png}
+    \caption{Creación del certificado digital autofirmado mediante OpenSSL.}
+    \label{fig:cert_autofirmado}
+\end{figure}
+
+\subsubsection{Inspección del certificado}
+
+Una vez creado el certificado, se inspeccionó su contenido para revisar los campos principales, como el propietario, emisor, período de validez, clave pública y firma digital.
+
+\begin{verbatim}
+openssl x509 -in server_certificate.crt 
+-text -noout
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_inspeccion.png}
+    \caption{Inspección del certificado X.509 generado en Kali Linux.}
+    \label{fig:cert_inspeccion}
+\end{figure}
+
+También se generó la huella digital SHA-256 del certificado:
+
+\begin{verbatim}
+openssl x509 -fingerprint -sha256 
+-noout -in server_certificate.crt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_fingerprint.png}
+    \caption{Obtención de la huella digital SHA-256 del certificado.}
+    \label{fig:cert_fingerprint}
+\end{figure}
+
+\subsection{Fase II: Aplicación de criptografía simétrica y asimétrica}
+
+En esta fase se aplicaron mecanismos de cifrado asimétrico y simétrico utilizando claves y archivos generados durante la práctica. El objetivo fue diferenciar el uso de RSA y AES dentro de un entorno PKI.
+
+\subsubsection{Cifrado asimétrico}
+
+Primero, se creó un mensaje de prueba para aplicar cifrado asimétrico.
+
+\begin{verbatim}
+echo "Mensaje Asimetrico" > 
+asymmetric_message.txt
+cat asymmetric_message.txt
+\end{verbatim}
+
+Después, se extrajo la clave pública desde la clave privada generada previamente.
+
+\begin{verbatim}
+openssl rsa -in server_private.key 
+-pubout -out server_public.key
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_mensaje_asimetrico.png}
+    \caption{Creación del mensaje asimétrico y extracción de la clave pública.}
+    \label{fig:cert_mensaje_asimetrico}
+\end{figure}
+
+Luego, el mensaje fue cifrado utilizando la clave pública.
+
+\begin{verbatim}
+openssl pkeyutl -encrypt -pubin -inkey 
+server_public.key -in asymmetric_message.txt 
+-out asymmetric_message.enc
+\end{verbatim}
+
+El archivo cifrado fue revisado mediante \texttt{hexdump}, evidenciando que su contenido no era legible directamente.
+
+\begin{verbatim}
+hexdump -C asymmetric_message.enc
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_cifrado_asimetrico.png}
+    \caption{Cifrado asimétrico del mensaje mediante la clave pública.}
+    \label{fig:cert_cifrado_asimetrico}
+\end{figure}
+
+\subsubsection{Cifrado simétrico}
+
+Para el cifrado simétrico se creó un archivo con una credencial de prueba.
+
+\begin{verbatim}
+echo "Credencial Secreta: 1A2b3C4d" > confidential.txt
+cat confidential.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_mensaje_simetrico.png}
+    \caption{Creación del archivo utilizado para cifrado simétrico.}
+    \label{fig:cert_mensaje_simetrico}
+\end{figure}
+
+El archivo fue cifrado mediante AES-256-CBC utilizando OpenSSL.
+
+\begin{verbatim}
+openssl enc -aes-256-cbc -salt -in confidential.txt 
+-out confidential.enc
+\end{verbatim}
+
+Posteriormente, se aplicó el proceso de descifrado utilizando la misma contraseña empleada durante el cifrado.
+
+\begin{verbatim}
+openssl enc -d -aes-256-cbc -in confidential.enc 
+-out decrypted.txt
+cat decrypted.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cert_cifrado_descifrado_aes.png}
+    \caption{Cifrado y descifrado simétrico del archivo mediante AES-256-CBC.}
+    \label{fig:cert_cifrado_descifrado_aes}
+\end{figure}
+
+La prueba permitió comprobar que AES utiliza la misma contraseña para cifrar y descifrar, a diferencia del cifrado asimétrico, que emplea claves diferentes.
+
+\subsection{Fase III: Generación y verificación de firmas digitales}
+
+En esta fase se generó una firma digital sobre un archivo y luego se verificó su validez. Posteriormente, se modificó el archivo para comprobar que cualquier cambio invalida la firma.
+
+\subsubsection{Generación de la firma digital}
+
+Primero, se creó el documento de prueba que sería firmado.
+
+\begin{verbatim}
+echo "Version 1.0.0: Codigo Auditado y Aprobado" > 
+code_release.txt
+cat code_release.txt
+\end{verbatim}
+
+Luego, se generó la firma digital utilizando SHA-256 y la clave privada.
+
+\begin{verbatim}
+openssl dgst -sha256 -sign server_private.key 
+-out code_release.sig code_release.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/firma_documento.png}
+    \caption{Generación de la firma digital del archivo code\_release.txt.}
+    \label{fig:firma_documento}
+\end{figure}
+
+\subsubsection{Verificación de la firma}
+
+Para verificar la firma, primero se extrajo la clave pública desde el certificado digital generado.
+
+\begin{verbatim}
+openssl x509 -in server_certificate.crt -pubkey 
+-noout > cert_public.key
+\end{verbatim}
+
+Después, se validó la firma mediante la clave pública.
+
+\begin{verbatim}
+openssl dgst -sha256 -verify cert_public.key 
+-signature code_release.sig code_release.txt
+\end{verbatim}
+
+El resultado esperado fue \texttt{Verified OK}, lo que indica que el documento no fue modificado y que la firma corresponde a la clave privada asociada.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/verificacion_firma_exitosa.png}
+    \caption{Verificación exitosa de la firma digital mediante la clave pública del certificado.}
+    \label{fig:verificacion_firma_exitosa}
+\end{figure}
+
+\subsubsection{Prueba de integridad}
+
+Finalmente, se modificó el archivo firmado para comprobar si la firma seguía siendo válida.
+
+\begin{verbatim}
+echo "Version 1.0.1: Codigo modificado" > 
+code_release.txt
+cat code_release.txt
+\end{verbatim}
+
+Luego se ejecutó nuevamente la verificación:
+
+\begin{verbatim}
+openssl dgst -sha256 -verify cert_public.key 
+-signature code_release.sig code_release.txt
+\end{verbatim}
+
+El resultado fue \texttt{Verification failure}, demostrando que la firma deja de ser válida cuando el contenido del archivo cambia.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/verificacion_firma_fallida.png}
+    \caption{Fallo de verificación después de modificar el archivo firmado.}
+    \label{fig:verificacion_firma_fallida}
+\end{figure}
+
+Esta prueba permitió comprobar que la firma digital garantiza la integridad del documento, ya que cualquier alteración posterior puede ser detectada durante el proceso de verificación.
+
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender el funcionamiento básico de una Infraestructura de Clave Pública, ya que se generó una clave privada, una solicitud de firma de certificado y un certificado digital autofirmado mediante OpenSSL.
+
+    \item La generación del certificado digital permitió evidenciar la relación entre la clave privada, la clave pública, la identidad del propietario y el certificado X.509 resultante.
+
+    \item La inspección del certificado permitió identificar campos importantes como el propietario, el emisor, el período de validez, la clave pública y la huella digital SHA-256.
+
+    \item El certificado autofirmado permitió simular el funcionamiento de una PKI en un entorno controlado, aunque en escenarios reales se recomienda utilizar certificados emitidos por una Autoridad Certificadora confiable.
+
+    \item La aplicación de cifrado asimétrico permitió comprobar que un mensaje puede cifrarse con una clave pública y protegerse para que solo pueda ser recuperado mediante la clave privada correspondiente.
+
+    \item El cifrado simétrico con AES-256-CBC demostró que este tipo de criptografía es eficiente para proteger archivos mediante una contraseña compartida, aunque requiere una adecuada gestión de la clave utilizada.
+
+    \item La comparación entre cifrado simétrico y asimétrico permitió reconocer que ambos cumplen funciones complementarias dentro de la seguridad informática: AES es útil para cifrar datos y RSA o las claves públicas son útiles para autenticación, intercambio seguro y protección de claves.
+
+    \item La generación de una firma digital mediante SHA-256 y la clave privada permitió garantizar la autenticidad e integridad del archivo firmado.
+
+    \item La verificación exitosa de la firma confirmó que el documento no había sido alterado y que la firma correspondía a la clave privada asociada al certificado.
+
+    \item La modificación del archivo firmado produjo un fallo de verificación, demostrando que las firmas digitales permiten detectar cambios no autorizados en el contenido.
+
+    \item En general, el laboratorio permitió relacionar certificados digitales, cifrado, claves públicas, claves privadas y firmas digitales como mecanismos fundamentales para proteger la información en entornos Linux.
+\end{itemize}
+
+\section{Bibliografía}
+\printbibliography
+\end{document}

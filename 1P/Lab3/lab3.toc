@@ -1,0 +1,21 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Reconocimiento pasivo}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}OSINT en ciberseguridad}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}Registros DNS}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Enumeración de subdominios}{1}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Herramientas de reconocimiento}{2}{subsection.3.5}%
+\contentsline {subsection}{\numberline {\mbox {III-F}}Relación con la triada CIA}{2}{subsection.3.6}%
+\contentsline {section}{\numberline {IV}Desarrollo}{2}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Ejercicio 1: Análisis de DNS y registrantes}{2}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Ejercicio 2: Enumeración de subdominios y análisis del dominio}{3}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Visualización mediante DNSDumpster}{4}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Análisis mediante Whois Domain Tools}{4}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Ejercicio 3: Tabla de análisis del dominio}{4}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Ejercicio 4: Verificación pasiva de brechas públicas}{5}{subsection.4.6}%
+\contentsline {section}{\numberline {V}Conclusiones}{5}{section.5}%
+\contentsline {section}{\numberline {VI}Recomendaciones}{5}{section.6}%
+\contentsline {section}{\numberline {VII}Bibliografía}{5}{section.7}%

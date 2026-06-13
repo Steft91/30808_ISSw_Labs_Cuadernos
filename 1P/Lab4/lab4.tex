@@ -1,0 +1,419 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 4\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Reconocimiento pasivo y activo en redes Linux con nmap y enum4linux. \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808 \\
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación:\today \par}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+El reconocimiento de redes constituye una de las etapas iniciales dentro de la seguridad informática y el Ethical Hacking, ya que permite identificar hosts activos, puertos abiertos, servicios expuestos y posibles vectores de ataque presentes en una infraestructura. Estas actividades pueden realizarse mediante técnicas pasivas o activas, dependiendo del nivel de interacción con el sistema objetivo.
+
+En el reconocimiento pasivo se recopila información sin establecer una interacción directa con los servicios internos del objetivo, mientras que el reconocimiento activo implica escaneo y enumeración mediante herramientas especializadas. Este proceso permite comprender la superficie de ataque de una red y detectar configuraciones inseguras o exposición innecesaria de servicios.
+
+Durante esta práctica se utilizaron herramientas como \texttt{nmap} y \texttt{enum4linux} para analizar hosts autorizados dentro de un entorno virtual controlado. También se empleó el host público \texttt{scanme.nmap.org}, proporcionado oficialmente por el proyecto Nmap para fines educativos y pruebas seguras.
+
+La práctica se desarrolló respetando principios éticos y legales, evitando cualquier interacción no autorizada con sistemas externos y utilizando únicamente objetivos permitidos dentro del laboratorio.
+
+\subsection{Objetivo}
+
+Aplicar técnicas de reconocimiento pasivo y activo utilizando herramientas de análisis de red para identificar hosts, servicios, puertos y recursos compartidos en entornos Linux controlados.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Diferenciar entre reconocimiento pasivo y reconocimiento activo.
+    
+    \item Utilizar \texttt{nmap} para identificar hosts activos, puertos abiertos y servicios de red.
+    
+    \item Analizar el host público autorizado \texttt{scanme.nmap.org}.
+    
+    \item Utilizar \texttt{enum4linux} para enumerar información SMB en un entorno Linux controlado.
+    
+    \item Identificar posibles riesgos asociados a la exposición de servicios y recursos compartidos.
+    
+    \item Relacionar los hallazgos obtenidos con principios de seguridad informática.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló utilizando un entorno virtualizado mediante VirtualBox o VMware, empleando máquinas virtuales Linux conectadas mediante red NAT en un entorno controlado.
+
+\begin{itemize}
+    \item \textbf{Máquina principal:} Ubuntu Desktop 24.04.5 LTS, utilizada para reconocimiento y análisis local.
+    
+    \item \textbf{Máquina de apoyo:} Kali Linux 2026.3, utilizada para pruebas y herramientas de seguridad.
+    
+    \item \textbf{Objetivo público autorizado:} \texttt{scanme.nmap.org}
+    
+    \item \textbf{Herramientas utilizadas:}
+    \begin{itemize}
+        \item \texttt{nmap}
+        \item \texttt{enum4linux}
+        \item \texttt{smbclient}
+        \item \texttt{dig}
+        \item \texttt{host}
+        \item \texttt{who}
+        \item \texttt{w}
+    \end{itemize}
+    
+    \item \textbf{Red:} configuración NAT en VirtualBox.
+\end{itemize}
+
+\section{Marco Teórico}
+
+\subsection{Reconocimiento en seguridad informática}
+
+El reconocimiento es una etapa inicial dentro de las evaluaciones de seguridad y consiste en recopilar información sobre sistemas, redes y servicios disponibles. Según \textcite{stallings2018network}, ``la seguridad de red implica proteger datos durante su transmisión y prevenir accesos no autorizados''.
+
+Durante esta fase es posible identificar hosts activos, puertos abiertos, servicios de red y configuraciones expuestas que podrían representar riesgos de seguridad.
+
+\subsection{Reconocimiento pasivo y activo}
+
+El reconocimiento pasivo recopila información sin interactuar directamente con los servicios internos del objetivo, mientras que el reconocimiento activo implica comunicación directa mediante escaneo y enumeración.
+
+De acuerdo con \textcite{bishop2018computer}, las técnicas de reconocimiento permiten comprender el comportamiento y exposición de un sistema antes de realizar evaluaciones más profundas.
+
+El reconocimiento activo proporciona información más precisa, aunque puede ser detectado por sistemas de monitoreo o defensa de red.
+
+\subsection{Nmap}
+
+Nmap (\textit{Network Mapper}) es una herramienta ampliamente utilizada para descubrimiento de hosts y auditoría de seguridad. Permite identificar puertos abiertos, servicios activos, versiones y sistemas operativos mediante análisis de red.
+
+Según \textcite{lyon2009nmap}, ``Nmap utiliza paquetes IP sin procesar para determinar hosts disponibles, servicios y sistemas operativos''.
+
+Entre las funciones principales de Nmap se encuentran:
+
+\begin{itemize}
+    \item Descubrimiento de hosts
+    \item Escaneo de puertos
+    \item Detección de servicios
+    \item Identificación de versiones
+    \item Detección de sistema operativo
+\end{itemize}
+
+\subsection{Enumeración SMB}
+
+SMB (\textit{Server Message Block}) es un protocolo utilizado para compartir archivos, impresoras y recursos dentro de redes locales. Herramientas como \texttt{enum4linux} permiten enumerar información relacionada con usuarios, grupos y recursos compartidos expuestos mediante SMB.
+
+Según \textcite{skoudis2006counterhack}, la enumeración de servicios representa una etapa crítica para comprender la superficie de ataque de un sistema.
+
+La exposición inadecuada de SMB puede revelar:
+
+\begin{itemize}
+    \item Usuarios del sistema
+    \item Recursos compartidos
+    \item Políticas de contraseñas
+    \item Información del dominio o grupo de trabajo
+\end{itemize}
+
+\subsection{scanme.nmap.org}
+
+El host \texttt{scanme.nmap.org} es un objetivo público proporcionado oficialmente por el proyecto Nmap para prácticas educativas y pruebas autorizadas.
+
+Según \textcite{lyon2009nmap}, este servidor permite a estudiantes y profesionales realizar escaneos legítimos sin afectar sistemas no autorizados.
+
+Su utilización facilita la práctica segura de:
+\begin{itemize}
+    \item Escaneo de puertos
+    \item Identificación de servicios
+    \item Detección de versiones
+    \item Reconocimiento activo
+\end{itemize}
+
+\subsection{Relación con la triada CIA}
+
+La información obtenida durante procesos de reconocimiento puede relacionarse con distintos principios de seguridad:
+
+\begin{itemize}
+    \item \textbf{Confidencialidad:} exposición de servicios, usuarios o recursos internos.
+    
+    \item \textbf{Integridad:} posible uso de información para modificar sistemas o configuraciones.
+    
+    \item \textbf{Disponibilidad:} identificación de servicios críticos que podrían convertirse en objetivos de ataque.
+\end{itemize}
+
+Por ello, el reconocimiento constituye una fase fundamental tanto para auditorías defensivas como para análisis de seguridad ofensiva.
+
+\section{Desarrollo}
+
+\subsection{Ejercicio 1: Reconocimiento pasivo de red local}
+
+Inicialmente se realizó un reconocimiento básico de la red local utilizando Nmap en modo de descubrimiento de hosts. Este procedimiento permitió identificar dispositivos activos dentro del entorno virtual sin realizar un escaneo profundo de puertos.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -sn 192.168.56.0/24
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapsn.png}
+    \caption{Reconocimiento pasivo de hosts activos mediante Nmap}
+\end{figure}
+
+
+El reconocimiento mediante \texttt{-sn} permitió detectar equipos conectados sin realizar enumeración de servicios o puertos, reduciendo el nivel de interacción directa con los sistemas.
+
+\subsection{Ejercicio 2: Reconocimiento activo sobre scanme.nmap.org}
+
+Posteriormente se realizó un escaneo activo sobre el host público autorizado \texttt{scanme.nmap.org}.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap scanme.nmap.org
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapscanme.png}
+    \caption{Escaneo básico de puertos sobre scanme.nmap.org}
+\end{figure}
+
+El análisis permitió identificar distintos puertos abiertos y servicios activos expuestos públicamente por el objetivo.
+
+Posteriormente se ejecutó un escaneo extendido utilizando detección de servicios y versiones.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -sV scanme.nmap.org
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapscanSV.png}
+    \caption{Detección de servicios y versiones mediante Nmap}
+\end{figure}
+
+Durante el escaneo se identificaron servicios asociados a HTTP, SSH y otros protocolos de red disponibles en el servidor analizado.
+
+La opción \texttt{-sV} permitió detectar versiones aproximadas de los servicios expuestos, proporcionando información adicional sobre la infraestructura del objetivo.
+
+\subsection{Ejercicio 3: Detección de sistema operativo}
+
+A continuación se realizó detección remota del sistema operativo del objetivo utilizando las capacidades de fingerprinting de Nmap.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -O scanme.nmap.org
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapscanOS.png}
+    \caption{Detección remota de sistema operativo mediante Nmap}
+\end{figure}
+
+Nmap realizó un análisis de respuestas de red para estimar el sistema operativo ejecutado por el host remoto.
+
+La detección obtenida corresponde únicamente a una aproximación basada en patrones de respuesta TCP/IP, por lo que la precisión puede variar dependiendo de filtros de red, firewalls o configuraciones del servidor.
+
+\subsection{Ejercicio 4: Enumeración SMB en entorno local}
+
+Finalmente se realizó enumeración SMB utilizando la herramienta \texttt{enum4linux} sobre un entorno local controlado.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+enum4linux -a 192.168.56.20
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/enum.png}
+    \caption{Enumeración SMB mediante enum4linux}
+\end{figure}
+
+Durante la enumeración se obtuvo información relacionada con:
+
+\begin{itemize}
+    \item Usuarios del sistema
+    \item Nombre del equipo
+    \item Recursos compartidos
+    \item Información SMB y NetBIOS
+    \item Configuración de grupos o dominio
+\end{itemize}
+
+Posteriormente se realizó verificación de recursos compartidos utilizando \texttt{smbclient}.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+smbclient -L //192.168.56.20 -N
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/smbclient.png}
+    \caption{Enumeración de recursos compartidos mediante smbclient}
+\end{figure}
+
+Durante la prueba con smbclient no fue posible establecer conexión con el servicio SMB del host objetivo, obteniéndose un mensaje de rechazo de conexión. Esto indica que el servicio SMB no se encontraba habilitado o accesible en el sistema Ubuntu analizado.
+
+La ausencia de servicios SMB expuestos reduce la posibilidad de enumeración remota de recursos compartidos y representa una configuración más segura dentro del entorno local.
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+who
+w
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/whoyw.png}
+    \caption{Usuarios y sesiones activas en el sistema Linux}
+\end{figure}
+
+El análisis realizado permitió evidenciar cómo los servicios SMB pueden exponer información sensible cuando no están correctamente configurados o restringidos.
+
+\subsection{Análisis de resultados}
+
+\begin{table}[H]
+\centering
+\caption{Resultados obtenidos durante el reconocimiento de red}
+\begin{tabular}{|p{3cm}|p{5cm}|}
+\hline
+\textbf{Elemento identificado} & \textbf{Resultado obtenido} \\ \hline
+
+Rango de red analizado & 192.168.200.0/24 \\ \hline
+
+Hosts activos detectados & 192.168.200.1, 192.168.200.2 y 192.168.200.50 \\ \hline
+
+Host público analizado & scanme.nmap.org (45.33.32.156) \\ \hline
+
+Puertos abiertos identificados & 22/tcp (SSH), 80/tcp (HTTP), 1720/tcp, 2000/tcp, 9929/tcp y 31337/tcp \\ \hline
+
+Puertos filtrados & 135/tcp, 139/tcp, 445/tcp, 646/tcp y 3389/tcp \\ \hline
+
+Servicios detectados & OpenSSH 6.6.1p1 Ubuntu, Apache httpd 2.4.7 y Nping echo \\ \hline
+
+Sistema operativo estimado & Linux (detección realizada mediante fingerprinting de Nmap) \\ \hline
+
+Distancia de red & 1 salto de red \\ \hline
+
+Información SMB obtenida & enum4linux identificó información básica del host y usuarios comunes del sistema \\ \hline
+
+Workgroup o dominio & No fue posible identificar un dominio o grupo de trabajo SMB \\ \hline
+
+Recursos SMB compartidos & smbclient no logró establecer conexión con el host objetivo \\ \hline
+
+Sesiones activas Linux & Usuario activo identificado: vboxuser \\ \hline
+
+Nivel de exposición observado & El host público presentó múltiples servicios accesibles y puertos expuestos públicamente \\ \hline
+
+\end{tabular}
+\end{table}
+
+El reconocimiento realizado permitió identificar hosts activos, servicios expuestos y configuraciones de red visibles desde herramientas de análisis de seguridad. Nmap facilitó la detección de puertos abiertos y versiones de servicios, mientras que enum4linux permitió obtener información básica relacionada con SMB en el entorno local.
+
+Aunque algunas conexiones SMB fueron rechazadas, el análisis evidenció cómo distintos servicios de red pueden revelar información útil durante fases iniciales de reconocimiento y enumeración.
+
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item El reconocimiento de red permitió identificar hosts activos dentro del entorno virtual mediante el uso de \texttt{nmap -sn}.
+
+    \item El escaneo realizado sobre \texttt{scanme.nmap.org} permitió observar puertos abiertos, puertos filtrados y servicios expuestos de forma controlada.
+
+    \item La opción \texttt{-sV} de Nmap permitió obtener información más detallada sobre los servicios activos, como OpenSSH y Apache HTTP.
+
+    \item La detección de sistema operativo mediante \texttt{nmap -O} mostró que este tipo de análisis es aproximado y puede variar según la configuración del servidor o filtros de red.
+
+    \item La enumeración con \texttt{enum4linux} evidenció que SMB puede revelar información básica del sistema, aunque en este caso no se identificaron recursos compartidos accesibles.
+
+    \item La práctica permitió comprender la diferencia entre reconocimiento pasivo y activo, así como la importancia de realizar estas pruebas únicamente en entornos autorizados.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Realizar escaneos únicamente sobre redes propias, entornos de laboratorio u objetivos autorizados, evitando cualquier análisis sobre sistemas de terceros sin permiso.
+
+    \item Mantener cerrados o filtrados los puertos que no sean necesarios para reducir la superficie de ataque.
+
+    \item Revisar periódicamente los servicios expuestos y sus versiones para evitar el uso de software desactualizado.
+
+    \item Configurar adecuadamente servicios SMB para evitar la exposición de usuarios, grupos o recursos compartidos.
+
+    \item Usar herramientas como Nmap y enum4linux con fines defensivos, documentando los hallazgos y aplicando medidas de mitigación.
+
+    \item Complementar el análisis técnico con una evaluación de riesgos basada en confidencialidad, integridad y disponibilidad.
+\end{itemize}
+\section{Bibliografía}
+
+\printbibliography
+
+\end{document}

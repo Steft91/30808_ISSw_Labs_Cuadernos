@@ -1,0 +1,321 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{google2026site}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=43305e4222823404a0a5976aeea2124a}{%
+           family={{Google Search Central}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{fullhash}{43305e4222823404a0a5976aeea2124a}
+      \strng{fullhashraw}{43305e4222823404a0a5976aeea2124a}
+      \strng{bibnamehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authorbibnamehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authornamehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authorfullhash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authorfullhashraw}{43305e4222823404a0a5976aeea2124a}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{How to Use the Site Search Operator}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site
+      \endverb
+      \verb{url}
+      \verb https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site
+      \endverb
+    \endentry
+    \entry{google2026search}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d96306c362f59b76c466049e8d315562}{%
+           family={{Google Search Help}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d96306c362f59b76c466049e8d315562}
+      \strng{fullhash}{d96306c362f59b76c466049e8d315562}
+      \strng{fullhashraw}{d96306c362f59b76c466049e8d315562}
+      \strng{bibnamehash}{d96306c362f59b76c466049e8d315562}
+      \strng{authorbibnamehash}{d96306c362f59b76c466049e8d315562}
+      \strng{authornamehash}{d96306c362f59b76c466049e8d315562}
+      \strng{authorfullhash}{d96306c362f59b76c466049e8d315562}
+      \strng{authorfullhashraw}{d96306c362f59b76c466049e8d315562}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Refine Google searches}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://support.google.com/websearch/answer/2466433
+      \endverb
+      \verb{url}
+      \verb https://support.google.com/websearch/answer/2466433
+      \endverb
+    \endentry
+    \entry{owasp2026wstg}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b0d7a4bf1a0878d4e92cdd7461e48710}{%
+           family={{OWASP Foundation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{bibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorbibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authornamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Web Security Testing Guide}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://owasp.org/www-project-web-security-testing-guide/
+      \endverb
+      \verb{url}
+      \verb https://owasp.org/www-project-web-security-testing-guide/
+      \endverb
+    \endentry
+    \entry{nist2008testing}{report}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffbf3d2da7973bafe66533b2afd05546}{%
+           family={Souppaya},
+           familyi={S\bibinitperiod},
+           given={Murugiah},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bfca12c4b2ee6dc23317175ba6adfb13}{%
+           family={Cody},
+           familyi={C\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dcd0ff078f088ae18dc4ce37d978718}{%
+           family={Orebaugh},
+           familyi={O\bibinitperiod},
+           given={Angela},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{fullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{fullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \strng{bibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorbibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authornamehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{authorfullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorfullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{NIST Special Publication 800-115}
+      \field{title}{Technical Guide to Information Security Testing and Assessment}
+      \field{type}{techreport}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{google2026site}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=43305e4222823404a0a5976aeea2124a}{%
+           family={{Google Search Central}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{fullhash}{43305e4222823404a0a5976aeea2124a}
+      \strng{fullhashraw}{43305e4222823404a0a5976aeea2124a}
+      \strng{bibnamehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authorbibnamehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authornamehash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authorfullhash}{43305e4222823404a0a5976aeea2124a}
+      \strng{authorfullhashraw}{43305e4222823404a0a5976aeea2124a}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{How to Use the Site Search Operator}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site
+      \endverb
+      \verb{url}
+      \verb https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site
+      \endverb
+    \endentry
+    \entry{google2026search}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d96306c362f59b76c466049e8d315562}{%
+           family={{Google Search Help}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d96306c362f59b76c466049e8d315562}
+      \strng{fullhash}{d96306c362f59b76c466049e8d315562}
+      \strng{fullhashraw}{d96306c362f59b76c466049e8d315562}
+      \strng{bibnamehash}{d96306c362f59b76c466049e8d315562}
+      \strng{authorbibnamehash}{d96306c362f59b76c466049e8d315562}
+      \strng{authornamehash}{d96306c362f59b76c466049e8d315562}
+      \strng{authorfullhash}{d96306c362f59b76c466049e8d315562}
+      \strng{authorfullhashraw}{d96306c362f59b76c466049e8d315562}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Refine Google searches}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://support.google.com/websearch/answer/2466433
+      \endverb
+      \verb{url}
+      \verb https://support.google.com/websearch/answer/2466433
+      \endverb
+    \endentry
+    \entry{owasp2026wstg}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b0d7a4bf1a0878d4e92cdd7461e48710}{%
+           family={{OWASP Foundation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{bibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorbibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authornamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Web Security Testing Guide}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://owasp.org/www-project-web-security-testing-guide/
+      \endverb
+      \verb{url}
+      \verb https://owasp.org/www-project-web-security-testing-guide/
+      \endverb
+    \endentry
+    \entry{nist2008testing}{report}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffbf3d2da7973bafe66533b2afd05546}{%
+           family={Souppaya},
+           familyi={S\bibinitperiod},
+           given={Murugiah},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bfca12c4b2ee6dc23317175ba6adfb13}{%
+           family={Cody},
+           familyi={C\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dcd0ff078f088ae18dc4ce37d978718}{%
+           family={Orebaugh},
+           familyi={O\bibinitperiod},
+           given={Angela},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{fullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{fullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \strng{bibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorbibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authornamehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{authorfullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorfullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{NIST Special Publication 800-115}
+      \field{title}{Technical Guide to Information Security Testing and Assessment}
+      \field{type}{techreport}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

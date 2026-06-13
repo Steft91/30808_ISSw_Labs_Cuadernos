@@ -1,0 +1,711 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{aciicmez2008rsa}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f725eba922deda149bc65f429515350d}{%
+           family={Acıiçmez},
+           familyi={A\bibinitperiod},
+           given={Onur},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f571c95b8ce3149c1f1fd0dd59a0742}{%
+           family={Schindler},
+           familyi={S\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Berlin, Heidelberg}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{fullhash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{fullhashraw}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{bibnamehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authorbibnamehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authornamehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authorfullhash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authorfullhashraw}{3489530a4bf1a9994bb72a4b629c184a}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Topics in Cryptology -- CT-RSA 2008}
+      \field{title}{A Vulnerability in RSA Implementations Due to Instruction Cache Analysis and Its Demonstration on OpenSSL}
+      \field{year}{2008}
+      \field{pages}{256\bibrangedash 273}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1007/978-3-540-79263-5_16
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-540-79263-5_16
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-540-79263-5_16
+      \endverb
+    \endentry
+    \entry{alvarez1999firma}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6917396602b78fa23f20a47532151d8a}{%
+           family={Álvarez},
+           familyi={Á\bibinitperiod},
+           given={José\bibnamedelima Carlos},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{fullhash}{6917396602b78fa23f20a47532151d8a}
+      \strng{fullhashraw}{6917396602b78fa23f20a47532151d8a}
+      \strng{bibnamehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authorbibnamehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authornamehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authorfullhash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authorfullhashraw}{6917396602b78fa23f20a47532151d8a}
+      \field{sortinit}{Á}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Informática y Derecho: Revista Iberoamericana de Derecho Informático}
+      \field{number}{30}
+      \field{title}{La firma digital y entidades de certificación}
+      \field{year}{1999}
+      \field{pages}{235\bibrangedash 276}
+      \range{pages}{42}
+      \verb{urlraw}
+      \verb https://dialnet.unirioja.es/descarga/articulo/258725.pdf
+      \endverb
+      \verb{url}
+      \verb https://dialnet.unirioja.es/descarga/articulo/258725.pdf
+      \endverb
+    \endentry
+    \entry{dasso2017rsa}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=68755961b40754a10f97828ade6ec59d}{%
+           family={Dasso},
+           familyi={D\bibinitperiod},
+           given={Aristides},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Buenos Aires, Argentina}%
+      }
+      \strng{namehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{fullhash}{68755961b40754a10f97828ade6ec59d}
+      \strng{fullhashraw}{68755961b40754a10f97828ade6ec59d}
+      \strng{bibnamehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authorbibnamehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authornamehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authorfullhash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authorfullhashraw}{68755961b40754a10f97828ade6ec59d}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{XIX Workshop de Investigadores en Ciencias de la Computación}
+      \field{title}{Longitud de la clave RSA vs poder computacional}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://sedici.unlp.edu.ar/handle/10915/62720
+      \endverb
+      \verb{url}
+      \verb https://sedici.unlp.edu.ar/handle/10915/62720
+      \endverb
+    \endentry
+    \entry{garcia2021firmas}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=791684a7f8d31c731af2e579588b4fb3}{%
+           family={García\bibnamedelima López},
+           familyi={G\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Almería}%
+      }
+      \strng{namehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{fullhash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{fullhashraw}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{bibnamehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authorbibnamehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authornamehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authorfullhash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authorfullhashraw}{791684a7f8d31c731af2e579588b4fb3}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Firmas digitales}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://repositorio.ual.es/handle/10835/13178
+      \endverb
+      \verb{url}
+      \verb https://repositorio.ual.es/handle/10835/13178
+      \endverb
+    \endentry
+    \entry{kisbye2005claves}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=98235f66e9c2165189a1adcc0492a7e7}{%
+           family={Kisbye},
+           familyi={K\bibinitperiod},
+           given={Niels\bibnamedelima P.},
+           giveni={N\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{fullhash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{fullhashraw}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{bibnamehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authorbibnamehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authornamehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authorfullhash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authorfullhashraw}{98235f66e9c2165189a1adcc0492a7e7}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Educación Matemática}
+      \field{number}{1}
+      \field{title}{Sistemas de claves públicas y privadas}
+      \field{volume}{20}
+      \field{year}{2005}
+      \field{pages}{1}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://dialnet.unirioja.es/descarga/articulo/8832538.pdf
+      \endverb
+      \verb{url}
+      \verb https://dialnet.unirioja.es/descarga/articulo/8832538.pdf
+      \endverb
+    \endentry
+    \entry{milanov2009rsa}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=deb7b0fc5aadbab07495a5255a4c8551}{%
+           family={Milanov},
+           familyi={M\bibinitperiod},
+           given={Evgeny},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{fullhash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{fullhashraw}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{bibnamehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authorbibnamehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authornamehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authorfullhash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authorfullhashraw}{deb7b0fc5aadbab07495a5255a4c8551}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{RSA Laboratories}
+      \field{number}{11}
+      \field{title}{The RSA Algorithm}
+      \field{volume}{1}
+      \field{year}{2009}
+      \field{pages}{1\bibrangedash 11}
+      \range{pages}{11}
+      \verb{urlraw}
+      \verb https://susanka.org/MathPhysics2/RSA_Algorithm_Yevgeny.pdf
+      \endverb
+      \verb{url}
+      \verb https://susanka.org/MathPhysics2/RSA_Algorithm_Yevgeny.pdf
+      \endverb
+    \endentry
+    \entry{paredes2006criptografia}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fc809640de7e345effc8d52352ef4e06}{%
+           family={Paredes},
+           familyi={P\bibinitperiod},
+           given={Gibrán\bibnamedelima Granados},
+           giveni={G\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{fullhash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{fullhashraw}{fc809640de7e345effc8d52352ef4e06}
+      \strng{bibnamehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authorbibnamehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authornamehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authorfullhash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authorfullhashraw}{fc809640de7e345effc8d52352ef4e06}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Digital Universitaria}
+      \field{number}{7}
+      \field{title}{Introducción a la criptografía}
+      \field{volume}{7}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+    \endentry
+    \entry{sandoval2014criptografia}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e42221f2ff574a37657f17c6352623d4}{%
+           family={Sandoval\bibnamedelima Acosta},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={Sergio\bibnamedelima Rolando},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{fullhash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{fullhashraw}{e42221f2ff574a37657f17c6352623d4}
+      \strng{bibnamehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authorbibnamehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authornamehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authorfullhash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authorfullhashraw}{e42221f2ff574a37657f17c6352623d4}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{La criptografía}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://alicia.concytec.gob.pe/vufind/Record/UNAP_625b04bbe92491a9433b949b91d918b4
+      \endverb
+      \verb{url}
+      \verb https://alicia.concytec.gob.pe/vufind/Record/UNAP_625b04bbe92491a9433b949b91d918b4
+      \endverb
+    \endentry
+    \entry{valoyes2025criptoanalisis}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8f1bae1e0f6f2e5ee67c2564319e37e9}{%
+           family={Valoyes\bibnamedelima Porras},
+           familyi={V\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Daniela\bibnamedelima Marcela},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad El Bosque}%
+      }
+      \strng{namehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{fullhash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{fullhashraw}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{bibnamehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authorbibnamehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authornamehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authorfullhash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authorfullhashraw}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Perspectiva algebraica del criptoanálisis de los algoritmos AES y RSA: Una mirada a la seguridad del internet}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://repositorio.unbosque.edu.co/items/b911f5e9-d000-4af0-982f-eb6db6f3d8fb
+      \endverb
+      \verb{url}
+      \verb https://repositorio.unbosque.edu.co/items/b911f5e9-d000-4af0-982f-eb6db6f3d8fb
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{aciicmez2008rsa}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f725eba922deda149bc65f429515350d}{%
+           family={Acıiçmez},
+           familyi={A\bibinitperiod},
+           given={Onur},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f571c95b8ce3149c1f1fd0dd59a0742}{%
+           family={Schindler},
+           familyi={S\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Berlin, Heidelberg}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{fullhash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{fullhashraw}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{bibnamehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authorbibnamehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authornamehash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authorfullhash}{3489530a4bf1a9994bb72a4b629c184a}
+      \strng{authorfullhashraw}{3489530a4bf1a9994bb72a4b629c184a}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Topics in Cryptology -- CT-RSA 2008}
+      \field{title}{A Vulnerability in RSA Implementations Due to Instruction Cache Analysis and Its Demonstration on OpenSSL}
+      \field{year}{2008}
+      \field{pages}{256\bibrangedash 273}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1007/978-3-540-79263-5_16
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-540-79263-5_16
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-540-79263-5_16
+      \endverb
+    \endentry
+    \entry{alvarez1999firma}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6917396602b78fa23f20a47532151d8a}{%
+           family={Álvarez},
+           familyi={Á\bibinitperiod},
+           given={José\bibnamedelima Carlos},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{fullhash}{6917396602b78fa23f20a47532151d8a}
+      \strng{fullhashraw}{6917396602b78fa23f20a47532151d8a}
+      \strng{bibnamehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authorbibnamehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authornamehash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authorfullhash}{6917396602b78fa23f20a47532151d8a}
+      \strng{authorfullhashraw}{6917396602b78fa23f20a47532151d8a}
+      \field{sortinit}{Á}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Informática y Derecho: Revista Iberoamericana de Derecho Informático}
+      \field{number}{30}
+      \field{title}{La firma digital y entidades de certificación}
+      \field{year}{1999}
+      \field{pages}{235\bibrangedash 276}
+      \range{pages}{42}
+      \verb{urlraw}
+      \verb https://dialnet.unirioja.es/descarga/articulo/258725.pdf
+      \endverb
+      \verb{url}
+      \verb https://dialnet.unirioja.es/descarga/articulo/258725.pdf
+      \endverb
+    \endentry
+    \entry{dasso2017rsa}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=68755961b40754a10f97828ade6ec59d}{%
+           family={Dasso},
+           familyi={D\bibinitperiod},
+           given={Aristides},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Buenos Aires, Argentina}%
+      }
+      \strng{namehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{fullhash}{68755961b40754a10f97828ade6ec59d}
+      \strng{fullhashraw}{68755961b40754a10f97828ade6ec59d}
+      \strng{bibnamehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authorbibnamehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authornamehash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authorfullhash}{68755961b40754a10f97828ade6ec59d}
+      \strng{authorfullhashraw}{68755961b40754a10f97828ade6ec59d}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{XIX Workshop de Investigadores en Ciencias de la Computación}
+      \field{title}{Longitud de la clave RSA vs poder computacional}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://sedici.unlp.edu.ar/handle/10915/62720
+      \endverb
+      \verb{url}
+      \verb https://sedici.unlp.edu.ar/handle/10915/62720
+      \endverb
+    \endentry
+    \entry{garcia2021firmas}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=791684a7f8d31c731af2e579588b4fb3}{%
+           family={García\bibnamedelima López},
+           familyi={G\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Almería}%
+      }
+      \strng{namehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{fullhash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{fullhashraw}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{bibnamehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authorbibnamehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authornamehash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authorfullhash}{791684a7f8d31c731af2e579588b4fb3}
+      \strng{authorfullhashraw}{791684a7f8d31c731af2e579588b4fb3}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Firmas digitales}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://repositorio.ual.es/handle/10835/13178
+      \endverb
+      \verb{url}
+      \verb https://repositorio.ual.es/handle/10835/13178
+      \endverb
+    \endentry
+    \entry{kisbye2005claves}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=98235f66e9c2165189a1adcc0492a7e7}{%
+           family={Kisbye},
+           familyi={K\bibinitperiod},
+           given={Niels\bibnamedelima P.},
+           giveni={N\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{fullhash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{fullhashraw}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{bibnamehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authorbibnamehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authornamehash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authorfullhash}{98235f66e9c2165189a1adcc0492a7e7}
+      \strng{authorfullhashraw}{98235f66e9c2165189a1adcc0492a7e7}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Educación Matemática}
+      \field{number}{1}
+      \field{title}{Sistemas de claves públicas y privadas}
+      \field{volume}{20}
+      \field{year}{2005}
+      \field{pages}{1}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://dialnet.unirioja.es/descarga/articulo/8832538.pdf
+      \endverb
+      \verb{url}
+      \verb https://dialnet.unirioja.es/descarga/articulo/8832538.pdf
+      \endverb
+    \endentry
+    \entry{milanov2009rsa}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=deb7b0fc5aadbab07495a5255a4c8551}{%
+           family={Milanov},
+           familyi={M\bibinitperiod},
+           given={Evgeny},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{fullhash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{fullhashraw}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{bibnamehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authorbibnamehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authornamehash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authorfullhash}{deb7b0fc5aadbab07495a5255a4c8551}
+      \strng{authorfullhashraw}{deb7b0fc5aadbab07495a5255a4c8551}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{RSA Laboratories}
+      \field{number}{11}
+      \field{title}{The RSA Algorithm}
+      \field{volume}{1}
+      \field{year}{2009}
+      \field{pages}{1\bibrangedash 11}
+      \range{pages}{11}
+      \verb{urlraw}
+      \verb https://susanka.org/MathPhysics2/RSA_Algorithm_Yevgeny.pdf
+      \endverb
+      \verb{url}
+      \verb https://susanka.org/MathPhysics2/RSA_Algorithm_Yevgeny.pdf
+      \endverb
+    \endentry
+    \entry{paredes2006criptografia}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fc809640de7e345effc8d52352ef4e06}{%
+           family={Paredes},
+           familyi={P\bibinitperiod},
+           given={Gibrán\bibnamedelima Granados},
+           giveni={G\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{fullhash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{fullhashraw}{fc809640de7e345effc8d52352ef4e06}
+      \strng{bibnamehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authorbibnamehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authornamehash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authorfullhash}{fc809640de7e345effc8d52352ef4e06}
+      \strng{authorfullhashraw}{fc809640de7e345effc8d52352ef4e06}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Digital Universitaria}
+      \field{number}{7}
+      \field{title}{Introducción a la criptografía}
+      \field{volume}{7}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+    \endentry
+    \entry{sandoval2014criptografia}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e42221f2ff574a37657f17c6352623d4}{%
+           family={Sandoval\bibnamedelima Acosta},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={Sergio\bibnamedelima Rolando},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{fullhash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{fullhashraw}{e42221f2ff574a37657f17c6352623d4}
+      \strng{bibnamehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authorbibnamehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authornamehash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authorfullhash}{e42221f2ff574a37657f17c6352623d4}
+      \strng{authorfullhashraw}{e42221f2ff574a37657f17c6352623d4}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{La criptografía}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://alicia.concytec.gob.pe/vufind/Record/UNAP_625b04bbe92491a9433b949b91d918b4
+      \endverb
+      \verb{url}
+      \verb https://alicia.concytec.gob.pe/vufind/Record/UNAP_625b04bbe92491a9433b949b91d918b4
+      \endverb
+    \endentry
+    \entry{valoyes2025criptoanalisis}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8f1bae1e0f6f2e5ee67c2564319e37e9}{%
+           family={Valoyes\bibnamedelima Porras},
+           familyi={V\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Daniela\bibnamedelima Marcela},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad El Bosque}%
+      }
+      \strng{namehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{fullhash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{fullhashraw}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{bibnamehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authorbibnamehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authornamehash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authorfullhash}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \strng{authorfullhashraw}{8f1bae1e0f6f2e5ee67c2564319e37e9}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Perspectiva algebraica del criptoanálisis de los algoritmos AES y RSA: Una mirada a la seguridad del internet}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://repositorio.unbosque.edu.co/items/b911f5e9-d000-4af0-982f-eb6db6f3d8fb
+      \endverb
+      \verb{url}
+      \verb https://repositorio.unbosque.edu.co/items/b911f5e9-d000-4af0-982f-eb6db6f3d8fb
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

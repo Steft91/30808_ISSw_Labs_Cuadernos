@@ -1,0 +1,1382 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{csquotes}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[
+backend=biber,
+style=apa,
+sorting=nyt
+]{biblatex}
+
+\addbibresource{ref.bib}
+
+\geometry{letterpaper, margin=1in}
+\setstretch{1.2}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue
+}
+
+% ----- Encabezado y pie de página -----
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Ingeniería de la Seguridad del Software - Primer Parcial}
+\lhead{Stefany Díaz}
+\rfoot{\thepage}
+% ----- Formato de secciones -----
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\itshape}{\thesubsection}{1em}{}
+
+% ----- Documento -----
+\begin{document}
+
+\begin{titlepage}
+
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.5cm}
+\begin{center}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/espe.png}
+    \label{fig:placeholder}
+\end{figure}
+
+
+
+\textbf{\Large Universidad de las Fuerzas Armadas ESPE}\\[0.4cm]
+\textbf{Departamento de Ciencias de la Computación}\\[0.3cm]
+\textbf{Carrera de Ingeniería de Software}\\[1cm]
+
+{\LARGE \textbf{Cuaderno Parcial 2}}\\[1cm]
+
+\textbf{Estudiante:} Stefany Díaz\\[0.5cm]
+\textbf{NRC:} 30808\\[0.5cm]
+\textbf{Fecha de entrega:}  \\[1cm]
+\end{center}
+
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.5cm}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+\textbf{Unidad 2: Introducción a la Criptografía}
+
+\section{Semana 1 – Clase 1 (19/05/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Analizar la retroalimentación recibida durante el primer bimestre.
+    \item Reconocer normas básicas de escritura académica para la elaboración de informes técnicos.
+    \item Identificar los lineamientos generales del proyecto final de la asignatura.
+    \item Comprender la importancia de seguir una ruta de capacitación continua en seguridad del software.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se reflexionó a partir del video de la película \textit{Gigantes hacia la victoria}. El mensaje principal se relacionó con la importancia de mantener una actitud firme frente a los desafíos, incluso cuando existen dudas, cansancio o falta de apoyo externo.
+
+% Reflexión Semana 1 – Clase 1: Gigantes hacia la victoria
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.3\linewidth]{img/reflexion_gigantes_victoria.png}
+    \caption{Reflexión sobre esfuerzo, actitud y perseverancia a partir de la película \textit{Gigantes hacia la victoria}.}
+    \label{fig:reflexion_gigantes_victoria}
+\end{figure}
+
+La reflexión permitió comprender que el esfuerzo académico no debe depender únicamente de los resultados inmediatos, sino también del compromiso personal con el aprendizaje. En este sentido, se destacó que una actitud negativa puede limitar el avance, mientras que una actitud disciplinada permite enfrentar mejor las dificultades.
+
+También se resaltó la importancia de dar el mejor esfuerzo en cada actividad, honrar las responsabilidades asumidas y no desperdiciar las capacidades personales. Esta enseñanza se relaciona con la formación profesional, ya que en la ingeniería de software no basta con conocer herramientas técnicas; también se requiere constancia, ética, responsabilidad y disposición para mejorar continuamente.
+
+\subsection{Desarrollo}
+
+\subsubsection{Retroalimentación del primer bimestre}
+
+La clase inició con una retroalimentación general sobre el desempeño del primer bimestre. Se revisaron aspectos relacionados con la presentación de informes, el uso de evidencias, la organización del contenido y la calidad de la redacción académica.
+
+Uno de los puntos principales fue la necesidad de escribir los informes en prosa, evitando que el documento se limite a listas o apuntes aislados. Además, se indicó que las ideas deben organizarse en párrafos con una idea principal y oraciones secundarias que la expliquen o justifiquen.
+
+\begin{table}[H]
+\centering
+\caption{Normas básicas para la elaboración de informes académicos}
+\label{tab:normas_estilo}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Aspecto} & \textbf{Recomendación} \\ \hline
+Redacción & Escribir en prosa, con párrafos completos y coherentes. \\ \hline
+Tiempo verbal & Usar preferentemente tiempo pasado para describir actividades realizadas. \\ \hline
+Figuras y tablas & Numerar, rotular y referenciar cada figura o tabla dentro del texto. \\ \hline
+Referencias & Citar dentro del contenido todas las fuentes incluidas en la bibliografía. \\ \hline
+Estilo académico & Evitar primera persona, expresiones coloquiales, adverbios innecesarios y gerundios excesivos. \\ \hline
+\end{tabular}
+\end{table}
+
+Como se observa en la Tabla \ref{tab:normas_estilo}, la escritura académica requiere orden, precisión y coherencia. Estos criterios permiten que el informe sea comprensible y cumpla con una presentación técnica adecuada.
+
+\subsubsection{Proyecto final de la asignatura}
+
+Otro tema tratado fue el proyecto final de la asignatura. Se explicó que este trabajo debe integrar los conocimientos revisados durante el periodo académico, especialmente aquellos relacionados con seguridad del software, análisis de riesgos, criptografía, herramientas de laboratorio y buenas prácticas de documentación.
+
+El proyecto final debe evidenciar no solo la parte técnica, sino también la capacidad de explicar procedimientos, justificar decisiones y presentar resultados de forma clara. Por esta razón, se relaciona directamente con las normas de escritura revisadas en la retroalimentación.
+
+\subsubsection{Ruta de capacitación}
+
+Finalmente, se abordó la importancia de seguir una ruta de capacitación dentro del área de seguridad informática. Esta ruta permite que el estudiante avance progresivamente desde conceptos básicos hacia temas más especializados, como criptografía, análisis de vulnerabilidades, seguridad en redes, desarrollo seguro y respuesta ante incidentes.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/ruta_capacitacion_seguridad.png}
+    \caption{Ruta general de capacitación en seguridad del software.}
+    \label{fig:ruta_capacitacion_seguridad}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Ruta general de capacitación en seguridad del software}
+\label{tab:ruta_capacitacion}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Etapa} & \textbf{Propósito} \\ \hline
+Fundamentos & Comprender conceptos básicos de seguridad, riesgos y protección de información. \\ \hline
+Herramientas & Utilizar entornos Linux, máquinas virtuales y comandos de análisis. \\ \hline
+Criptografía & Aplicar mecanismos de cifrado, hash, firmas digitales y certificados. \\ \hline
+Desarrollo seguro & Integrar buenas prácticas de seguridad durante el ciclo de vida del software. \\ \hline
+Proyecto aplicado & Demostrar los conocimientos adquiridos mediante una solución técnica documentada. \\ \hline
+\end{tabular}
+\end{table}
+
+Esta ruta permitió visualizar la asignatura como un proceso progresivo de aprendizaje. En consecuencia, cada práctica y cada informe aportan a la construcción de habilidades necesarias para el desempeño profesional en ciberseguridad y desarrollo seguro.
+
+\subsection{Conclusión}
+
+En esta clase se revisaron aspectos importantes para mejorar el desempeño académico durante el segundo bimestre. La retroalimentación permitió reconocer la importancia de escribir informes claros, ordenados y correctamente referenciados. Además, la explicación del proyecto final y de la ruta de capacitación ayudó a comprender que la seguridad del software requiere práctica constante, disciplina y una actitud responsable frente al aprendizaje.
+
+\section{Semana 1 – Clase 2 (21/05/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender los conceptos básicos de criptología, criptografía y criptoanálisis.
+    \item Reconocer la importancia histórica de la criptografía en la protección de la información.
+    \item Identificar los principios de la tríada CID: confidencialidad, integridad y disponibilidad.
+    \item Diferenciar los principales tipos de criptografía: simétrica, asimétrica y hash.
+    \item Analizar el funcionamiento básico del Código César como método clásico de cifrado.
+    \item Relacionar los conceptos teóricos con la Práctica de Laboratorio N.° 1 sobre Código César.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se reflexionó sobre la vida de Thomas Alva Edison, inventor reconocido por su perseverancia y por su aporte al desarrollo tecnológico. Su historia permitió analizar que el aprendizaje y la innovación no dependen únicamente del talento, sino también de la constancia, la disciplina y la capacidad de continuar incluso después de varios intentos fallidos.
+
+% Reflexión Semana 1 – Clase 2: Thomas Alva Edison
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\linewidth]{img/reflexion_thomas_edison.png}
+    \caption{Thomas Alva Edison como ejemplo de perseverancia, innovación y aprendizaje a partir del error.}
+    \label{fig:reflexion_thomas_edison}
+\end{figure}
+
+Edison representa un ejemplo de esfuerzo continuo, ya que muchos de sus avances surgieron después de procesos largos de experimentación. Esta idea se relaciona con la formación en ingeniería de software, donde los errores no deben entenderse solo como fracasos, sino como oportunidades para corregir, mejorar y fortalecer el conocimiento técnico.
+
+Entre sus frases más conocidas se destaca: ``No he fracasado, he encontrado diez mil formas que no funcionan''. Esta reflexión se puede aplicar al estudio de la criptografía, ya que comprender algoritmos, claves y mecanismos de protección requiere práctica, análisis y paciencia. En consecuencia, la clase permitió relacionar la perseverancia personal con el desarrollo de competencias profesionales en seguridad informática.
+
+\subsection{Desarrollo}
+
+\subsubsection{Criptología, criptografía y criptoanálisis}
+
+La criptología es la ciencia que estudia los métodos utilizados para proteger y analizar información mediante técnicas de cifrado y descifrado. Dentro de ella se encuentran dos áreas principales: la criptografía y el criptoanálisis.
+
+Según \textcite{alvarez2004criptologia}, ``la criptología agrupa el estudio de los sistemas criptográficos''. Esto significa que no solo se enfoca en ocultar información, sino también en comprender cómo funcionan, cómo se aplican y cómo pueden ser evaluados los mecanismos de seguridad.
+
+La criptografía se encarga de transformar un mensaje legible en uno no comprensible para usuarios no autorizados. En cambio, el criptoanálisis estudia técnicas para encontrar debilidades en los sistemas criptográficos.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre criptología, criptografía y criptoanálisis}
+\label{tab:criptologia}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Concepto} & \textbf{Descripción} \\ \hline
+Criptología & Ciencia que estudia los métodos de protección y análisis de la información. \\ \hline
+Criptografía & Diseña técnicas para cifrar información y proteger su contenido. \\ \hline
+Criptoanálisis & Analiza sistemas criptográficos para encontrar debilidades o romper cifrados. \\ \hline
+\end{tabular}
+\end{table}
+
+Como se observa en la Tabla \ref{tab:criptologia}, la criptología abarca tanto la protección de los mensajes como el análisis de posibles vulnerabilidades.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/esquema_criptologia.png}
+    \caption{Relación entre criptología, criptografía y criptoanálisis.}
+    \label{fig:esquema_criptologia}
+\end{figure}
+
+% Gráfico recomendado:
+% img/esquema_criptologia.png
+% Puede mostrar: Criptología -> Criptografía / Criptoanálisis
+
+\subsubsection{Historia e importancia de la criptografía}
+
+La criptografía ha sido utilizada desde la antigüedad para proteger mensajes militares, políticos y personales. Con el tiempo, su aplicación evolucionó desde métodos manuales de sustitución de letras hasta algoritmos matemáticos utilizados en sistemas digitales modernos.
+
+Según \textcite{urrea2020historia}, ``la criptología ha acompañado la necesidad humana de proteger mensajes''. Esto significa que la seguridad de la información no es un problema reciente, sino una necesidad histórica que se ha adaptado a cada época.
+
+En la actualidad, la criptografía es fundamental en actividades como transacciones bancarias, comunicación segura, autenticación de usuarios, certificados digitales, firmas electrónicas y protección de datos en aplicaciones web.
+
+\subsubsection{Tríada CID}
+
+La tríada CID representa tres principios fundamentales de la seguridad de la información: confidencialidad, integridad y disponibilidad. Estos principios permiten evaluar si un sistema protege adecuadamente los datos y servicios que administra.
+
+\begin{table}[H]
+\centering
+\caption{Principios de la tríada CID}
+\label{tab:triada_cid}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Principio} & \textbf{Descripción} \\ \hline
+Confidencialidad & Garantiza que solo las personas autorizadas puedan acceder a la información. \\ \hline
+Integridad & Asegura que la información no sea modificada de manera no autorizada. \\ \hline
+Disponibilidad & Permite que la información y los servicios estén accesibles cuando se necesiten. \\ \hline
+\end{tabular}
+\end{table}
+
+Según \textcite{sandoval2014criptografia}, ``la criptografía permite proteger información mediante claves''. Esto se relaciona directamente con la confidencialidad, ya que el cifrado evita que terceros interpreten datos sensibles sin autorización.
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{img/triada_cid.png}
+    \caption{Principios de la tríada CID en seguridad de la información.}
+    \label{fig:triada_cid}
+\end{figure}
+
+% Gráfico recomendado:
+% img/triada_cid.png
+% Puede ser un triángulo con Confidencialidad, Integridad y Disponibilidad.
+
+\subsubsection{Objetivos de la criptografía}
+
+La criptografía busca proteger la información frente a accesos, modificaciones o usos no autorizados. Sus objetivos principales se relacionan con los principios de seguridad de la información.
+
+\begin{itemize}
+    \item Proteger la confidencialidad de los datos.
+    \item Verificar la integridad de la información.
+    \item Autenticar usuarios, dispositivos o sistemas.
+    \item Evitar el repudio de acciones mediante firmas digitales.
+    \item Facilitar comunicaciones seguras en redes y aplicaciones.
+\end{itemize}
+
+Según \textcite{paredes2006criptografia}, ``la criptografía se ocupa de transformar mensajes para ocultar su significado''. Esto significa que el cifrado convierte información legible en información protegida, evitando que sea comprendida por personas no autorizadas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/esquema_criptologia.png}
+    \caption{Relación entre criptología, criptografía y criptoanálisis.}
+    \label{fig:esquema_criptologia}
+\end{figure}
+
+\subsubsection{Tipos de criptografía}
+
+En seguridad informática se reconocen varios tipos de criptografía. Cada uno cumple una función distinta y se aplica según el tipo de protección requerida.
+
+\begin{table}[H]
+\centering
+\caption{Tipos principales de criptografía}
+\label{tab:tipos_criptografia}
+\begin{tabular}{|p{0.25\linewidth}|p{0.42\linewidth}|p{0.23\linewidth}|}
+\hline
+\textbf{Tipo} & \textbf{Descripción} & \textbf{Ejemplo} \\ \hline
+Simétrica & Usa la misma clave para cifrar y descifrar. & AES, DES \\ \hline
+Asimétrica & Usa una clave pública y una clave privada. & RSA, ECC \\ \hline
+Hash & Genera una huella digital de los datos. No se descifra. & SHA-256, SHA-512 \\ \hline
+\end{tabular}
+\end{table}
+
+La Tabla \ref{tab:tipos_criptografia} permite diferenciar los tres enfoques principales. La criptografía simétrica es rápida, la asimétrica facilita el intercambio seguro de información y las funciones hash permiten verificar integridad.
+
+\subsubsection{Código César}
+
+El Código César es uno de los métodos clásicos de cifrado por sustitución. Su funcionamiento consiste en desplazar cada letra del mensaje una cantidad fija de posiciones dentro del alfabeto.
+
+Según \textcite{fernandez2004criptografia}, ``la cifra César es un método de sustitución monoalfabética''. Esto significa que cada letra del texto original se reemplaza por otra letra siguiendo siempre el mismo desplazamiento.
+
+La fórmula general del cifrado César es:
+
+\begin{equation}
+    C(x) = (x + n) \bmod 26
+\end{equation}
+
+La fórmula del descifrado es:
+
+\begin{equation}
+    D(x) = (x - n) \bmod 26
+\end{equation}
+
+Donde:
+
+\begin{itemize}
+    \item $C(x)$ representa la letra cifrada.
+    \item $D(x)$ representa la letra descifrada.
+    \item $x$ representa la posición de la letra en el alfabeto.
+    \item $n$ representa el desplazamiento o clave.
+    \item $26$ representa el número de letras del alfabeto latino considerado.
+\end{itemize}
+
+Por ejemplo, si se utiliza un desplazamiento de 3 posiciones, la letra A se convierte en D, la B en E y la C en F. Este mecanismo es simple y permite comprender la lógica básica del cifrado, aunque no ofrece seguridad suficiente en sistemas actuales.
+
+Según \textcite{cubero2020atbash}, ``la cifra César utiliza desplazamientos para cifrar y descifrar''. Esto evidencia que su seguridad depende del número de desplazamiento, el cual puede probarse fácilmente mediante fuerza bruta.
+
+\begin{table}[H]
+\centering
+\caption{Ejemplo básico de desplazamiento en Código César}
+\label{tab:cesar_ejemplo}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\textbf{Texto original} & A & B & C & D & E \\ \hline
+\textbf{Desplazamiento +3} & D & E & F & G & H \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/codigo_cesar.png}
+    \caption{Funcionamiento básico del Código César con desplazamiento de tres posiciones.}
+    \label{fig:codigo_cesar}
+\end{figure}
+
+% Gráfico recomendado:
+% img/codigo_cesar.png
+% Puede ser una rueda de cifrado César o una tabla alfabeto original / alfabeto desplazado.
+
+\subsubsection{Práctica de Laboratorio N.° 1}
+
+La práctica de laboratorio se centró en la criptografía basada en el Código César. Durante esta actividad se realizaron ejercicios manuales de cifrado y descifrado, se analizó su implementación en Python y se utilizaron herramientas como CyberChef para comparar resultados.
+
+Esta práctica permitió comprender que los algoritmos clásicos son útiles para aprender la lógica del cifrado, pero no deben utilizarse para proteger información real. El Código César puede romperse fácilmente debido a que solo existen 25 desplazamientos posibles, por lo que un atacante podría probar todas las combinaciones en poco tiempo.
+
+\subsection{Conclusión}
+
+En esta clase se revisaron los fundamentos de la criptografía, partiendo desde la criptología, la criptografía y el criptoanálisis. Además, se identificaron los principios de la tríada CID y se diferenciaron los principales tipos de criptografía. El estudio del Código César permitió comprender de forma sencilla cómo funciona un cifrado por sustitución y por qué los métodos clásicos, aunque son importantes históricamente, no ofrecen seguridad suficiente para proteger información en sistemas modernos.
+
+\section{Semana 2 – Clase 3 (26/05/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Identificar marcos de referencia aplicados a la seguridad de la información y ciberseguridad.
+    \item Diferenciar los enfoques de ISO 27000, NIST Cybersecurity Framework y CIS Controls.
+    \item Comprender el funcionamiento general de las funciones hash.
+    \item Reconocer algoritmos hash como MD5, SHA-1, SHA-2, SHA-3 y SHA-256.
+    \item Relacionar el uso de hash con la Práctica de Laboratorio N.° 2.
+    \item Comprender la importancia de OWASP dentro de la seguridad web.
+\end{itemize}
+
+\subsection{Reflexión}
+
+La reflexión de esta clase se relacionó con Albert Einstein, quien representa la importancia de la curiosidad, la perseverancia y el pensamiento crítico en la ciencia. Su vida permitió comprender que el aprendizaje técnico no debe limitarse a memorizar conceptos, sino a cuestionar, experimentar y buscar soluciones ante problemas complejos.
+
+% Reflexión Semana 2 – Clase 3: Albert Einstein
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\linewidth]{img/reflexion_albert_einstein.png}
+    \caption{Albert Einstein como referente de curiosidad, pensamiento crítico y creatividad científica.}
+    \label{fig:reflexion_albert_einstein}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Ideas principales de la reflexión sobre Albert Einstein}
+\label{tab:einstein_reflexion}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Aspecto} & \textbf{Aprendizaje relacionado} \\ \hline
+Curiosidad & Impulsa la búsqueda de conocimiento y la comprensión profunda de los temas. \\ \hline
+Perseverancia & Permite continuar aprendiendo incluso cuando un tema resulta complejo. \\ \hline
+Pensamiento crítico & Ayuda a analizar problemas y no aceptar soluciones sin evaluación. \\ \hline
+Creatividad & Favorece la innovación y la propuesta de nuevas alternativas. \\ \hline
+\end{tabular}
+\end{table}
+
+En el contexto de la seguridad informática, esta reflexión permitió relacionar la curiosidad científica con la necesidad de investigar vulnerabilidades, comprender ataques y aplicar controles adecuados. Así, el aprendizaje de marcos de referencia y funciones hash no solo tiene valor teórico, sino también práctico para proteger sistemas reales.
+
+\subsection{Desarrollo}
+
+\subsubsection{Marcos de referencia en seguridad}
+
+Los marcos de referencia son guías que ayudan a organizar controles, procesos y buenas prácticas para proteger la información. En seguridad informática, estos marcos permiten que una organización no trabaje de forma improvisada, sino mediante criterios estructurados y verificables.
+
+Según \textcite{shen2014nist}, ``el marco NIST proporciona una estructura para gestionar riesgos de ciberseguridad''. Esto significa que un marco de referencia permite identificar, proteger, detectar, responder y recuperar sistemas frente a amenazas.
+
+Entre los marcos revisados en clase se destacaron ISO 27000, NIST Cybersecurity Framework y CIS Controls. Cada uno tiene un enfoque distinto, pero todos buscan fortalecer la seguridad de la información y reducir riesgos.
+
+\begin{table}[H]
+\centering
+\caption{Comparación general de marcos de referencia}
+\label{tab:marcos_referencia}
+\begin{tabular}{|p{0.22\linewidth}|p{0.38\linewidth}|p{0.30\linewidth}|}
+\hline
+\textbf{Marco} & \textbf{Enfoque principal} & \textbf{Aplicación} \\ \hline
+ISO 27000 & Gestión de seguridad de la información. & Políticas, controles y gestión del riesgo. \\ \hline
+NIST CSF & Gestión de riesgos de ciberseguridad. & Identificar, proteger, detectar, responder y recuperar. \\ \hline
+CIS Controls & Controles técnicos priorizados. & Endurecimiento, inventario, configuración y defensa. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{img/marcos_referencia_seguridad.png}
+    \caption{Comparación general de marcos de referencia en seguridad.}
+    \label{fig:marcos_referencia_seguridad}
+\end{figure}
+
+% Gráfico recomendado:
+% img/marcos_referencia_seguridad.png
+% Puede mostrar tres bloques: ISO 27000, NIST CSF y CIS Controls.
+
+\subsubsection{Seguridad de la información y ciberseguridad}
+
+La seguridad de la información busca proteger los datos frente a accesos no autorizados, alteraciones o pérdida de disponibilidad. En cambio, la ciberseguridad se enfoca principalmente en proteger sistemas, redes, aplicaciones y servicios digitales frente a amenazas del entorno tecnológico.
+
+Según \textcite{white2022nist}, ``el NIST Cybersecurity Framework ayuda a organizar actividades de ciberseguridad''. Esto indica que la ciberseguridad requiere planificación, controles y respuesta organizada frente a incidentes.
+
+Ambos conceptos están relacionados, pero no son idénticos. La seguridad de la información es más amplia porque protege información en cualquier formato; la ciberseguridad se concentra en entornos digitales.
+
+\subsubsection{CIS Controls}
+
+Los CIS Controls son un conjunto de controles de seguridad priorizados que permiten reducir riesgos técnicos en sistemas informáticos. Incluyen actividades como inventario de activos, control de software, configuración segura, gestión de vulnerabilidades y monitoreo.
+
+Según \textcite{gros2021cis}, ``los CIS Controls deben analizarse críticamente según el contexto''. Esto significa que no basta con aplicar controles de forma automática, sino que deben adaptarse a las necesidades reales de cada organización.
+
+En clase, estos controles se relacionaron con la necesidad de implementar medidas prácticas y medibles para fortalecer la seguridad de sistemas, redes y aplicaciones.
+
+\subsubsection{Funciones hash}
+
+Las funciones hash transforman una entrada de datos en una salida de longitud fija, conocida como resumen o huella digital. Una característica importante es que pequeños cambios en el contenido original generan resultados completamente diferentes.
+
+Según \textcite{srivastava2023hash}, ``las firmas basadas en hash dependen de funciones hash criptográficas''. Esto demuestra que el hash no solo se usa para verificar archivos, sino también en mecanismos modernos de autenticación y firma.
+
+Los algoritmos hash revisados en clase fueron MD5, SHA-1, SHA-256, SHA-384, SHA-512, SHA-2 y SHA-3. Sin embargo, no todos ofrecen el mismo nivel de seguridad.
+
+\begin{table}[H]
+\centering
+\caption{Algoritmos hash revisados en clase}
+\label{tab:algoritmos_hash}
+\begin{tabular}{|p{0.22\linewidth}|p{0.44\linewidth}|p{0.24\linewidth}|}
+\hline
+\textbf{Algoritmo} & \textbf{Característica general} & \textbf{Uso recomendado} \\ \hline
+MD5 & Algoritmo rápido, pero vulnerable a colisiones. & No recomendado para seguridad. \\ \hline
+SHA-1 & Mejor que MD5, pero también vulnerable. & No recomendado para usos críticos. \\ \hline
+SHA-256 & Pertenece a SHA-2 y ofrece mayor seguridad. & Verificación e integridad. \\ \hline
+SHA-512 & Variante de SHA-2 con mayor longitud de salida. & Integridad y aplicaciones criptográficas. \\ \hline
+SHA-3 & Familia más reciente con diseño diferente a SHA-2. & Aplicaciones modernas de seguridad. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/funcion_hash.png}
+    \caption{Proceso general de una función hash criptográfica.}
+    \label{fig:funcion_hash}
+\end{figure}
+
+% Gráfico recomendado:
+% img/funcion_hash.png
+% Puede mostrar: archivo original -> función hash -> resumen SHA-256.
+
+\subsubsection{Práctica de Laboratorio N.° 2}
+
+La Práctica de Laboratorio N.° 2 se relacionó con criptografía aplicada mediante hash. En esta actividad se generaron valores hash de archivos, se compararon resultados y se observó cómo un pequeño cambio en el contenido modifica completamente la salida.
+
+Esta práctica permitió comprender que las funciones hash son útiles para verificar integridad, detectar alteraciones y proteger contraseñas mediante representaciones no reversibles. Sin embargo, también se reconoció que para contraseñas reales no basta con usar un hash simple, sino que se requieren técnicas adicionales como sal y algoritmos especializados.
+
+\subsubsection{OWASP y seguridad web}
+
+OWASP es una comunidad y referencia importante para la seguridad de aplicaciones web. Sus guías ayudan a identificar riesgos comunes, como fallos de autenticación, exposición de datos sensibles, inyección, configuración insegura y control de acceso defectuoso.
+
+En el contexto de la clase, OWASP se relacionó con la necesidad de aplicar controles de seguridad desde el desarrollo del software. Esto permite prevenir vulnerabilidades antes de que una aplicación sea desplegada en producción.
+
+\subsection{Conclusión}
+
+En esta clase se analizaron marcos de referencia importantes para la seguridad de la información y la ciberseguridad, como ISO 27000, NIST Cybersecurity Framework y CIS Controls. Además, se estudió el funcionamiento general de las funciones hash y su aplicación en la verificación de integridad. La relación con OWASP permitió comprender que la seguridad debe considerarse desde el diseño y desarrollo de aplicaciones, no solo después de que ocurre un incidente.
+
+\section{Semana 2 – Clase 4 (28/05/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender el propósito del marco ISO 27000 dentro de la seguridad de la información.
+    \item Identificar normas relacionadas con ISO 27000, como ISO 27001, 27002, 27005 y 27032.
+    \item Relacionar ISO 27000 con la gestión de seguridad de la información y EGSI-VR.
+    \item Comprender los conceptos básicos de criptografía simétrica.
+    \item Reconocer el uso de AES dentro de la Práctica de Laboratorio N.° 3.
+    \item Analizar la importancia de la resiliencia en sistemas informáticos.
+\end{itemize}
+
+\subsection{Reflexión}
+
+La reflexión de esta clase se basó en la vida de Steve Jobs, destacando su capacidad para reinventarse después de momentos difíciles. Su historia permitió analizar que la innovación no siempre ocurre en condiciones ideales, sino que muchas veces surge después de errores, pérdidas o cambios inesperados.
+
+% Reflexión Semana 2 – Clase 4: Steve Jobs
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\linewidth]{img/reflexion_steve_jobs.png}
+    \caption{Steve Jobs como ejemplo de innovación, resiliencia y capacidad para reinventarse.}
+    \label{fig:reflexion_steve_jobs}
+\end{figure}
+
+\begin{itemize}
+    \item Steve Jobs participó en la creación de Apple junto con Steve Wozniak.
+    \item Fue separado de la empresa que ayudó a fundar, pero continuó desarrollando nuevos proyectos.
+    \item Su paso por Pixar demostró que una dificultad puede abrir nuevas oportunidades.
+    \item Su regreso a Apple evidenció la importancia de la visión, la creatividad y la persistencia.
+    \item Su vida permite relacionar innovación con resiliencia personal y profesional.
+\end{itemize}
+
+Esta reflexión se conectó con la seguridad informática, ya que los sistemas también deben tener capacidad de recuperación. Una organización puede sufrir fallos, ataques o incidentes, pero debe estar preparada para responder, adaptarse y continuar operando.
+
+\subsection{Desarrollo}
+
+\subsubsection{ISO 27000}
+
+ISO 27000 es una familia de normas orientadas a la gestión de la seguridad de la información. Su propósito es establecer lineamientos para proteger los activos de información mediante políticas, controles, gestión de riesgos y mejora continua.
+
+Según \textcite{vasquez2023iso}, ``ISO/IEC 27000 establece fundamentos para la seguridad de la información''. Esto significa que esta familia de normas funciona como una base para organizar la protección de datos dentro de una institución.
+
+Según \textcite{presentacion2023beneficios}, ``las normas ISO 27000 aportan beneficios a la gestión de seguridad''. Esto se relaciona con la clase porque permite comprender que la seguridad no depende solo de herramientas, sino de procesos, responsabilidades y controles definidos.
+
+\begin{table}[H]
+\centering
+\caption{Normas relacionadas con la familia ISO 27000}
+\label{tab:iso27000}
+\begin{tabular}{|p{0.22\linewidth}|p{0.68\linewidth}|}
+\hline
+\textbf{Norma} & \textbf{Descripción general} \\ \hline
+ISO 27000 & Presenta conceptos generales y vocabulario de seguridad de la información. \\ \hline
+ISO 27001 & Define requisitos para implementar un Sistema de Gestión de Seguridad de la Información. \\ \hline
+ISO 27002 & Presenta buenas prácticas y controles de seguridad. \\ \hline
+ISO 27005 & Se enfoca en la gestión de riesgos de seguridad de la información. \\ \hline
+ISO 27032 & Se orienta a lineamientos de ciberseguridad. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/familia_iso27000.png}
+    \caption{Normas principales de la familia ISO 27000.}
+    \label{fig:familia_iso27000}
+\end{figure}
+
+% Gráfico recomendado:
+% img/familia_iso27000.png
+% Puede mostrar ISO 27000 al centro y alrededor 27001, 27002, 27005, 27032.
+
+\subsubsection{EGSI-VR y gestión de seguridad}
+
+EGSI-VR puede entenderse como un enfoque relacionado con la gestión de seguridad de la información, valoración de riesgos y aplicación de controles. Este tipo de enfoque permite revisar activos, amenazas, vulnerabilidades e impactos dentro de una organización.
+
+La relación con ISO 27000 se da porque ambas ideas buscan ordenar la seguridad mediante procesos. En lugar de actuar solo cuando ocurre un incidente, se promueve una gestión preventiva basada en análisis, controles y seguimiento.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre gestión de seguridad y valoración de riesgos}
+\label{tab:egsi_vr}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Propósito} \\ \hline
+Activo & Identificar qué información, sistema o recurso debe protegerse. \\ \hline
+Amenaza & Reconocer eventos que podrían causar daño. \\ \hline
+Vulnerabilidad & Detectar debilidades que podrían ser explotadas. \\ \hline
+Riesgo & Estimar la posibilidad e impacto de un incidente. \\ \hline
+Control & Aplicar medidas para reducir o gestionar el riesgo. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Criptografía simétrica}
+
+La criptografía simétrica utiliza una misma clave para cifrar y descifrar información. Esto la hace eficiente para proteger archivos o grandes volúmenes de datos, pero exige una adecuada gestión de la clave compartida.
+
+En este tipo de cifrado, si la clave se expone, cualquier persona que la posea podría descifrar la información. Por esta razón, la seguridad no depende únicamente del algoritmo, sino también de la protección de la clave.
+
+\begin{table}[H]
+\centering
+\caption{Características de la criptografía simétrica}
+\label{tab:criptografia_simetrica}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Característica} & \textbf{Descripción} \\ \hline
+Clave utilizada & La misma clave cifra y descifra. \\ \hline
+Velocidad & Generalmente rápida y eficiente. \\ \hline
+Uso común & Protección de archivos, discos, canales seguros y grandes volúmenes de datos. \\ \hline
+Riesgo principal & Exposición o mala gestión de la clave secreta. \\ \hline
+Ejemplo & AES, DES y 3DES. \\ \hline
+\end{tabular}
+\end{table}
+
+
+
+% Gráfico recomendado:
+% img/criptografia_simetrica.png
+% Puede mostrar: mensaje + clave secreta -> cifrado -> misma clave -> descifrado.
+
+\subsubsection{AES y Práctica de Laboratorio N.° 3}
+
+AES es un algoritmo de cifrado simétrico utilizado ampliamente en seguridad informática. En la Práctica de Laboratorio N.° 3 se aplicó OpenSSL para cifrar y descifrar archivos mediante AES, observando cómo un mensaje legible se transforma en información no interpretable sin la clave correcta.
+
+Esta práctica permitió relacionar los conceptos de criptografía simétrica con un escenario real de laboratorio. Además, mostró la importancia de elegir algoritmos seguros y aplicar comandos adecuados para proteger archivos en Linux.
+
+\subsubsection{Resiliencia en sistemas informáticos}
+
+La resiliencia en sistemas informáticos es la capacidad de resistir, responder y recuperarse frente a fallos, ataques o interrupciones. En ciberseguridad, no basta con prevenir incidentes; también es necesario preparar mecanismos de respuesta y recuperación.
+
+El NIST Cybersecurity Framework se relaciona con esta idea porque organiza la ciberseguridad en funciones como identificar, proteger, detectar, responder y recuperar. Según \textcite{white2022nist}, ``el marco NIST estructura actividades de ciberseguridad''. Esto permite entender la resiliencia como parte de un proceso continuo de gestión.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre resiliencia y funciones de ciberseguridad}
+\label{tab:resiliencia}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Relación con resiliencia} \\ \hline
+Identificar & Reconocer activos, riesgos y amenazas. \\ \hline
+Proteger & Aplicar controles para reducir la posibilidad de incidentes. \\ \hline
+Detectar & Identificar eventos anómalos o ataques. \\ \hline
+Responder & Actuar ante un incidente para contenerlo. \\ \hline
+Recuperar & Restaurar servicios y fortalecer el sistema después del incidente. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Conclusión}
+
+En esta clase se estudió la importancia de ISO 27000 como marco para gestionar la seguridad de la información y se relacionó con la valoración de riesgos y aplicación de controles. Además, se revisó la criptografía simétrica y su aplicación mediante AES en la práctica de laboratorio. Finalmente, la reflexión sobre resiliencia permitió comprender que la seguridad informática requiere prevención, respuesta y recuperación ante incidentes.
+
+\section{Semana 3 – Clase 5 (02/06/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender el funcionamiento general de la criptografía simétrica.
+    \item Identificar los algoritmos DES, 3DES y AES como métodos de cifrado simétrico.
+    \item Diferenciar las características principales de DES, 3DES y AES.
+    \item Relacionar la criptografía simétrica con el criptoanálisis.
+    \item Aplicar los conceptos revisados en la Práctica de Laboratorio N.° 3 sobre cifrado simétrico con OpenSSL.
+\end{itemize}
+
+\subsection{Reflexión}
+
+La reflexión de esta clase se relacionó con Jeff Bezos y su trayectoria empresarial. Su historia permitió analizar cómo una idea puede transformarse en un proyecto de gran impacto cuando existe visión, disciplina y capacidad de adaptación. En el ámbito tecnológico, este ejemplo se vincula con la necesidad de innovar sin perder de vista la seguridad, la calidad del servicio y la confianza de los usuarios.
+
+% Reflexión Semana 3 – Clase 5: Jeff Bezos
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\linewidth]{img/reflexion_jeff_bezos.png}
+    \caption{Jeff Bezos como ejemplo de visión, adaptación e innovación en plataformas digitales.}
+    \label{fig:reflexion_jeff_bezos}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Aspectos principales de la reflexión sobre Jeff Bezos}
+\label{tab:bezos_reflexion}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Aspecto} & \textbf{Relación con la formación profesional} \\ \hline
+Visión & Permite planificar soluciones tecnológicas con objetivos claros. \\ \hline
+Innovación & Impulsa la creación de nuevos servicios y modelos de negocio. \\ \hline
+Adaptación & Ayuda a responder frente a cambios del mercado o de la tecnología. \\ \hline
+Confianza & Es fundamental para que los usuarios utilicen plataformas digitales. \\ \hline
+Seguridad & Protege la información y fortalece la credibilidad de un sistema. \\ \hline
+\end{tabular}
+\end{table}
+
+Esta reflexión se relaciona con la criptografía simétrica porque muchas plataformas digitales dependen del cifrado para proteger datos sensibles. Por ello, el crecimiento tecnológico debe ir acompañado de medidas de seguridad que garanticen confidencialidad y confianza.
+
+\subsection{Desarrollo}
+
+\subsubsection{Criptografía simétrica}
+
+La criptografía simétrica es un método de protección de información en el que se utiliza la misma clave para cifrar y descifrar un mensaje, archivo o dato. Esto significa que tanto el emisor como el receptor deben conocer la clave secreta.
+
+Según \textcite{sandoval2014criptografia}, ``la criptografía permite proteger información mediante claves''. Esto significa que la seguridad del mensaje depende tanto del algoritmo utilizado como del manejo adecuado de la clave.
+
+Este tipo de cifrado es eficiente para proteger grandes volúmenes de información, pero presenta un problema importante: la distribución segura de la clave. Si la clave es interceptada o compartida de forma insegura, el contenido cifrado puede quedar comprometido.
+
+\begin{table}[H]
+\centering
+\caption{Características de la criptografía simétrica}
+\label{tab:simetrica_caracteristicas}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Característica} & \textbf{Descripción} \\ \hline
+Clave & Se usa la misma clave para cifrar y descifrar. \\ \hline
+Velocidad & Es rápida y eficiente para grandes cantidades de datos. \\ \hline
+Uso común & Protección de archivos, discos, bases de datos y comunicaciones. \\ \hline
+Riesgo principal & La clave debe compartirse y protegerse adecuadamente. \\ \hline
+Ejemplos & DES, 3DES y AES. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/esquema_criptografia_simetrica.png}
+    \caption{Esquema básico del cifrado y descifrado en criptografía simétrica.}
+    \label{fig:esquema_criptografia_simetrica}
+\end{figure}
+
+% Gráfico recomendado:
+% img/esquema_criptografia_simetrica.png
+% Puede mostrar: Mensaje original + clave secreta -> cifrado -> mensaje cifrado -> misma clave -> descifrado.
+
+\subsubsection{DES, 3DES y AES}
+
+Durante la clase se revisaron tres algoritmos importantes de criptografía simétrica: DES, 3DES y AES.
+
+DES significa \textit{Data Encryption Standard}, en español, Estándar de Cifrado de Datos. Fue uno de los algoritmos simétricos más conocidos, pero actualmente se considera inseguro debido al tamaño limitado de su clave.
+
+3DES significa \textit{Triple Data Encryption Standard}, en español, Triple Estándar de Cifrado de Datos. Este algoritmo aplica DES varias veces para aumentar la seguridad, aunque resulta menos eficiente que algoritmos modernos.
+
+AES significa \textit{Advanced Encryption Standard}, en español, Estándar de Cifrado Avanzado. Es uno de los algoritmos simétricos más utilizados actualmente y puede trabajar con claves de 128, 192 y 256 bits.
+
+Según \textcite{vargas2015comparacion}, ``DES, AES y 3DES son algoritmos de criptografía simétrica''. Esto permite compararlos como alternativas de cifrado que utilizan una clave secreta para proteger información.
+
+\begin{table}[H]
+\centering
+\caption{Comparación general entre DES, 3DES y AES}
+\label{tab:des_3des_aes}
+\begin{tabular}{|p{0.18\linewidth}|p{0.28\linewidth}|p{0.34\linewidth}|p{0.12\linewidth}|}
+\hline
+\textbf{Algoritmo} & \textbf{Significado} & \textbf{Característica principal} & \textbf{Uso actual} \\ \hline
+DES & Data Encryption Standard / Estándar de Cifrado de Datos & Usa una clave corta y actualmente es vulnerable. & No recomendado \\ \hline
+3DES & Triple Data Encryption Standard / Triple Estándar de Cifrado de Datos & Aplica DES varias veces para aumentar seguridad. & Limitado \\ \hline
+AES & Advanced Encryption Standard / Estándar de Cifrado Avanzado & Permite claves de 128, 192 y 256 bits. & Recomendado \\ \hline
+\end{tabular}
+\end{table}
+
+% \begin{figure}[H]
+%     \centering
+%     \includegraphics[width=0.95\linewidth]{img/comparacion_des_3des_aes.png}
+%     \caption{Comparación general entre los algoritmos simétricos DES, 3DES y AES.}
+%     \label{fig:comparacion_des_3des_aes}
+% \end{figure}
+
+% Gráfico recomendado:
+% img/comparacion_des_3des_aes.png
+% Puede ser una tabla visual con nivel de seguridad y eficiencia.
+
+\subsubsection{Criptoanálisis}
+
+El criptoanálisis estudia técnicas para analizar o romper sistemas criptográficos sin conocer la clave original. Su objetivo no siempre es atacar, sino también evaluar la fortaleza de los algoritmos y detectar debilidades antes de que sean explotadas.
+
+Según \textcite{castro2019criptoanalisis}, ``el criptoanálisis busca estudiar debilidades de sistemas criptográficos''. Esto significa que permite comprobar si un mecanismo de cifrado puede resistir ataques como fuerza bruta, análisis estadístico o explotación de errores de implementación.
+
+En el caso de DES, el criptoanálisis y el aumento del poder computacional evidenciaron que su clave era insuficiente para estándares modernos. Por esta razón, algoritmos como AES se consideran más adecuados para proteger información actual.
+
+\subsubsection{Práctica de Laboratorio N.° 3}
+
+La Práctica de Laboratorio N.° 3 se centró en la criptografía simétrica utilizando OpenSSL en Kali Linux. En esta práctica se aplicó el algoritmo AES para cifrar y descifrar archivos, verificando que el contenido original no pudiera interpretarse sin la clave correcta.
+
+OpenSSL permitió ejecutar comandos de cifrado desde la terminal, lo que facilitó observar el proceso de protección de un archivo en un entorno Linux. Además, la práctica permitió comprender que la seguridad de AES depende de una implementación correcta y de la adecuada gestión de la clave.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre teoría y práctica de laboratorio}
+\label{tab:lab3_simetrica}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Concepto revisado} & \textbf{Aplicación en laboratorio} \\ \hline
+Criptografía simétrica & Se usó una misma clave para cifrar y descifrar. \\ \hline
+AES & Se aplicó como algoritmo principal de cifrado. \\ \hline
+OpenSSL & Se utilizó como herramienta en Kali Linux. \\ \hline
+Gestión de clave & Se reconoció que la contraseña debe mantenerse protegida. \\ \hline
+Verificación & Se comprobó que el archivo descifrado recuperó el contenido original. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Conclusión}
+
+En esta clase se comprendió el funcionamiento de la criptografía simétrica y se compararon algoritmos como DES, 3DES y AES. Además, se reconoció que el criptoanálisis permite evaluar la seguridad de los sistemas criptográficos y explicar por qué algunos algoritmos antiguos ya no son recomendables. La práctica con OpenSSL permitió relacionar estos conceptos con el cifrado y descifrado de archivos en Linux.
+
+\section{Semana 3 – Clase 6 (04/06/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender el funcionamiento general de la criptografía asimétrica.
+    \item Identificar protocolos que utilizan criptografía asimétrica, como HTTPS, SSH, PGP y GPG.
+    \item Reconocer algoritmos asimétricos como RSA y criptografía de curva elíptica.
+    \item Comprender el rol de las autoridades certificadoras dentro de la confianza digital.
+    \item Relacionar la criptografía asimétrica con la Práctica de Laboratorio N.° 4.
+    \item Analizar la importancia de SOAR y la automatización en ciberseguridad.
+\end{itemize}
+
+\subsection{Reflexión}
+
+La reflexión de esta clase se relacionó con Mark Zuckerberg y el impacto de las plataformas digitales en la sociedad. Su trayectoria permitió analizar cómo una solución tecnológica puede crecer rápidamente y transformar la forma en que las personas se comunican, comparten información y construyen comunidades digitales.
+
+% Reflexión Semana 3 – Clase 6: Mark Zuckerberg
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\linewidth]{img/reflexion_mark_zuckerberg.png}
+    \caption{Mark Zuckerberg como referencia del impacto de las plataformas digitales y la responsabilidad sobre los datos.}
+    \label{fig:reflexion_mark_zuckerberg}
+\end{figure}
+
+\begin{itemize}
+    \item La innovación tecnológica puede generar cambios sociales amplios.
+    \item El crecimiento de una plataforma exige responsabilidad sobre los datos de los usuarios.
+    \item La privacidad y la seguridad deben considerarse desde el diseño del sistema.
+    \item La confianza digital es clave para que los usuarios utilicen servicios en línea.
+    \item La automatización ayuda a responder mejor ante incidentes de seguridad.
+\end{itemize}
+
+Esta reflexión se relaciona con la criptografía asimétrica porque muchos servicios digitales necesitan autenticación, intercambio seguro de claves y protección de comunicaciones. Por ello, el desarrollo de plataformas debe acompañarse de controles técnicos y éticos que protejan a los usuarios.
+
+\subsection{Desarrollo}
+
+\subsubsection{Criptografía asimétrica}
+
+La criptografía asimétrica utiliza dos claves relacionadas matemáticamente: una clave pública y una clave privada. La clave pública puede compartirse, mientras que la clave privada debe mantenerse protegida.
+
+Según \textcite{kisbye2005claves}, ``en los sistemas de clave pública cada usuario posee dos claves''. Esto significa que no es necesario compartir una clave secreta previamente, como ocurre en la criptografía simétrica.
+
+En este modelo, la clave pública puede utilizarse para cifrar información o verificar una firma, mientras que la clave privada permite descifrar información o generar firmas digitales.
+
+\begin{table}[H]
+\centering
+\caption{Funciones de las claves en criptografía asimétrica}
+\label{tab:claves_asimetricas}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Clave} & \textbf{Función principal} \\ \hline
+Clave pública & Puede compartirse y se usa para cifrar o verificar. \\ \hline
+Clave privada & Debe protegerse y se usa para descifrar o firmar. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/esquema_criptografia_asimetrica.png}
+    \caption{Esquema básico de la criptografía asimétrica con clave pública y clave privada.}
+    \label{fig:esquema_criptografia_asimetrica}
+\end{figure}
+
+% Gráfico recomendado:
+% img/esquema_criptografia_asimetrica.png
+% Puede mostrar: clave pública -> cifrado / clave privada -> descifrado.
+
+\subsubsection{Protocolos relacionados}
+
+Durante la clase se revisaron varios acrónimos relacionados con seguridad y criptografía:
+
+\begin{table}[H]
+\centering
+\caption{Protocolos y herramientas relacionados con criptografía asimétrica}
+\label{tab:protocolos_asimetricos}
+\begin{tabular}{|p{0.18\linewidth}|p{0.34\linewidth}|p{0.38\linewidth}|}
+\hline
+\textbf{Acrónimo} & \textbf{Significado inglés / español} & \textbf{Definición breve} \\ \hline
+HTTPS & HyperText Transfer Protocol Secure / Protocolo Seguro de Transferencia de Hipertexto & Protege la comunicación web mediante TLS/SSL. \\ \hline
+SSH & Secure Shell / Intérprete de Comandos Seguro & Permite acceso remoto seguro a sistemas. \\ \hline
+PGP & Pretty Good Privacy / Privacidad Bastante Buena & Permite cifrar archivos y correos electrónicos. \\ \hline
+GPG & GNU Privacy Guard / Guardia de Privacidad GNU & Implementación libre de OpenPGP para cifrado y firma. \\ \hline
+TLS/SSL & Transport Layer Security / Secure Sockets Layer; Seguridad de la Capa de Transporte / Capa de Conexión Segura & Protege comunicaciones en red mediante certificados y cifrado. \\ \hline
+IPsec & Internet Protocol Security / Seguridad del Protocolo de Internet & Protege comunicaciones a nivel de red. \\ \hline
+\end{tabular}
+\end{table}
+
+Según \textcite{schwenk2022pgp}, ``PGP permite cifrado de archivos y mensajes''. Esto se relaciona con la clase porque muestra una aplicación práctica de la criptografía asimétrica para proteger información compartida.
+
+\subsubsection{RSA y criptografía de curva elíptica}
+
+RSA significa \textit{Rivest-Shamir-Adleman}, en español se mantiene como el nombre de sus creadores. Es un algoritmo de criptografía asimétrica basado en la dificultad de factorizar números grandes.
+
+Según \textcite{milanov2009rsa}, ``RSA es un criptosistema de clave pública''. Esto significa que utiliza un par de claves para realizar operaciones de cifrado, descifrado o firma digital.
+
+EC significa \textit{Elliptic Curve}, en español, curva elíptica. La criptografía de curva elíptica utiliza operaciones matemáticas sobre curvas para ofrecer seguridad con claves más pequeñas en comparación con otros métodos asimétricos.
+
+\begin{table}[H]
+\centering
+\caption{Algoritmos asimétricos revisados}
+\label{tab:rsa_ec}
+\begin{tabular}{|p{0.2\linewidth}|p{0.35\linewidth}|p{0.35\linewidth}|}
+\hline
+\textbf{Algoritmo} & \textbf{Significado} & \textbf{Base de seguridad} \\ \hline
+RSA & Rivest-Shamir-Adleman & Factorización de números primos grandes. \\ \hline
+EC & Elliptic Curve / Curva Elíptica & Operaciones matemáticas sobre curvas elípticas. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{CA y certificados}
+
+CA significa \textit{Certificate Authority}, en español, Autoridad Certificadora. Una CA es una entidad encargada de emitir y validar certificados digitales, permitiendo asociar una identidad con una clave pública.
+
+La autoridad certificadora cumple un papel importante en la confianza digital, ya que permite verificar que una clave pública pertenece realmente a una entidad, servidor o usuario. Sin este mecanismo, sería difícil confirmar si una comunicación segura se está realizando con el destinatario correcto.
+
+\subsubsection{Práctica de Laboratorio N.° 4}
+
+La Práctica de Laboratorio N.° 4 se relacionó con la criptografía asimétrica utilizando OpenSSL. En esta práctica se generaron claves RSA, se cifró un archivo con la clave pública y se descifró con la clave privada.
+
+Esta actividad permitió observar de forma práctica cómo funciona el modelo de clave pública y clave privada. Además, permitió comprender que la criptografía asimétrica es importante para proteger comunicaciones, autenticar entidades y facilitar mecanismos como certificados digitales y firmas.
+
+\subsubsection{SOAR y automatización en ciberseguridad}
+
+SOAR significa \textit{Security Orchestration, Automation and Response}, en español, Orquestación, Automatización y Respuesta de Seguridad. Este enfoque integra herramientas, procesos y acciones automáticas para responder de forma más rápida ante incidentes de seguridad.
+
+La automatización en ciberseguridad es importante porque reduce el tiempo de respuesta, ayuda a priorizar alertas y permite ejecutar acciones repetitivas sin depender totalmente de intervención manual.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre SOAR y respuesta ante incidentes}
+\label{tab:soar}
+\begin{tabular}{|p{0.24\linewidth}|p{0.66\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Función} \\ \hline
+Orquestación & Integra herramientas de seguridad y coordina procesos. \\ \hline
+Automatización & Ejecuta tareas repetitivas de forma automática. \\ \hline
+Respuesta & Permite actuar frente a incidentes de manera rápida y ordenada. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{img/soar_ciberseguridad.png}
+    \caption{Flujo general de SOAR para la automatización de respuesta en ciberseguridad.}
+    \label{fig:soar_ciberseguridad}
+\end{figure}
+
+% Gráfico recomendado:
+% img/soar_ciberseguridad.png
+% Puede mostrar: alerta -> análisis -> respuesta automática -> reporte.
+
+\subsection{Conclusión}
+
+En esta clase se revisó el funcionamiento de la criptografía asimétrica y su aplicación en protocolos como HTTPS, SSH, PGP y GPG. También se analizaron algoritmos como RSA y criptografía de curva elíptica, destacando su importancia en autenticación, certificados y comunicaciones seguras. Finalmente, se reconoció que SOAR y la automatización fortalecen la ciberseguridad al mejorar la respuesta ante incidentes.
+
+\section{Semana 4 – Clase 7 (09/06/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Identificar aplicaciones prácticas de la criptografía asimétrica y de las funciones hash.
+    \item Diferenciar firma digital y firma electrónica.
+    \item Comprender el funcionamiento general de un certificado digital.
+    \item Reconocer el rol de una autoridad certificadora dentro de la confianza digital.
+    \item Explicar la función de una PKI en la gestión de claves públicas.
+    \item Relacionar estos conceptos con el taller de RSA desarrollado en clase.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se compartió la anécdota de Pedro, un ecuatoriano que trabajaba vendiendo pinchos en Mayagüez, Puerto Rico. El relato mostró cómo una actividad aparentemente sencilla puede convertirse en una fuente de progreso cuando existe constancia, calidad y buena atención al cliente.
+
+% Reflexión Semana 4 – Clase 7: Pedro el pinchero
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.72\linewidth]{img/reflexion_pedro_pinchero.png}
+    \caption{Reflexión sobre calidad, servicio, precio y perseverancia a partir de la historia de Pedro el pinchero.}
+    \label{fig:reflexion_pedro_pinchero}
+\end{figure}
+
+La reflexión permitió comprender que el éxito no depende únicamente del tipo de trabajo realizado, sino de la forma en que se entrega un producto o servicio. Pedro logró mantenerse frente a la competencia porque ofrecía calidad, buen trato y un precio adecuado. Esto demuestra que la confianza se construye con acciones consistentes.
+
+\begin{table}[H]
+\centering
+\caption{Elementos de la reflexión sobre calidad y confianza}
+\label{tab:pedro_reflexion}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Aprendizaje} \\ \hline
+Producto & Debe responder a una necesidad real y mantener calidad constante. \\ \hline
+Servicio & La atención y la responsabilidad fortalecen la confianza del cliente. \\ \hline
+Precio & Debe ser coherente con el valor que se ofrece. \\ \hline
+Competencia & Se enfrenta con mejora continua, no solo con reducción de costos. \\ \hline
+Perseverancia & Permite sostener un proyecto incluso cuando aparecen obstáculos. \\ \hline
+\end{tabular}
+\end{table}
+
+Esta reflexión se relaciona con la seguridad informática porque la confianza también es un elemento central en los sistemas digitales. Así como un cliente confía en un servicio por su calidad, los usuarios confían en una plataforma cuando esta protege su información mediante mecanismos como certificados digitales, firmas, claves públicas y controles criptográficos.
+
+\subsection{Desarrollo}
+
+\subsubsection{Aplicaciones prácticas de la criptografía}
+
+La criptografía se aplica en múltiples escenarios tecnológicos, como protección de comunicaciones, autenticación de usuarios, firma de documentos, intercambio seguro de claves y verificación de integridad.
+
+Según \textcite{palacios2006aplicaciones}, ``la criptografía tiene aplicaciones prácticas en la protección de información''. Esto significa que no se limita a la teoría matemática, sino que se utiliza en sistemas reales para resguardar datos y generar confianza.
+
+Según \textcite{marrero2003criptografia}, ``la criptografía constituye un elemento de la seguridad informática''. Esto permite entender que los mecanismos criptográficos forman parte de una estrategia más amplia para proteger sistemas, redes y documentos digitales.
+
+\begin{table}[H]
+\centering
+\caption{Aplicaciones de la criptografía en seguridad informática}
+\label{tab:aplicaciones_criptografia}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Aplicación} & \textbf{Uso principal} \\ \hline
+Cifrado de datos & Protege la confidencialidad de archivos y comunicaciones. \\ \hline
+Funciones hash & Permiten verificar integridad mediante una huella digital. \\ \hline
+Firma digital & Garantiza autenticidad, integridad y no repudio. \\ \hline
+Certificados digitales & Vinculan una identidad con una clave pública. \\ \hline
+Autenticación & Ayuda a comprobar la identidad de usuarios o servidores. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/aplicaciones_criptografia.png}
+    \caption{Aplicaciones prácticas de la criptografía en seguridad informática.}
+    \label{fig:aplicaciones_criptografia}
+\end{figure}
+
+% Gráfico recomendado:
+% img/aplicaciones_criptografia.png
+% Puede mostrar: cifrado, hash, firma digital, certificados y autenticación.
+
+\subsubsection{Criptografía asimétrica y hash}
+
+La criptografía asimétrica utiliza dos claves: una clave pública y una clave privada. La clave pública puede compartirse, mientras que la clave privada debe mantenerse protegida. Este modelo se utiliza en certificados digitales, firmas digitales y comunicación segura.
+
+Las funciones hash, en cambio, generan una huella digital de los datos. No están diseñadas para descifrar información, sino para verificar si un archivo o mensaje fue modificado.
+
+Según \textcite{sanjuan2012criptografia}, ``la criptografía busca proteger la información frente a accesos no autorizados''. En este contexto, la criptografía asimétrica permite autenticación y cifrado, mientras que el hash permite comprobar integridad.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre criptografía asimétrica y hash}
+\label{tab:asimetrica_hash}
+\begin{tabular}{|p{0.28\linewidth}|p{0.32\linewidth}|p{0.30\linewidth}|}
+\hline
+\textbf{Mecanismo} & \textbf{Función} & \textbf{Ejemplo de uso} \\ \hline
+Criptografía asimétrica & Usa clave pública y clave privada. & RSA, certificados digitales, firmas. \\ \hline
+Hash & Genera una huella digital no reversible. & Verificación de integridad con SHA-256. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Firma digital}
+
+La firma digital es un mecanismo criptográfico que permite verificar la autenticidad e integridad de un documento o mensaje. Generalmente, se calcula un hash del documento y luego este valor se firma con la clave privada del emisor.
+
+Según \textcite{cuno2015firma}, ``la firma digital permite identificar al autor de un documento''. Esto significa que una firma digital ayuda a comprobar que el documento proviene de quien posee la clave privada correspondiente.
+
+La firma digital también aporta no repudio, porque el firmante no puede negar fácilmente que utilizó su clave privada para firmar el documento.
+
+\begin{table}[H]
+\centering
+\caption{Propiedades de la firma digital}
+\label{tab:firma_digital_propiedades}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Propiedad} & \textbf{Descripción} \\ \hline
+Integridad & Permite detectar si el documento fue modificado. \\ \hline
+Autenticidad & Permite comprobar la identidad del firmante. \\ \hline
+No repudio & Dificulta que el firmante niegue su participación. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{img/esquema_firma_digital.png}
+    \caption{Proceso general de generación y verificación de una firma digital.}
+    \label{fig:esquema_firma_digital}
+\end{figure}
+
+% Gráfico recomendado:
+% img/esquema_firma_digital.png
+% Puede mostrar: documento -> hash -> firma con clave privada -> verificación con clave pública.
+
+\subsubsection{Firma electrónica y firma digital}
+
+La firma electrónica es un concepto más amplio que representa cualquier mecanismo electrónico usado para expresar aceptación, autorización o identidad. La firma digital, en cambio, es un tipo específico de firma electrónica que utiliza criptografía de clave pública.
+
+Según \textcite{reyes2004firma}, ``la firma electrónica se relaciona con entidades de certificación''. Esto indica que la validez de una firma puede depender de mecanismos técnicos y legales que permitan asociarla con una persona o entidad.
+
+En consecuencia, todas las firmas digitales pueden considerarse firmas electrónicas, pero no todas las firmas electrónicas son firmas digitales.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre firma electrónica y firma digital}
+\label{tab:firma_electronica_digital}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Tipo de firma} & \textbf{Descripción} \\ \hline
+Firma electrónica & Concepto general. Puede incluir aceptación mediante medios electrónicos, códigos, imágenes o mecanismos digitales. \\ \hline
+Firma digital & Tipo específico de firma electrónica basada en criptografía, hash, clave privada y verificación con clave pública. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Certificado digital}
+
+Un certificado digital es un documento electrónico que vincula una identidad con una clave pública. Este vínculo permite que otras personas o sistemas confíen en que una clave pública pertenece realmente a un usuario, servidor u organización.
+certificado 
+Según \textcite{velasco2006criptografia}, ``la criptografía es una necesidad moderna''. Esto se refleja en el uso de certificados digitales, ya que las comunicaciones actuales requieren mecanismos para verificar identidades y proteger datos.
+
+Un certificado digital suele contener información como el propietario, la clave pública, el emisor, el período de validez y la firma de la autoridad certificadora.
+
+\subsubsection{CA: Certificate Authority / Autoridad Certificadora}
+
+CA significa \textit{Certificate Authority}, en español, Autoridad Certificadora. Es la entidad encargada de emitir, validar y revocar certificados digitales. Su función principal es establecer confianza entre una identidad y una clave pública.
+
+Una CA actúa como tercero confiable. Si una autoridad certificadora firma un certificado, otros sistemas pueden verificar esa firma y decidir si confían en el certificado presentado.
+
+\begin{table}[H]
+\centering
+\caption{Funciones principales de una autoridad certificadora}
+\label{tab:autoridad_certificadora}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Emitir certificados & Genera certificados para usuarios, servidores u organizaciones. \\ \hline
+Validar identidad & Comprueba que la entidad solicitante sea legítima. \\ \hline
+Firmar certificados & Usa su clave privada para firmar certificados emitidos. \\ \hline
+Revocar certificados & Invalida certificados comprometidos o vencidos. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{PKI: Public Key Infrastructure / Infraestructura de Clave Pública}
+
+PKI significa \textit{Public Key Infrastructure}, en español, Infraestructura de Clave Pública. Es el conjunto de procesos, políticas, claves, certificados y autoridades certificadoras que permiten administrar la confianza digital.
+
+Según \textcite{perlman1999pki}, ``PKI define modelos de confianza para claves públicas''. Esto significa que una PKI no solo genera certificados, sino que también establece cómo se confía en ellos y cómo se validan.
+
+En una PKI intervienen elementos como usuarios, claves públicas, claves privadas, certificados digitales, autoridades certificadoras y mecanismos de revocación.
+
+\begin{table}[H]
+\centering
+\caption{Componentes básicos de una PKI}
+\label{tab:pki_componentes}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Componente} & \textbf{Función} \\ \hline
+Clave privada & Se mantiene protegida y permite firmar o descifrar. \\ \hline
+Clave pública & Se comparte y permite verificar o cifrar. \\ \hline
+Certificado digital & Vincula una identidad con una clave pública. \\ \hline
+Autoridad certificadora & Emite y valida certificados digitales. \\ \hline
+Políticas de confianza & Definen cómo se emiten, usan y revocan certificados. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{img/esquema_pki.png}
+    \caption{Flujo básico de una Infraestructura de Clave Pública.}
+    \label{fig:esquema_pki}
+\end{figure}
+
+% Gráfico recomendado:
+% img/esquema_pki.png
+% Puede mostrar: Usuario -> CSR -> CA -> Certificado digital -> Verificación.
+
+\subsubsection{Taller de RSA}
+
+RSA significa \textit{Rivest-Shamir-Adleman}, nombre de sus creadores. Es un algoritmo de criptografía asimétrica basado en el uso de clave pública y clave privada.
+
+En el taller de RSA se relacionaron los conceptos de cifrado, descifrado, claves y factorización. El objetivo fue comprender que la seguridad de RSA depende de la dificultad de obtener los factores primos originales a partir de un número compuesto grande.
+
+Este taller permitió conectar la teoría de criptografía asimétrica con aplicaciones prácticas como certificados digitales, firmas y autenticación de usuarios o servidores.
+
+\subsection{Conclusión}
+
+En esta clase se analizaron aplicaciones prácticas de la criptografía, especialmente en mecanismos de firma digital, certificados y modelos de confianza. Además, se diferenció la firma electrónica de la firma digital, reconociendo que la firma digital utiliza criptografía para garantizar integridad, autenticidad y no repudio. Finalmente, el estudio de CA y PKI permitió comprender cómo se administra la confianza digital en sistemas modernos.
+
+\section{Semana 4 – Clase 8 (11/06/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Analizar la relación entre criptografía asimétrica, firma digital, firma electrónica y certificados digitales.
+    \item Comprender el propósito de una CSR dentro del proceso de emisión de certificados.
+    \item Identificar el rol de una autoridad certificadora en la validación de certificados digitales.
+    \item Comprender la función de una PKI en la administración de confianza digital.
+    \item Relacionar los conceptos revisados con la Práctica de Laboratorio N.° 5 sobre creación, validación y visualización de certificados digitales.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se compartió una experiencia relacionada con una donación tecnológica gestionada para la Universidad de las Fuerzas Armadas ESPE. El relato inició cuando se buscaba fortalecer el área de redes y telecomunicaciones mediante tres proyectos importantes: crear una academia Cisco, implementar equipos de conmutación de alta tecnología y modernizar la telefonía institucional mediante voz sobre IP.
+
+% Reflexión Semana 4 – Clase 8: Donación tecnológica para la ESPE
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.72\linewidth]{img/reflexion_donacion_tecnologica_espe.png}
+    \caption{Reflexión sobre gestión, iniciativa y búsqueda de oportunidades a partir de la donación tecnológica para la ESPE.}
+    \label{fig:reflexion_donacion_tecnologica_espe}
+\end{figure}
+
+Inicialmente se intentó obtener apoyo de Cisco, debido a su relación directa con tecnologías de redes. Sin embargo, la empresa indicó que no realizaba donaciones. Ante esta respuesta, no se abandonó la idea, sino que se buscó una nueva alternativa con la empresa 3Com. Esta gestión permitió que 3Com aceptara realizar una donación aproximada de 200 000 dólares en equipos tecnológicos para la universidad.
+
+La experiencia mostró que una puerta cerrada no significa el final de un proyecto. Al contrario, puede convertirse en una oportunidad para buscar nuevas opciones, presentar mejor una propuesta y demostrar iniciativa. También se destacó la importancia de exponer una idea de forma clara, con tablas, esquemas y argumentos técnicos, ya que una buena presentación puede influir en la aceptación de un proyecto.
+
+\begin{table}[H]
+\centering
+\caption{Ideas principales de la reflexión sobre la donación tecnológica}
+\label{tab:reflexion_donacion}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Aprendizaje} \\ \hline
+Iniciativa & Permite proponer proyectos que beneficien a una institución. \\ \hline
+Persistencia & Ayuda a continuar cuando una primera opción no funciona. \\ \hline
+Gestión & Requiere presentar ideas de forma clara, ordenada y convincente. \\ \hline
+Alternativas & Si una empresa no acepta, se pueden buscar nuevas oportunidades. \\ \hline
+Impacto institucional & Una buena gestión puede beneficiar a estudiantes, docentes y laboratorios. \\ \hline
+\end{tabular}
+\end{table}
+
+
+Esta reflexión se relaciona con la seguridad informática porque la confianza digital también requiere gestión, planificación y validación. Así como una institución necesita respaldo para confiar en una donación o proyecto tecnológico, un sistema digital necesita certificados, autoridades certificadoras y modelos PKI para confiar en identidades y comunicaciones.
+\subsection{Desarrollo}
+
+\subsubsection{Relación entre criptografía asimétrica, firma digital y certificados}
+
+La criptografía asimétrica permite trabajar con dos claves: una clave pública y una clave privada. Este modelo es la base para la creación de firmas digitales y certificados digitales, ya que permite verificar identidades sin compartir una clave secreta.
+
+Según \textcite{velasco2006criptografia}, ``la criptografía es una necesidad moderna''. Esto se evidencia en el uso de certificados digitales, debido a que las comunicaciones actuales requieren comprobar identidades y proteger información sensible.
+
+La firma digital utiliza la clave privada para firmar un documento o mensaje, mientras que la clave pública permite verificar esa firma. Por otro lado, el certificado digital permite vincular una identidad con una clave pública, generando confianza dentro de un sistema.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre conceptos criptográficos}
+\label{tab:relacion_cripto_certificados}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Concepto} & \textbf{Función principal} \\ \hline
+Criptografía asimétrica & Utiliza clave pública y clave privada para cifrar, descifrar, firmar o verificar. \\ \hline
+Firma digital & Permite comprobar autenticidad, integridad y no repudio. \\ \hline
+Certificado digital & Relaciona una identidad con una clave pública. \\ \hline
+Autoridad certificadora & Valida y firma certificados digitales. \\ \hline
+PKI & Administra claves, certificados y relaciones de confianza. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{CSR: Certificate Signing Request / Solicitud de Firma de Certificado}
+
+CSR significa \textit{Certificate Signing Request}, en español, Solicitud de Firma de Certificado. Es un archivo generado por una entidad que desea obtener un certificado digital. Este archivo contiene información de identidad y la clave pública que se desea certificar.
+
+La CSR no es todavía un certificado, sino una solicitud que debe ser revisada y firmada por una autoridad certificadora. En un entorno real, la CA verifica la información del solicitante antes de emitir el certificado.
+
+\begin{table}[H]
+\centering
+\caption{Contenido general de una CSR}
+\label{tab:csr_contenido}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Descripción} \\ \hline
+Clave pública & Clave que será asociada al certificado digital. \\ \hline
+Nombre común & Identidad principal, como dominio, servidor o entidad. \\ \hline
+Organización & Nombre de la institución o empresa solicitante. \\ \hline
+Ubicación & Datos como país, ciudad o provincia. \\ \hline
+Firma de la solicitud & Permite comprobar que la solicitud fue generada por quien posee la clave privada. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Certificado digital}
+
+Un certificado digital es un documento electrónico que vincula una clave pública con una identidad. Este vínculo permite que otros sistemas confíen en que la clave pública pertenece realmente a la entidad indicada.
+
+Según \textcite{reyes2004firma}, ``la firma electrónica se relaciona con entidades de certificación''. Esto se conecta con los certificados digitales porque una entidad certificadora puede validar la identidad asociada a una clave pública.
+
+Un certificado digital incluye campos como propietario, emisor, clave pública, fecha de validez, huella digital y firma de la autoridad certificadora.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/certificado_x509.png}
+    \caption{Estructura básica de un certificado digital X.509.}
+    \label{fig:certificado_x509}
+\end{figure}
+
+Como se observa en la Figura \ref{fig:certificado_x509}, el certificado X.509 organiza información clave para comprobar identidad, validez y confianza.
+
+\subsubsection{CA: Certificate Authority / Autoridad Certificadora}
+
+CA significa \textit{Certificate Authority}, en español, Autoridad Certificadora. Es la entidad encargada de emitir, firmar y revocar certificados digitales.
+
+La autoridad certificadora funciona como un tercero confiable. Su firma permite que otros usuarios o sistemas validen que un certificado pertenece a una entidad legítima.
+
+\begin{table}[H]
+\centering
+\caption{Funciones de una autoridad certificadora}
+\label{tab:ca_funciones_clase8}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Validar identidad & Comprueba que el solicitante sea legítimo. \\ \hline
+Emitir certificados & Genera certificados digitales para usuarios, servidores u organizaciones. \\ \hline
+Firmar certificados & Usa su clave privada para respaldar la validez del certificado. \\ \hline
+Revocar certificados & Invalida certificados vencidos, comprometidos o incorrectos. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{PKI: Public Key Infrastructure / Infraestructura de Clave Pública}
+
+PKI significa \textit{Public Key Infrastructure}, en español, Infraestructura de Clave Pública. Es el conjunto de tecnologías, políticas, certificados, claves y autoridades certificadoras que permiten administrar la confianza digital.
+
+Según \textcite{perlman1999pki}, ``PKI define modelos de confianza para claves públicas''. Esto significa que una PKI no solo emite certificados, sino que también establece cómo se validan, administran y revocan.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{img/esquema_pki.png}
+    \caption{Flujo básico de una Infraestructura de Clave Pública.}
+    \label{fig:esquema_pki_clase8}
+\end{figure}
+
+La Figura \ref{fig:esquema_pki_clase8} resume la relación entre usuario, CSR, autoridad certificadora, certificado digital y verificación. Esta estructura permite que los sistemas digitales confíen en identidades y claves públicas.
+
+\subsubsection{Práctica de Laboratorio N.° 5}
+
+La Práctica de Laboratorio N.° 5 se centró en la creación, validación y visualización de certificados digitales mediante OpenSSL. En esta actividad se generó una clave privada, una CSR y un certificado digital autofirmado.
+
+Además, se inspeccionó el certificado para identificar campos como el propietario, emisor, período de validez, clave pública y huella digital. También se aplicaron mecanismos de cifrado y firma digital para relacionar los certificados con la protección de información.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre conceptos y actividades de la Práctica de Laboratorio N.° 5}
+\label{tab:lab5_certificados}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Concepto} & \textbf{Actividad realizada} \\ \hline
+Clave privada & Se generó una clave RSA para firmar y proteger información. \\ \hline
+CSR & Se creó una solicitud de firma de certificado. \\ \hline
+Certificado digital & Se generó un certificado autofirmado con OpenSSL. \\ \hline
+Inspección X.509 & Se visualizaron campos del certificado digital. \\ \hline
+Firma digital & Se firmó un archivo y se verificó su integridad. \\ \hline
+Validación & Se comprobó la autenticidad e integridad mediante la clave pública. \\ \hline
+\end{tabular}
+\end{table}
+
+Esta práctica permitió comprender que los certificados digitales no son elementos aislados, sino parte de un proceso de confianza que involucra claves, solicitudes, autoridades certificadoras y verificación criptográfica.
+
+\subsection{Conclusión}
+
+En esta clase se comprendió la relación entre criptografía asimétrica, certificados digitales, firmas y modelos de confianza. La explicación de la CSR permitió identificar cómo se solicita un certificado digital, mientras que el análisis de CA y PKI mostró cómo se administra la confianza dentro de entornos digitales. Finalmente, la Práctica de Laboratorio N.° 5 permitió aplicar estos conceptos mediante OpenSSL, reforzando la importancia de los certificados en la seguridad informática.
+
+
+\end{document}

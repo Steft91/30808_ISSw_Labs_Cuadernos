@@ -1,0 +1,501 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 5\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Escaneo \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808 \\
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today \par}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+
+\section{Introducción}
+
+La fase de escaneo constituye una etapa fundamental dentro del Ethical Hacking y las evaluaciones de seguridad informática, ya que permite identificar hosts activos, puertos abiertos, servicios expuestos y posibles vulnerabilidades presentes en una infraestructura de red. A diferencia del reconocimiento pasivo, el escaneo implica una interacción directa con el objetivo mediante el envío controlado de paquetes de red.
+
+Herramientas como Nmap y Enum4linux permiten automatizar procesos de descubrimiento, enumeración y análisis de servicios, facilitando la identificación de posibles vectores de ataque iniciales. Estas técnicas son ampliamente utilizadas tanto en auditorías defensivas como en pruebas de penetración autorizadas.
+
+En esta práctica se trabajó dentro de un entorno virtual aislado utilizando máquinas Linux vulnerables y sistemas de prueba configurados en red interna. El objetivo principal fue analizar servicios expuestos, detectar versiones de software y realizar pruebas básicas de enumeración y análisis de vulnerabilidades utilizando scripts NSE de Nmap.
+
+La práctica fue desarrollada bajo principios éticos y académicos, utilizando únicamente entornos autorizados y controlados, respetando las normativas relacionadas con delitos informáticos y buenas prácticas de ciberseguridad.
+
+\subsection{Objetivo}
+
+Aplicar técnicas de escaneo y enumeración mediante herramientas de análisis de red para identificar hosts activos, servicios, versiones y posibles vulnerabilidades en un entorno virtual controlado.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender las diferencias entre reconocimiento activo, escaneo y enumeración de servicios.
+    
+    \item Utilizar Nmap para identificar hosts activos, puertos abiertos y versiones de servicios.
+    
+    \item Aplicar técnicas de detección de sistema operativo y análisis de vulnerabilidades mediante scripts NSE.
+    
+    \item Utilizar Enum4linux para enumerar información SMB y recursos compartidos.
+    
+    \item Analizar posibles vulnerabilidades presentes en servicios expuestos.
+    
+    \item Relacionar los hallazgos obtenidos con principios de seguridad informática y gestión de riesgos.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtualizado utilizando VirtualBox o VMware con red interna aislada para evitar tráfico hacia redes externas.
+
+\begin{itemize}
+    \item \textbf{Máquina atacante:} Kali Linux 2026.3.
+    
+    \item \textbf{Objetivo A:} Metasploitable 2 (Linux vulnerable).
+    
+    \item \textbf{Objetivo B:} Ubuntu Desktop / Windows Server de prueba.
+    
+    \item \textbf{Herramientas utilizadas:}
+    \begin{itemize}
+        \item \texttt{nmap}
+        \item \texttt{enum4linux}
+        \item \texttt{smbclient}
+        \item Scripts NSE de Nmap
+    \end{itemize}
+    
+    \item \textbf{Configuración de red:} Red interna o Host-Only.
+\end{itemize}
+
+\section{Marco Teórico}
+
+\subsection{Escaneo en ciberseguridad}
+
+El escaneo es una fase activa del reconocimiento que permite identificar hosts, puertos y servicios mediante el envío de paquetes de red. Según \textcite{lyon2009nmap}, ``Nmap utiliza paquetes IP sin procesar para determinar hosts disponibles, servicios y sistemas operativos''.
+
+El objetivo principal del escaneo es construir un mapa detallado de la infraestructura y detectar posibles puntos de entrada o configuraciones inseguras.
+
+\subsection{Escaneo SYN}
+
+El escaneo SYN (\texttt{-sS}) es una de las técnicas más utilizadas en Nmap debido a su eficiencia y bajo nivel de ruido. Este método inicia parcialmente el handshake TCP sin completar la conexión.
+
+Según \textcite{mcclure2009hacking}, ``el SYN scan es más discreto que un escaneo TCP completo porque no finaliza la conexión''.
+
+Este tipo de escaneo permite detectar puertos abiertos reduciendo la cantidad de registros generados en algunos sistemas.
+
+\subsection{Detección de servicios y versiones}
+
+La detección de versiones (\texttt{-sV}) permite identificar software y servicios específicos que se ejecutan en los puertos abiertos.
+
+Esta información es importante porque:
+\begin{itemize}
+    \item Permite identificar software vulnerable.
+    \item Facilita búsquedas de CVEs conocidas.
+    \item Ayuda a priorizar objetivos durante auditorías.
+\end{itemize}
+
+De acuerdo con \textcite{pittman2023comparative}, las herramientas de escaneo permiten catalogar servicios expuestos e identificar configuraciones potencialmente inseguras.
+
+\subsection{Detección de sistema operativo}
+
+La opción \texttt{-O} de Nmap utiliza técnicas de fingerprinting TCP/IP para estimar el sistema operativo del host objetivo.
+
+El análisis se basa en:
+\begin{itemize}
+    \item TTL
+    \item Respuestas TCP
+    \item Flags
+    \item Comportamiento de paquetes
+\end{itemize}
+
+Aunque la detección no siempre es exacta, proporciona información útil para comprender el entorno objetivo.
+
+\subsection{Scripts NSE y análisis de vulnerabilidades}
+
+Nmap incluye el motor NSE (\textit{Nmap Scripting Engine}), el cual permite automatizar pruebas de seguridad mediante scripts especializados.
+
+El conjunto de scripts \texttt{--script=vuln} permite:
+\begin{itemize}
+    \item Buscar vulnerabilidades conocidas.
+    \item Detectar configuraciones débiles.
+    \item Identificar credenciales por defecto.
+    \item Analizar servicios inseguros.
+\end{itemize}
+
+Según \textcite{lyon2009nmap}, los scripts NSE amplían significativamente las capacidades de auditoría y enumeración de Nmap.
+
+\subsection{Enumeración SMB}
+
+SMB (\textit{Server Message Block}) es un protocolo utilizado para compartir archivos y recursos en redes Windows y Linux.
+
+Herramientas como \texttt{enum4linux} permiten enumerar:
+\begin{itemize}
+    \item Usuarios
+    \item Grupos
+    \item Recursos compartidos
+    \item Información NetBIOS
+\end{itemize}
+
+Microsoft indica que SMB es un componente central para compartir archivos y acceso a recursos dentro de redes Windows. :contentReference[oaicite:0]{index=0}
+
+\subsection{Relación con la triada CIA}
+
+La exposición de servicios y vulnerabilidades puede afectar distintos principios de seguridad:
+
+\begin{itemize}
+    \item \textbf{Confidencialidad:} exposición de usuarios, servicios y recursos compartidos.
+    
+    \item \textbf{Integridad:} posibilidad de explotación o modificación de sistemas vulnerables.
+    
+    \item \textbf{Disponibilidad:} riesgo de interrupción de servicios críticos mediante ataques dirigidos.
+\end{itemize}
+
+Por ello, la fase de escaneo representa una etapa clave tanto para auditorías defensivas como para pruebas de penetración controladas.
+
+\section{Desarrollo}
+
+\subsection{Paso 1: Reconocimiento inicial y descubrimiento de hosts}
+
+Inicialmente se verificó la conectividad entre las máquinas virtuales del laboratorio mediante pruebas de red básicas.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+ping 192.168.56.11
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/pingmeta.png}
+    \caption{Verificación de conectividad hacia Metasploitable 2}
+\end{figure}
+
+Posteriormente se realizó un barrido de red utilizando Nmap para identificar hosts activos dentro del segmento configurado en la red interna del laboratorio.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -sn 192.168.56.0/24
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapsn.png}
+    \caption{Descubrimiento de hosts activos mediante Nmap}
+\end{figure}
+
+El reconocimiento permitió identificar las máquinas activas dentro de la red aislada, incluyendo Kali Linux, Metasploitable 2 y el sistema Ubuntu utilizado como objetivo SMB.
+
+\subsection{Paso 2: Escaneo activo de puertos y servicios}
+
+A continuación se realizó un escaneo SYN con detección de versiones y sistema operativo sobre Metasploitable 2.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+sudo nmap -sS -sV -O 192.168.56.11
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapSSO.png}
+    \caption{Escaneo SYN con detección de servicios y sistema operativo}
+\end{figure}
+
+Durante el análisis se identificaron múltiples puertos abiertos y servicios activos como:
+
+\begin{itemize}
+    \item FTP
+    \item SSH
+    \item Telnet
+    \item HTTP
+    \item Samba/SMB
+\end{itemize}
+
+La opción \texttt{-sV} permitió identificar versiones específicas de servicios, mientras que \texttt{-O} realizó una estimación remota del sistema operativo del host objetivo.
+
+\subsection{Paso 3: Enumeración SMB mediante Enum4linux}
+
+Posteriormente se realizó enumeración SMB utilizando la herramienta \texttt{enum4linux} sobre el sistema Ubuntu o Windows configurado como Objetivo B.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+enum4linux -a 192.168.56.12
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/enumMeta.png}
+    \caption{Enumeración SMB utilizando enum4linux}
+\end{figure}
+
+La herramienta intentó identificar:
+
+\begin{itemize}
+    \item Usuarios válidos
+    \item Recursos compartidos
+    \item Información NetBIOS
+    \item Workgroup o dominio
+\end{itemize}
+
+Aunque algunos servicios rechazaron conexiones o limitaron el acceso, fue posible obtener información básica del host objetivo y validar la presencia del servicio SMB.
+
+\subsection{Paso 4: Escaneo rápido de vulnerabilidades}
+
+Se ejecutó un escaneo rápido utilizando Nmap sobre los puertos más comunes para identificar servicios activos y posibles vulnerabilidades iniciales.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -F -sV -v 192.168.56.11
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapfast.png}
+    \caption{Escaneo rápido de puertos y servicios mediante Nmap}
+\end{figure}
+
+La opción \texttt{-F} permitió acelerar el análisis utilizando únicamente los puertos más comunes, mientras que \texttt{-sV} facilitó la identificación de versiones de servicios potencialmente vulnerables.
+
+\subsection{Paso 5: Escaneo de vulnerabilidades mediante NSE}
+
+Posteriormente se ejecutó el conjunto de scripts NSE relacionados con vulnerabilidades.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+sudo nmap -sV --script=vuln -v 192.168.56.11
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapvuln.png}
+    \caption{Análisis de vulnerabilidades mediante scripts NSE}
+\end{figure}
+
+Durante el análisis se identificaron posibles vulnerabilidades y configuraciones débiles asociadas a distintos servicios expuestos.
+
+Entre los hallazgos reportados por los scripts NSE se incluyeron:
+
+\begin{itemize}
+    \item Posibles vulnerabilidades conocidas
+    \item Configuraciones inseguras
+    \item Servicios obsoletos
+    \item Información de banners
+\end{itemize}
+
+La automatización mediante NSE permitió obtener información útil para priorizar posibles vectores de ataque en un entorno controlado.
+
+\subsection{Paso 6: Fingerprinting y detección avanzada}
+
+A continuación se realizó un escaneo avanzado utilizando la opción \texttt{-A} de Nmap.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+sudo nmap -A -T4 192.168.56.11
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nmapadvanced.png}
+    \caption{Escaneo avanzado mediante Nmap}
+\end{figure}
+
+El escaneo avanzado permitió obtener:
+
+\begin{itemize}
+    \item Detección de sistema operativo
+    \item Traceroute
+    \item Scripts NSE automáticos
+    \item Información detallada de servicios
+\end{itemize}
+
+La opción \texttt{-T4} incrementó la velocidad de análisis dentro del entorno controlado del laboratorio.
+
+\subsection{Paso 7: Escaneo de vulnerabilidades web}
+
+Posteriormente se ejecutaron scripts NSE enfocados en servicios HTTP para identificar posibles vulnerabilidades web.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -p 80,443 --script 
+"http-enum,http-vuln*" -v 192.168.56.11
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/httpvuln.png}
+    \caption{Escaneo de vulnerabilidades web mediante NSE}
+\end{figure}
+
+El análisis permitió identificar:
+
+\begin{itemize}
+    \item Directorios web
+    \item Endpoints HTTP
+    \item Información del servidor web
+    \item Posibles vulnerabilidades relacionadas con servicios HTTP
+\end{itemize}
+
+\subsection{Paso 8: Escaneo SSL/TLS}
+
+Finalmente se realizó un análisis básico de configuraciones SSL/TLS utilizando scripts NSE.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap --script ssl-enum-ciphers -p 443 192.168.56.11
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/sslscan.png}
+    \caption{Análisis SSL/TLS mediante ssl-enum-ciphers}
+\end{figure}
+
+El análisis permitió verificar protocolos, cifrados y configuraciones relacionadas con SSL/TLS.
+
+\subsection{Análisis de resultados}
+
+\begin{table}[H]
+\centering
+\caption{Resultados obtenidos durante el escaneo y enumeración}
+\begin{tabular}{|p{3cm}|p{5cm}|}
+\hline
+\textbf{Elemento identificado} & \textbf{Resultado observado} \\ \hline
+
+Host objetivo & Metasploitable 2 (192.168.200.5) \\ \hline
+
+Sistema operativo detectado & Linux 2.6.X estimado mediante fingerprinting de Nmap \\ \hline
+
+Distancia de red & 1 salto de red \\ \hline
+
+Puertos abiertos principales & 21, 22, 23, 25, 53, 80, 111, 139, 445, 512, 513, 514, 1099, 1524, 2049, 2121, 3306, 5432, 5900, 6000, 6667, 8009 y 8180 \\ \hline
+
+Servicios detectados & FTP, SSH, Telnet, SMTP, DNS, HTTP, SMB, MySQL, PostgreSQL, VNC, IRC y Tomcat \\ \hline
+
+Versión FTP & vsftpd 2.3.4 \\ \hline
+
+Versión SSH & OpenSSH 4.7p1 Debian Ubuntu \\ \hline
+
+Servidor web & Apache httpd 2.2.8 Ubuntu DAV/2 \\ \hline
+
+Servicios inseguros observados & Telnet, rsh y FTP con login anónimo habilitado \\ \hline
+
+Enumeración SMB & Se identificó el workgroup WORKGROUP y servicios NetBIOS activos \\ \hline
+
+Sesiones SMB & El servidor permitió sesiones nulas mediante enum4linux \\ \hline
+
+Servicios web detectados & TikiWiki, phpMyAdmin, directorios indexados y páginas de prueba \\ \hline
+
+Vulnerabilidades observadas & NSE reportó posibles configuraciones inseguras y servicios obsoletos \\ \hline
+
+Exposición general & El host presentó una gran cantidad de servicios vulnerables expuestos simultáneamente \\ \hline
+
+\end{tabular}
+\end{table}
+
+El análisis realizado sobre Metasploitable 2 permitió identificar múltiples servicios inseguros y configuraciones vulnerables típicas de un entorno de pruebas diseñado para prácticas de Ethical Hacking. La combinación de Nmap y Enum4linux facilitó la detección de servicios expuestos, versiones antiguas, recursos SMB y posibles vectores de ataque iniciales.
+
+La presencia de servicios obsoletos como Telnet, FTP con acceso anónimo y múltiples puertos abiertos demuestra cómo una mala configuración puede incrementar considerablemente la superficie de ataque de un sistema.
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item El uso de herramientas como Nmap y Enum4linux permitió identificar múltiples servicios expuestos y configuraciones vulnerables dentro del entorno Metasploitable 2.
+
+    \item El escaneo de puertos evidenció una gran superficie de ataque debido a la presencia de numerosos servicios activos simultáneamente.
+
+    \item La detección de versiones permitió identificar software antiguo y potencialmente vulnerable, como vsftpd 2.3.4 y Apache 2.2.8.
+
+    \item La enumeración SMB demostró que los servicios de compartición pueden revelar información sensible del sistema, incluyendo workgroups y sesiones nulas.
+
+    \item Los scripts NSE facilitaron la identificación automática de configuraciones inseguras y posibles vulnerabilidades relacionadas con servicios web y de red.
+
+    \item La práctica permitió comprender la importancia del reconocimiento activo y el análisis de servicios dentro de pruebas de penetración controladas.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Deshabilitar servicios inseguros o innecesarios como Telnet, rsh y FTP anónimo para reducir la superficie de ataque.
+
+    \item Mantener actualizados los servicios y aplicaciones expuestas para evitar vulnerabilidades asociadas a versiones obsoletas.
+
+    \item Restringir el acceso SMB y evitar sesiones nulas o configuraciones que permitan enumeración no autenticada.
+
+    \item Limitar la cantidad de puertos expuestos únicamente a los estrictamente necesarios para la operación del sistema.
+
+    \item Implementar firewalls y segmentación de red para dificultar el reconocimiento y movimiento lateral de posibles atacantes.
+
+    \item Realizar auditorías periódicas utilizando herramientas de escaneo y análisis de vulnerabilidades en entornos autorizados.
+\end{itemize}
+
+\section{Bibliografía}
+
+\printbibliography
+
+\end{document}

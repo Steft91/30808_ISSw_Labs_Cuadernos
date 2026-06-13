@@ -1,0 +1,472 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 3\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Reconocimiento pasivo (Footprinting) con herramientas tecnológicas.
+ \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808 \\
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today\par}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+El reconocimiento pasivo o \textit{footprinting} constituye una de las primeras etapas dentro del Ethical Hacking y análisis de seguridad informática. Su objetivo principal es recopilar información pública relacionada con dominios, servidores, direcciones IP, servicios y subdominios sin interactuar directamente con los sistemas objetivo.
+
+En la actualidad, gran parte de la infraestructura digital de organizaciones y servicios se encuentra parcialmente expuesta mediante registros DNS, información WHOIS y herramientas OSINT (\textit{Open Source Intelligence}). Estas fuentes permiten obtener información relevante sobre la arquitectura de red, proveedores, servidores de correo y posibles superficies de ataque.
+
+Esta práctica se desarrolla en un entorno académico controlado utilizando herramientas Linux y plataformas OSINT para analizar información pública asociada a dominios autorizados. El propósito es comprender cómo la información expuesta puede representar riesgos para la confidencialidad, integridad y disponibilidad de una organización.
+
+\subsection{Objetivo}
+
+Aplicar técnicas de reconocimiento pasivo mediante herramientas OSINT y comandos Linux para identificar información pública relacionada con dominios, registros DNS y posibles superficies de exposición.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el funcionamiento básico de herramientas OSINT utilizadas en reconocimiento pasivo.
+    
+    \item Analizar registros DNS mediante comandos Linux como \texttt{dig}, \texttt{nslookup}, \texttt{host} y \texttt{whois}.
+    
+    \item Identificar subdominios, direcciones IP y servidores públicos asociados a un dominio.
+    
+    \item Reconocer posibles riesgos de seguridad relacionados con la exposición de información pública.
+    
+    \item Relacionar los hallazgos obtenidos con los principios de la triada CIA.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtualizado utilizando VirtualBox o VMware, empleando máquinas virtuales Linux conectadas mediante red NAT.
+
+\begin{itemize}
+    \item \textbf{Máquina principal:} Ubuntu Desktop 24.04.5 LTS, utilizada para ejecutar comandos Linux y realizar búsquedas OSINT.
+    
+    \item \textbf{Máquina de apoyo:} Kali Linux 2026.3, utilizada opcionalmente para herramientas de análisis de seguridad.
+    
+    \item \textbf{Herramientas utilizadas:}
+    \begin{itemize}
+        \item \texttt{whois}
+        \item \texttt{dig}
+        \item \texttt{nslookup}
+        \item \texttt{host}
+        \item \texttt{dnsenum}
+        \item \texttt{dnsrecon}
+        \item DNSDumpster
+        \item Whois Domain Tools
+        \item Have I Been Pwned
+    \end{itemize}
+    
+    \item \textbf{Red:} configuración NAT en VirtualBox.
+\end{itemize}
+
+\section{Marco Teórico}
+
+\subsection{Reconocimiento pasivo}
+
+El reconocimiento pasivo es una técnica utilizada en ciberseguridad para recopilar información pública sin interactuar directamente con los sistemas analizados. Según \textcite{scarfone2008testing}, las pruebas de seguridad permiten identificar información relevante sobre la infraestructura y exposición de los sistemas.
+
+Durante esta fase es posible obtener información relacionada con dominios, servidores DNS, direcciones IP, servicios públicos y subdominios utilizando herramientas OSINT y consultas DNS.
+
+\subsection{OSINT en ciberseguridad}
+
+OSINT (\textit{Open Source Intelligence}) corresponde a la recopilación y análisis de información proveniente de fuentes abiertas disponibles públicamente. Según \textcite{hutchins2011intelligence}, la inteligencia obtenida de fuentes abiertas permite apoyar procesos de análisis y evaluación de amenazas en seguridad informática.
+
+En el contexto del reconocimiento pasivo, OSINT permite identificar infraestructura pública, tecnologías utilizadas y posibles exposiciones sin realizar accesos no autorizados.
+
+\subsection{Registros DNS}
+
+El Sistema de Nombres de Dominio (DNS) permite traducir nombres de dominio en direcciones IP. Herramientas como \texttt{dig}, \texttt{nslookup} y \texttt{host} facilitan la consulta de registros DNS específicos.
+
+Entre los registros más importantes se encuentran:
+
+\begin{itemize}
+    \item \textbf{A:} dirección IP asociada al dominio.
+    \item \textbf{MX:} servidores de correo electrónico.
+    \item \textbf{NS:} servidores DNS autoritativos.
+    \item \textbf{TXT:} información de verificación y políticas SPF o DKIM.
+\end{itemize}
+
+De acuerdo con \textcite{albitz2006dns}, DNS constituye uno de los componentes fundamentales de Internet y su configuración puede revelar información importante sobre la infraestructura de una organización.
+
+\subsection{Enumeración de subdominios}
+
+La enumeración de subdominios permite identificar servicios asociados a un dominio principal. Algunos subdominios comunes incluyen:
+
+\begin{itemize}
+    \item \texttt{dev}
+    \item \texttt{test}
+    \item \texttt{api}
+    \item \texttt{mail}
+    \item \texttt{backup}
+\end{itemize}
+
+Según \textcite{skoudis2006counterhack}, la identificación de subdominios puede revelar componentes internos y aumentar el conocimiento sobre la superficie de ataque de una organización.
+
+\subsection{Herramientas de reconocimiento}
+
+Herramientas como \texttt{whois}, \texttt{dig}, \texttt{dnsenum} y \texttt{dnsrecon} son ampliamente utilizadas durante procesos de reconocimiento pasivo.
+
+Estas herramientas permiten:
+
+\begin{itemize}
+    \item Consultar registrantes de dominios.
+    \item Obtener registros DNS.
+    \item Identificar servidores públicos.
+    \item Enumerar subdominios.
+    \item Analizar exposición de infraestructura.
+\end{itemize}
+
+Además, plataformas web como DNSDumpster y DomainTools facilitan la visualización de relaciones entre hosts, servidores DNS y direcciones IP públicas.
+
+\subsection{Relación con la triada CIA}
+
+La exposición pública de información puede afectar distintos principios de seguridad:
+
+\begin{itemize}
+    \item \textbf{Confidencialidad:} exposición de información técnica o infraestructura.
+    
+    \item \textbf{Integridad:} posibilidad de uso indebido de información para modificar sistemas.
+    
+    \item \textbf{Disponibilidad:} identificación de servicios críticos que podrían convertirse en objetivos de ataque.
+\end{itemize}
+
+Por ello, el reconocimiento pasivo constituye una etapa importante tanto en auditorías defensivas como en evaluaciones de seguridad informática.
+
+
+
+\section{Desarrollo}
+
+\subsection{Ejercicio 1: Análisis de DNS y registrantes}
+
+Inicialmente se realizaron consultas WHOIS para obtener información pública relacionada con dominios autorizados. Estas consultas permitieron identificar registrantes, fechas de creación, fechas de expiración y servidores de nombres asociados al dominio.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+whois example.com
+whois google.com
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/whois.png}
+    \caption{Consulta WHOIS realizada sobre el dominio example.com}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/whoisgoogle.png}
+    \caption{Consulta WHOIS realizada sobre el dominio google.com}
+\end{figure}
+
+Posteriormente se analizaron distintos registros DNS utilizando la herramienta \texttt{dig}.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+dig google.com A
+dig google.com MX
+dig google.com TXT
+dig google.com NS
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/digA.png}
+    \caption{Consulta de registros tipo A mediante dig}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/digMX.png}
+    \caption{Consulta de registros MX mediante dig}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/digTXT.png}
+    \caption{Consulta de registros TXT mediante dig}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/digNS.png}
+    \caption{Consulta de registros NS mediante dig}
+\end{figure}
+
+Los registros obtenidos permitieron identificar direcciones IP, servidores de correo, servidores DNS y políticas de seguridad publicadas mediante registros TXT.
+
+También se utilizaron herramientas como \texttt{nslookup} y \texttt{host} para validar información DNS.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+nslookup -type=mx example.com
+nslookup -type=txt example.com
+host -t ns microsoft.com
+host -t txt microsoft.com
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nslookup.png}
+    \caption{Consultas DNS realizadas mediante nslookup}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/host.png}
+    \caption{Consultas DNS realizadas mediante host}
+\end{figure}
+
+\subsection{Ejercicio 2: Enumeración de subdominios y análisis del dominio}
+
+Posteriormente se realizó enumeración de subdominios utilizando herramientas de reconocimiento pasivo.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+dnsenum google.com
+dnsrecon -d google.com
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/dnsenum.png}
+    \caption{Enumeración de subdominios utilizando dnsenum}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/dnsrecon.png}
+    \caption{Enumeración de subdominios utilizando dnsrecon}
+\end{figure}
+
+Durante el análisis se identificaron distintos subdominios públicos relacionados con servicios de infraestructura y plataformas asociadas al dominio principal.
+
+Adicionalmente se realizaron validaciones rápidas mediante la herramienta \texttt{host}.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+host -t ns example.com
+host -t mx example.com
+\end{verbatim}
+
+Estas consultas permitieron verificar la existencia de registros activos y servidores públicos asociados al dominio analizado.
+
+\subsection{Visualización mediante DNSDumpster}
+
+Con el objetivo de analizar gráficamente la infraestructura pública del dominio, se utilizó la plataforma DNSDumpster.
+
+\textbf{Sitio utilizado:}
+
+\begin{verbatim}
+https://dnsdumpster.com
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/dnsdumpster.png}
+    \caption{Visualización de infraestructura y subdominios mediante DNSDumpster}
+\end{figure}
+
+La herramienta permitió identificar hosts, direcciones IP, servidores DNS y relaciones entre distintos componentes públicos asociados al dominio.
+
+\subsection{Análisis mediante Whois Domain Tools}
+
+También se utilizó Whois Domain Tools para obtener información adicional sobre el dominio analizado.
+
+\textbf{Sitio utilizado:}
+
+\begin{verbatim}
+https://whois.domaintools.com
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/domaintools.png}
+    \caption{Consulta de información pública mediante Whois Domain Tools}
+\end{figure}
+
+Durante la consulta fue posible identificar:
+\begin{itemize}
+    \item Organización registrante
+    \item Registrador del dominio
+    \item Dirección IP asociada
+    \item Name Servers
+    \item Fecha de última actualización
+\end{itemize}
+
+\subsection{Ejercicio 3: Tabla de análisis del dominio}
+
+Con la información obtenida mediante WHOIS, DIG y herramientas OSINT se completó una tabla de análisis relacionada con la exposición pública del dominio.
+
+\begin{table}[H]
+\centering
+\caption{Información pública identificada del dominio google.com}
+\begin{tabular}{|p{3cm}|p{5cm}|}
+\hline
+\textbf{Campo} & \textbf{Información obtenida} \\ \hline
+
+Dominio analizado & google.com \\ \hline
+
+Organización registrante & Google LLC \\ \hline
+
+Registrador & MarkMonitor Inc. \\ \hline
+
+Fecha de creación & 1997-09-15 \\ \hline
+
+Fecha de expiración & 2028-09-14 \\ \hline
+
+Servidores DNS identificados & ns1.google.com, ns2.google.com, ns3.google.com y ns4.google.com \\ \hline
+
+Dirección IP pública & 142.251.150.119 \\ \hline
+
+Ubicación aproximada & California, Estados Unidos \\ \hline
+
+ASN identificado & AS15169 GOOGLE LLC \\ \hline
+
+Subdominios encontrados & 1.google.com y smtp.google.com \\ \hline
+
+Servidores MX & smtp.google.com \\ \hline
+
+Registros TXT identificados & SPF, verificaciones Google y políticas DMARC \\ \hline
+
+Cantidad aproximada de registros & Más de 61 000 registros públicos identificados en DNSDumpster \\ \hline
+
+Resultado de Have I Been Pwned & El correo consultado apareció asociado a múltiples brechas públicas \\ \hline
+
+\end{tabular}
+\end{table}
+
+El análisis realizado permitió evidenciar cómo múltiples componentes de infraestructura pueden ser identificados utilizando únicamente información pública. Herramientas OSINT y consultas DNS permitieron reconocer servidores, subdominios, registros de correo y políticas de autenticación asociadas al dominio analizado.
+
+Aunque gran parte de esta información es necesaria para el funcionamiento normal de Internet, su exposición también puede facilitar procesos de reconocimiento utilizados durante auditorías o ataques dirigidos.
+\subsection{Ejercicio 4: Verificación pasiva de brechas públicas}
+
+Finalmente se realizó una verificación pasiva de exposición de correos electrónicos utilizando la plataforma Have I Been Pwned.
+
+\textbf{Sitio utilizado:}
+
+\begin{verbatim}
+https://haveibeenpwned.com
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/haveibeen.png}
+    \caption{Consulta de exposición de correos mediante Have I Been Pwned}
+\end{figure}
+
+La plataforma Have I Been Pwned permitió verificar de forma pasiva si una dirección de correo electrónico había sido expuesta previamente en filtraciones o brechas de datos públicas. Durante la consulta se observó que el correo analizado aparecía asociado a múltiples incidentes de exposición de información.
+
+Este tipo de herramientas permite identificar riesgos relacionados con reutilización de contraseñas, filtración de credenciales y exposición de datos personales. La existencia de brechas públicas puede afectar principalmente la confidencialidad de la información y facilitar ataques de ingeniería social o acceso no autorizado.
+Durante el análisis se identificaron:
+\begin{itemize}
+    \item Nombre de la brecha
+    \item Fecha de exposición
+    \item Tipo de datos comprometidos
+\end{itemize}
+
+Este tipo de plataformas permite analizar riesgos relacionados con exposición de credenciales y reutilización de contraseñas.
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item El reconocimiento pasivo permitió obtener información pública relevante del dominio analizado sin interactuar directamente con sus sistemas internos.
+
+    \item Las herramientas \texttt{whois}, \texttt{dig}, \texttt{nslookup}, \texttt{host}, \texttt{dnsenum} y \texttt{dnsrecon} facilitaron la identificación de registros DNS, servidores de nombres, servidores de correo, direcciones IP y registros TXT.
+
+    \item El análisis con DNSDumpster y DomainTools evidenció que la información pública de un dominio puede revelar parte de su infraestructura, ubicación aproximada, ASN y subdominios asociados.
+
+    \item La consulta en Have I Been Pwned permitió comprender cómo las brechas públicas pueden exponer correos electrónicos y representar un riesgo para la confidencialidad de los usuarios.
+
+    \item La práctica demostró que la información disponible públicamente, aunque necesaria para el funcionamiento de Internet, puede convertirse en un riesgo si no se gestiona adecuadamente desde una perspectiva de seguridad.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Realizar actividades de reconocimiento únicamente sobre dominios autorizados, públicos o de laboratorio, respetando siempre la normativa legal y ética profesional.
+
+    \item Revisar periódicamente la información pública asociada a los dominios institucionales para identificar posibles exposiciones innecesarias.
+
+    \item Configurar correctamente los registros DNS, especialmente TXT, SPF, DKIM y DMARC, para reducir riesgos asociados a suplantación de identidad y abuso del correo electrónico.
+
+    \item Evitar la exposición pública de subdominios sensibles como \texttt{dev}, \texttt{test}, \texttt{backup} o \texttt{admin}, ya que pueden revelar entornos internos o servicios no protegidos.
+
+    \item Utilizar contraseñas únicas y autenticación multifactor, especialmente si un correo aparece asociado a brechas públicas de información.
+\end{itemize}
+
+\section{Bibliografía}
+
+\printbibliography
+
+\end{document}

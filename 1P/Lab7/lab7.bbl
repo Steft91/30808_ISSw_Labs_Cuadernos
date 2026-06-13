@@ -1,0 +1,193 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{nist1712020}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ef9cb61878e61d434507444346b29d1a}{%
+           family={{National Institute of Standards and Technology}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {NIST}%
+      }
+      \strng{namehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{fullhash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{fullhashraw}{ef9cb61878e61d434507444346b29d1a}
+      \strng{bibnamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorbibnamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authornamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorfullhash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorfullhashraw}{ef9cb61878e61d434507444346b29d1a}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{SP 800-171 Rev. 2}
+      \field{title}{Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations}
+      \field{type}{techreport}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.6028/NIST.SP.800-171r2
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.6028/NIST.SP.800-171r2
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.6028/NIST.SP.800-171r2
+      \endverb
+    \endentry
+    \entry{scarfone2008guide}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eac098e5805fbc204d757a7083c69ac6}{%
+           family={Mell},
+           familyi={M\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{fullhash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{fullhashraw}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{bibnamehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authorbibnamehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authornamehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authorfullhash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authorfullhashraw}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{SP 800-94}
+      \field{title}{Guide to Intrusion Detection and Prevention Systems (IDPS)}
+      \field{type}{techreport}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/pubs/sp/800/94/final
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/pubs/sp/800/94/final
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{nist1712020}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ef9cb61878e61d434507444346b29d1a}{%
+           family={{National Institute of Standards and Technology}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {NIST}%
+      }
+      \strng{namehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{fullhash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{fullhashraw}{ef9cb61878e61d434507444346b29d1a}
+      \strng{bibnamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorbibnamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authornamehash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorfullhash}{ef9cb61878e61d434507444346b29d1a}
+      \strng{authorfullhashraw}{ef9cb61878e61d434507444346b29d1a}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{SP 800-171 Rev. 2}
+      \field{title}{Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations}
+      \field{type}{techreport}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.6028/NIST.SP.800-171r2
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.6028/NIST.SP.800-171r2
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.6028/NIST.SP.800-171r2
+      \endverb
+    \endentry
+    \entry{scarfone2008guide}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eac098e5805fbc204d757a7083c69ac6}{%
+           family={Mell},
+           familyi={M\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{fullhash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{fullhashraw}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{bibnamehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authorbibnamehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authornamehash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authorfullhash}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \strng{authorfullhashraw}{3bc1403059f39d2b9198353ce0cf8e8e}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{SP 800-94}
+      \field{title}{Guide to Intrusion Detection and Prevention Systems (IDPS)}
+      \field{type}{techreport}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/pubs/sp/800/94/final
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/pubs/sp/800/94/final
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,323 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{ahmed2014keylogger}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=d25df08c37679d92ca1f9c351c0f3f88}{%
+           family={Ahmed},
+           familyi={A\bibinitperiod},
+           given={Yahye\bibnamedelima Abukar},
+           giveni={Y\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=08331a4584d2c8af36cb30758daee1e7}{%
+           family={Maarof},
+           familyi={M\bibinitperiod},
+           given={Mohd\bibnamedelima Aizaini},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=27dded3606eb9d1da50d0b11adf90264}{%
+           family={Hassan},
+           familyi={H\bibinitperiod},
+           given={Fuad\bibnamedelima Mire},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60ea39af2731a2af5ac166dff74ad9b0}{%
+           family={Abshir},
+           familyi={A\bibinitperiod},
+           given={Mohamed\bibnamedelima Muse},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a34fb8ceceb30c1b6f9251f06fda1c6}
+      \strng{fullhash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{fullhashraw}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{bibnamehash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{authorbibnamehash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{authornamehash}{9a34fb8ceceb30c1b6f9251f06fda1c6}
+      \strng{authorfullhash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{authorfullhashraw}{aa2c37d941e7eacefbdf75a3a3290208}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Computer Science and Telecommunications}
+      \field{number}{2}
+      \field{title}{Survey of Keylogger Technologies}
+      \field{volume}{5}
+      \field{year}{2014}
+      \field{pages}{25\bibrangedash 31}
+      \range{pages}{7}
+      \verb{urlraw}
+      \verb https://www.ijcst.org/Volume5/Issue2/p5_5_2.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ijcst.org/Volume5/Issue2/p5_5_2.pdf
+      \endverb
+    \endentry
+    \entry{mahmud2025trustworthy}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=972ae2beef5ea643aaf7bb2e8ca9c8f9}{%
+           family={Mahmud},
+           familyi={M\bibinitperiod},
+           given={Monirul\bibnamedelima Islam},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{fullhash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{fullhashraw}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{bibnamehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authorbibnamehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authornamehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authorfullhash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authorfullhashraw}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv}
+      \field{title}{Towards Trustworthy Keylogger Detection: A Comprehensive Analysis of Ensemble Techniques and Feature Selections through Explainable AI}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/html/2505.16103v1
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/html/2505.16103v1
+      \endverb
+    \endentry
+    \entry{salasnino2023evolution}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=10c40c941752ea971d4d6a6716b2e5ce}{%
+           family={Salas-Nino},
+           familyi={S\bibinithyphendelim N\bibinitperiod},
+           given={Mateo},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ac990c81ba08bf654078fb94632888e}{%
+           family={Ritter},
+           familyi={R\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d91287c1e8947a2ec511a56fa05b0ad}{%
+           family={Hamdan},
+           familyi={H\bibinitperiod},
+           given={Dania},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e9032a6d192ca88758ea5cabac2a2c59}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Tian},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=14b8268c93f20ff2eaa7986f13882696}{%
+           family={Hou},
+           familyi={H\bibinitperiod},
+           given={Tingting},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{93f139575cc2165016581c7b352df08f}
+      \strng{fullhash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{fullhashraw}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{bibnamehash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{authorbibnamehash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{authornamehash}{93f139575cc2165016581c7b352df08f}
+      \strng{authorfullhash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{authorfullhashraw}{4edec813dbd336c8ce09934c2dcd3a95}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv}
+      \field{title}{The Evolution of Keylogger Technologies: A Survey from Historical Origins to Emerging Opportunities}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2312.10445
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2312.10445
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{ahmed2014keylogger}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=d25df08c37679d92ca1f9c351c0f3f88}{%
+           family={Ahmed},
+           familyi={A\bibinitperiod},
+           given={Yahye\bibnamedelima Abukar},
+           giveni={Y\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=08331a4584d2c8af36cb30758daee1e7}{%
+           family={Maarof},
+           familyi={M\bibinitperiod},
+           given={Mohd\bibnamedelima Aizaini},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=27dded3606eb9d1da50d0b11adf90264}{%
+           family={Hassan},
+           familyi={H\bibinitperiod},
+           given={Fuad\bibnamedelima Mire},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60ea39af2731a2af5ac166dff74ad9b0}{%
+           family={Abshir},
+           familyi={A\bibinitperiod},
+           given={Mohamed\bibnamedelima Muse},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a34fb8ceceb30c1b6f9251f06fda1c6}
+      \strng{fullhash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{fullhashraw}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{bibnamehash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{authorbibnamehash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{authornamehash}{9a34fb8ceceb30c1b6f9251f06fda1c6}
+      \strng{authorfullhash}{aa2c37d941e7eacefbdf75a3a3290208}
+      \strng{authorfullhashraw}{aa2c37d941e7eacefbdf75a3a3290208}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Computer Science and Telecommunications}
+      \field{number}{2}
+      \field{title}{Survey of Keylogger Technologies}
+      \field{volume}{5}
+      \field{year}{2014}
+      \field{pages}{25\bibrangedash 31}
+      \range{pages}{7}
+      \verb{urlraw}
+      \verb https://www.ijcst.org/Volume5/Issue2/p5_5_2.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ijcst.org/Volume5/Issue2/p5_5_2.pdf
+      \endverb
+    \endentry
+    \entry{mahmud2025trustworthy}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=972ae2beef5ea643aaf7bb2e8ca9c8f9}{%
+           family={Mahmud},
+           familyi={M\bibinitperiod},
+           given={Monirul\bibnamedelima Islam},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{fullhash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{fullhashraw}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{bibnamehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authorbibnamehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authornamehash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authorfullhash}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \strng{authorfullhashraw}{972ae2beef5ea643aaf7bb2e8ca9c8f9}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv}
+      \field{title}{Towards Trustworthy Keylogger Detection: A Comprehensive Analysis of Ensemble Techniques and Feature Selections through Explainable AI}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/html/2505.16103v1
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/html/2505.16103v1
+      \endverb
+    \endentry
+    \entry{salasnino2023evolution}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=10c40c941752ea971d4d6a6716b2e5ce}{%
+           family={Salas-Nino},
+           familyi={S\bibinithyphendelim N\bibinitperiod},
+           given={Mateo},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ac990c81ba08bf654078fb94632888e}{%
+           family={Ritter},
+           familyi={R\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d91287c1e8947a2ec511a56fa05b0ad}{%
+           family={Hamdan},
+           familyi={H\bibinitperiod},
+           given={Dania},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e9032a6d192ca88758ea5cabac2a2c59}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Tian},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=14b8268c93f20ff2eaa7986f13882696}{%
+           family={Hou},
+           familyi={H\bibinitperiod},
+           given={Tingting},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{93f139575cc2165016581c7b352df08f}
+      \strng{fullhash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{fullhashraw}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{bibnamehash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{authorbibnamehash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{authornamehash}{93f139575cc2165016581c7b352df08f}
+      \strng{authorfullhash}{4edec813dbd336c8ce09934c2dcd3a95}
+      \strng{authorfullhashraw}{4edec813dbd336c8ce09934c2dcd3a95}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv}
+      \field{title}{The Evolution of Keylogger Technologies: A Survey from Historical Origins to Emerging Opportunities}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2312.10445
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2312.10445
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

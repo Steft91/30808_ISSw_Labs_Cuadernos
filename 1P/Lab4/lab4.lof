@@ -1,0 +1,7 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Reconocimiento pasivo de hosts activos mediante Nmap}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Escaneo básico de puertos sobre scanme.nmap.org}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Detección de servicios y versiones mediante Nmap}}{3}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Detección remota de sistema operativo mediante Nmap}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Enumeración SMB mediante enum4linux}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Enumeración de recursos compartidos mediante smbclient}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Usuarios y sesiones activas en el sistema Linux}}{3}{figure.7}%

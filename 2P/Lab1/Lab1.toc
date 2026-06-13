@@ -1,0 +1,36 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Criptología}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}Criptografía}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}Criptoanálisis}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Código César}{2}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Implementación del Código César en Python}{2}{subsection.3.5}%
+\contentsline {subsection}{\numberline {\mbox {III-F}}CyberChef como herramienta de análisis}{2}{subsection.3.6}%
+\contentsline {subsection}{\numberline {\mbox {III-G}}Comunicación cifrada mediante herramientas de red}{2}{subsection.3.7}%
+\contentsline {subsection}{\numberline {\mbox {III-H}}Limitaciones del Código César frente a la criptografía moderna}{2}{subsection.3.8}%
+\contentsline {section}{\numberline {IV}Desarrollo}{2}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Parte 1: Ejercicios de cifrado}{2}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-A}1}Ejercicios de cifrado manual}{2}{subsubsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-A}2}Ejercicios de descifrado manual}{3}{subsubsection.4.1.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Parte 2: Comprensión del algoritmo en Python}{3}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-B}1}Función \texttt {ord()}}{4}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-B}2}Función \texttt {chr()}}{4}{subsubsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-B}3}Uso del operador \texttt {\% 26}}{4}{subsubsection.4.2.3}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-B}4}Funcionamiento del desplazamiento}{4}{subsubsection.4.2.4}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-B}5}Manejo de símbolos, números y espacios}{4}{subsubsection.4.2.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Parte 3: Comunicación cifrada entre máquinas virtuales}{4}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Parte 4: Repotenciación del algoritmo en Python}{5}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Parte 5: Uso de CyberChef}{6}{subsection.4.5}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-E}1}Operación ROT13}{7}{subsubsection.4.5.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-E}2}Operación Caesar Cipher}{7}{subsubsection.4.5.2}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-E}3}Operación Base64 Encode}{7}{subsubsection.4.5.3}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-E}4}Operación Base64 Decode}{7}{subsubsection.4.5.4}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-E}5}Comparación con Python}{7}{subsubsection.4.5.5}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-E}6}Análisis de CyberChef}{8}{subsubsection.4.5.6}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-E}7}Investigación sobre CyberChef}{8}{subsubsection.4.5.7}%
+\contentsline {section}{\numberline {V}Preguntas de Reflexión Final}{8}{section.5}%
+\contentsline {section}{\numberline {VI}Conclusiones}{8}{section.6}%
+\contentsline {section}{\numberline {VII}Bibliografía}{8}{section.7}%

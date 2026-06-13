@@ -1,0 +1,673 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{castro2019criptoanalisis}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=f114bc60bbae021c716789b0f50ad42e}{%
+           family={Castro\bibnamedelima Lechtaler},
+           familyi={C\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7dc0ec2e5c27943f490cd0047459434}{%
+           family={Cipriano},
+           familyi={C\bibinitperiod},
+           given={Marcelo},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76e0c50bfd82070f316999cbf59e73ef}{%
+           family={García},
+           familyi={G\bibinitperiod},
+           given={Edith},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05efebf651b10a4f30040c6314ead8a8}{%
+           family={Liporace},
+           familyi={L\bibinitperiod},
+           given={Juan\bibnamedelima Carlos},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=733528a720ea1311167778fcfce5f8fb}{%
+           family={Maiorano},
+           familyi={M\bibinitperiod},
+           given={Ariel},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=21ef0d5735060eff291bd049c4e17e73}{%
+           family={Malvacio},
+           familyi={M\bibinitperiod},
+           given={Eduardo},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c6293519ab8fee4ae54b11e1546851c}{%
+           family={Tapia},
+           familyi={T\bibinitperiod},
+           given={Néstor},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {San Juan, Argentina}%
+      }
+      \list{publisher}{1}{%
+        {Universidad Nacional de San Juan}%
+      }
+      \strng{namehash}{c0d0dda648c261b11a0cae16db3926fd}
+      \strng{fullhash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{fullhashraw}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{bibnamehash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{authorbibnamehash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{authornamehash}{c0d0dda648c261b11a0cae16db3926fd}
+      \strng{authorfullhash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{authorfullhashraw}{23c68a1d553e9cb01ac5149d51cccedb}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{XXI Workshop de Investigadores en Ciencias de la Computación}
+      \field{title}{Estudio de técnicas de criptoanálisis}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://sedici.unlp.edu.ar/handle/10915/77269
+      \endverb
+      \verb{url}
+      \verb https://sedici.unlp.edu.ar/handle/10915/77269
+      \endverb
+    \endentry
+    \entry{dasilva2023cesar}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=7799e90c95d7f05aa2b2a3fd5c4c6b3b}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Luiz\bibnamedelimb Antonio\bibnamedelima Torres},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0,
+           prefix={da},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=c40fcefd3d9a18a4c67755e7a4a95608}{%
+           family={Costa},
+           familyi={C\bibinitperiod},
+           given={Elaine\bibnamedelima Rodrigues},
+           giveni={E\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0,
+           prefix={da},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=894393ea8a22b7bf96b8a1e7463feec8}{%
+           family={Souza},
+           familyi={S\bibinitperiod},
+           given={Gabriela\bibnamedelima Espinoza},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=958d48686372e87bf8000713dd649347}{%
+           family={Fiorin},
+           familyi={F\bibinitperiod},
+           given={Bárbara\bibnamedelima Marcheti},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2133e2a6fcdc5306ad5c30c50f4c9c73}
+      \strng{fullhash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{fullhashraw}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{bibnamehash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{authorbibnamehash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{authornamehash}{2133e2a6fcdc5306ad5c30c50f4c9c73}
+      \strng{authorfullhash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{authorfullhashraw}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Camalotes}
+      \field{number}{1}
+      \field{title}{Analisando a fragilidade de códigos cifrados por criptoanálise: estudo de caso com o código de César}
+      \field{volume}{2}
+      \field{year}{2023}
+      \field{pages}{250\bibrangedash 263}
+      \range{pages}{14}
+      \verb{urlraw}
+      \verb https://periodicos.insted.edu.br/recam/article/view/48
+      \endverb
+      \verb{url}
+      \verb https://periodicos.insted.edu.br/recam/article/view/48
+      \endverb
+    \endentry
+    \entry{gchqCyberChef}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=903b510d5622a93d38671e5b1f1ca4b6}{%
+           family={{GCHQ}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{fullhash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{fullhashraw}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{bibnamehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authorbibnamehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authornamehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authorfullhash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authorfullhashraw}{903b510d5622a93d38671e5b1f1ca4b6}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Aplicación web para cifrado, codificación, compresión y análisis de datos}
+      \field{title}{CyberChef: The Cyber Swiss Army Knife}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://gchq.github.io/CyberChef/
+      \endverb
+      \verb{url}
+      \verb https://gchq.github.io/CyberChef/
+      \endverb
+    \endentry
+    \entry{kurth2020netcat}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=daef7dfe252ee45cc0836f4edae71969}{%
+           family={Kurth},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a92949685c254d19703929808f5c17a8}{%
+           family={Gras},
+           familyi={G\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d50f7298c00ecbe80f89905cc619b042}{%
+           family={Andriesse},
+           familyi={A\bibinitperiod},
+           given={Dennis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe64cd8f861277f5e2e6b1e85ba01c4e}{%
+           family={Giuffrida},
+           familyi={G\bibinitperiod},
+           given={Cristiano},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02997b67b6ffe1ea8e813dd2f362f33d}{%
+           family={Bos},
+           familyi={B\bibinitperiod},
+           given={Herbert},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=084f460925ef6997806c4ff47d993dd3}{%
+           family={Razavi},
+           familyi={R\bibinitperiod},
+           given={Kaveh},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{f64c4301af6d18858f7f6a4e074aaf89}
+      \strng{fullhash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{fullhashraw}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{bibnamehash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{authorbibnamehash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{authornamehash}{f64c4301af6d18858f7f6a4e074aaf89}
+      \strng{authorfullhash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{authorfullhashraw}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2020 IEEE Symposium on Security and Privacy}
+      \field{title}{{NetCAT}: Practical Cache Attacks from the Network}
+      \field{year}{2020}
+      \field{pages}{20\bibrangedash 38}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1109/SP40000.2020.00039
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/document/9152768
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/document/9152768
+      \endverb
+    \endentry
+    \entry{paredes2006criptografia}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8ccf744eb4a8a660437f0e3de01270a6}{%
+           family={Paredes},
+           familyi={P\bibinitperiod},
+           given={Guillermo\bibnamedelima G.},
+           giveni={G\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{fullhash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{fullhashraw}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{bibnamehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authorbibnamehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authornamehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authorfullhash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authorfullhashraw}{8ccf744eb4a8a660437f0e3de01270a6}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Digital Universitaria}
+      \field{number}{7}
+      \field{title}{Introducción a la criptografía}
+      \field{volume}{7}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+    \endentry
+    \entry{alvarez2004criptologia}{book}{}{}
+      \name{editor}{2}{}{%
+        {{un=0,uniquepart=base,hash=41f16ed13079bf292539f4be6028f382}{%
+           family={Ramos\bibnamedelima Álvarez},
+           familyi={R\bibinitperiod\bibinitdelim Á\bibinitperiod},
+           given={Benjamín},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96a1ab5730862a8ccdf509943e8651d9}{%
+           family={Ribagorda\bibnamedelima Garnacho},
+           familyi={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={Arturo},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Madrid}%
+      }
+      \list{publisher}{1}{%
+        {Ediciones Díaz de Santos}%
+      }
+      \strng{namehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{fullhash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{fullhashraw}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{bibnamehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editorbibnamehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editornamehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editorfullhash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editorfullhashraw}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9788479786502}
+      \field{title}{Avances en criptología y seguridad de la información}
+      \field{year}{2004}
+      \verb{urlraw}
+      \verb https://books.google.es/books?id=ibSu6896I_YC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?id=ibSu6896I_YC
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{castro2019criptoanalisis}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=f114bc60bbae021c716789b0f50ad42e}{%
+           family={Castro\bibnamedelima Lechtaler},
+           familyi={C\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7dc0ec2e5c27943f490cd0047459434}{%
+           family={Cipriano},
+           familyi={C\bibinitperiod},
+           given={Marcelo},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76e0c50bfd82070f316999cbf59e73ef}{%
+           family={García},
+           familyi={G\bibinitperiod},
+           given={Edith},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05efebf651b10a4f30040c6314ead8a8}{%
+           family={Liporace},
+           familyi={L\bibinitperiod},
+           given={Juan\bibnamedelima Carlos},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=733528a720ea1311167778fcfce5f8fb}{%
+           family={Maiorano},
+           familyi={M\bibinitperiod},
+           given={Ariel},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=21ef0d5735060eff291bd049c4e17e73}{%
+           family={Malvacio},
+           familyi={M\bibinitperiod},
+           given={Eduardo},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c6293519ab8fee4ae54b11e1546851c}{%
+           family={Tapia},
+           familyi={T\bibinitperiod},
+           given={Néstor},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {San Juan, Argentina}%
+      }
+      \list{publisher}{1}{%
+        {Universidad Nacional de San Juan}%
+      }
+      \strng{namehash}{c0d0dda648c261b11a0cae16db3926fd}
+      \strng{fullhash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{fullhashraw}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{bibnamehash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{authorbibnamehash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{authornamehash}{c0d0dda648c261b11a0cae16db3926fd}
+      \strng{authorfullhash}{23c68a1d553e9cb01ac5149d51cccedb}
+      \strng{authorfullhashraw}{23c68a1d553e9cb01ac5149d51cccedb}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{XXI Workshop de Investigadores en Ciencias de la Computación}
+      \field{title}{Estudio de técnicas de criptoanálisis}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://sedici.unlp.edu.ar/handle/10915/77269
+      \endverb
+      \verb{url}
+      \verb https://sedici.unlp.edu.ar/handle/10915/77269
+      \endverb
+    \endentry
+    \entry{dasilva2023cesar}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=7799e90c95d7f05aa2b2a3fd5c4c6b3b}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Luiz\bibnamedelimb Antonio\bibnamedelima Torres},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0,
+           prefix={da},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=c40fcefd3d9a18a4c67755e7a4a95608}{%
+           family={Costa},
+           familyi={C\bibinitperiod},
+           given={Elaine\bibnamedelima Rodrigues},
+           giveni={E\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0,
+           prefix={da},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=894393ea8a22b7bf96b8a1e7463feec8}{%
+           family={Souza},
+           familyi={S\bibinitperiod},
+           given={Gabriela\bibnamedelima Espinoza},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=958d48686372e87bf8000713dd649347}{%
+           family={Fiorin},
+           familyi={F\bibinitperiod},
+           given={Bárbara\bibnamedelima Marcheti},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2133e2a6fcdc5306ad5c30c50f4c9c73}
+      \strng{fullhash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{fullhashraw}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{bibnamehash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{authorbibnamehash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{authornamehash}{2133e2a6fcdc5306ad5c30c50f4c9c73}
+      \strng{authorfullhash}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \strng{authorfullhashraw}{c8a7b5f13375c65efacb258d0c9fd5b3}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Camalotes}
+      \field{number}{1}
+      \field{title}{Analisando a fragilidade de códigos cifrados por criptoanálise: estudo de caso com o código de César}
+      \field{volume}{2}
+      \field{year}{2023}
+      \field{pages}{250\bibrangedash 263}
+      \range{pages}{14}
+      \verb{urlraw}
+      \verb https://periodicos.insted.edu.br/recam/article/view/48
+      \endverb
+      \verb{url}
+      \verb https://periodicos.insted.edu.br/recam/article/view/48
+      \endverb
+    \endentry
+    \entry{gchqCyberChef}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=903b510d5622a93d38671e5b1f1ca4b6}{%
+           family={{GCHQ}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{fullhash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{fullhashraw}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{bibnamehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authorbibnamehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authornamehash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authorfullhash}{903b510d5622a93d38671e5b1f1ca4b6}
+      \strng{authorfullhashraw}{903b510d5622a93d38671e5b1f1ca4b6}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Aplicación web para cifrado, codificación, compresión y análisis de datos}
+      \field{title}{CyberChef: The Cyber Swiss Army Knife}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://gchq.github.io/CyberChef/
+      \endverb
+      \verb{url}
+      \verb https://gchq.github.io/CyberChef/
+      \endverb
+    \endentry
+    \entry{kurth2020netcat}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=daef7dfe252ee45cc0836f4edae71969}{%
+           family={Kurth},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a92949685c254d19703929808f5c17a8}{%
+           family={Gras},
+           familyi={G\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d50f7298c00ecbe80f89905cc619b042}{%
+           family={Andriesse},
+           familyi={A\bibinitperiod},
+           given={Dennis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe64cd8f861277f5e2e6b1e85ba01c4e}{%
+           family={Giuffrida},
+           familyi={G\bibinitperiod},
+           given={Cristiano},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02997b67b6ffe1ea8e813dd2f362f33d}{%
+           family={Bos},
+           familyi={B\bibinitperiod},
+           given={Herbert},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=084f460925ef6997806c4ff47d993dd3}{%
+           family={Razavi},
+           familyi={R\bibinitperiod},
+           given={Kaveh},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{f64c4301af6d18858f7f6a4e074aaf89}
+      \strng{fullhash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{fullhashraw}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{bibnamehash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{authorbibnamehash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{authornamehash}{f64c4301af6d18858f7f6a4e074aaf89}
+      \strng{authorfullhash}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \strng{authorfullhashraw}{1c93a8c3b5d1afadc9b0750ae5f1b912}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2020 IEEE Symposium on Security and Privacy}
+      \field{title}{{NetCAT}: Practical Cache Attacks from the Network}
+      \field{year}{2020}
+      \field{pages}{20\bibrangedash 38}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1109/SP40000.2020.00039
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/document/9152768
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/document/9152768
+      \endverb
+    \endentry
+    \entry{paredes2006criptografia}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8ccf744eb4a8a660437f0e3de01270a6}{%
+           family={Paredes},
+           familyi={P\bibinitperiod},
+           given={Guillermo\bibnamedelima G.},
+           giveni={G\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{fullhash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{fullhashraw}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{bibnamehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authorbibnamehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authornamehash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authorfullhash}{8ccf744eb4a8a660437f0e3de01270a6}
+      \strng{authorfullhashraw}{8ccf744eb4a8a660437f0e3de01270a6}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Digital Universitaria}
+      \field{number}{7}
+      \field{title}{Introducción a la criptografía}
+      \field{volume}{7}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.revista.unam.mx/vol.7/num7/art55/jul_art55.pdf
+      \endverb
+    \endentry
+    \entry{alvarez2004criptologia}{book}{}{}
+      \name{editor}{2}{}{%
+        {{un=0,uniquepart=base,hash=41f16ed13079bf292539f4be6028f382}{%
+           family={Ramos\bibnamedelima Álvarez},
+           familyi={R\bibinitperiod\bibinitdelim Á\bibinitperiod},
+           given={Benjamín},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96a1ab5730862a8ccdf509943e8651d9}{%
+           family={Ribagorda\bibnamedelima Garnacho},
+           familyi={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={Arturo},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Madrid}%
+      }
+      \list{publisher}{1}{%
+        {Ediciones Díaz de Santos}%
+      }
+      \strng{namehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{fullhash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{fullhashraw}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{bibnamehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editorbibnamehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editornamehash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editorfullhash}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \strng{editorfullhashraw}{74d34b7bc90a68e3f6c2762156e33c1c}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9788479786502}
+      \field{title}{Avances en criptología y seguridad de la información}
+      \field{year}{2004}
+      \verb{urlraw}
+      \verb https://books.google.es/books?id=ibSu6896I_YC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?id=ibSu6896I_YC
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

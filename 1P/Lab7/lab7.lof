@@ -1,0 +1,9 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Reconocimiento de servicios mediante Nmap}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Escaneo avanzado y análisis de vulnerabilidades mediante Nmap}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Habilitación y configuración de reglas básicas en UFW}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Verificación de reglas activas en UFW}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Visualización de conexiones activas y puertos en escucha}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Monitoreo de tráfico de red mediante Wireshark}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Configuración de políticas de expiración de contraseñas}}{3}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Validación de políticas de contraseña mediante usuario de prueba}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Configuración de complejidad de contraseñas mediante PAM}}{4}{figure.9}%

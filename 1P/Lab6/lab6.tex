@@ -1,0 +1,378 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 6 \par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Herramientas tecnológicas para asegurar la tríada CID\par}
+    \vspace{2cm}
+
+    \begin{minipage}{1\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808 \\
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today\par}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+Los keyloggers son herramientas capaces de registrar eventos de entrada del teclado y almacenarlos para su posterior análisis. Aunque pueden estudiarse con fines académicos, auditoría o investigación forense, también representan una amenaza importante cuando se utilizan sin consentimiento, ya que pueden capturar credenciales, mensajes, datos bancarios o información privada.
+
+Desde la perspectiva de la seguridad informática, el análisis de keyloggers permite comprender cómo opera cierto tipo de malware orientado a la captura de entrada, así como las medidas necesarias para su detección y mitigación. \textcite{ahmed2014keylogger} señalan que los keyloggers pueden interceptar información sensible como usuarios, PIN y contraseñas, almacenándola en archivos de registro.
+
+Esta práctica se desarrolla únicamente en un entorno controlado, con fines académicos y defensivos. El objetivo no es promover el uso malicioso de estas herramientas, sino comprender su funcionamiento, analizar sus riesgos y proponer medidas de protección relacionadas con la confidencialidad, integridad y disponibilidad de la información.
+
+\subsection{Objetivo}
+
+Analizar el funcionamiento de un keylogger en un entorno controlado, comprendiendo sus riesgos, mecanismos básicos de operación y posibles estrategias de detección y mitigación.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender qué es un keylogger y cómo puede afectar la seguridad de la información.
+    
+    \item Analizar el funcionamiento general de herramientas de captura de entrada en sistemas Linux.
+    
+    \item Evaluar el impacto de los keyloggers sobre la confidencialidad de los datos.
+    
+    \item Reconocer técnicas defensivas para detectar comportamientos sospechosos relacionados con captura de teclado.
+    
+    \item Reflexionar sobre las implicaciones éticas y legales del uso de keyloggers.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtualizado y controlado, utilizando máquinas virtuales con fines exclusivamente académicos.
+
+\begin{itemize}
+    \item \textbf{Máquina de análisis:} Kali Linux.
+    
+    \item \textbf{Máquina de prueba:} Linux o Windows en entorno virtual controlado.
+    
+    \item \textbf{Herramienta de referencia:} Logkeys en Linux.
+    
+    \item \textbf{Herramientas opcionales:} Wireshark o iptraf para observación de comportamiento de red.
+    
+    \item \textbf{Entorno:} red local o laboratorio virtual aislado.
+\end{itemize}
+
+\section{Marco Teórico}
+
+\subsection{Keyloggers}
+
+Un keylogger es una herramienta que registra eventos de teclado generados por un usuario. Según \textcite{ahmed2014keylogger}, ``keyloggers are type of a rootkit malware that capture typed keystroke events''. En español, esto indica que los keyloggers pueden capturar las pulsaciones realizadas por el usuario.
+
+Este tipo de software puede ser utilizado con fines legítimos en auditorías, pruebas de laboratorio o investigación; sin embargo, cuando se instala sin autorización, constituye una amenaza grave para la privacidad y la seguridad.
+
+\subsection{Clasificación de los keyloggers}
+
+Los keyloggers pueden clasificarse según su forma de implementación. \textcite{salasnino2023evolution} describen la evolución de estas tecnologías desde mecanismos simples de captura hasta técnicas más avanzadas asociadas a entornos modernos.
+
+Entre los tipos principales se encuentran:
+
+\begin{itemize}
+    \item \textbf{Keyloggers de software:} operan mediante procesos o bibliotecas dentro del sistema operativo.
+    
+    \item \textbf{Keyloggers de hardware:} son dispositivos físicos conectados entre el teclado y el equipo.
+    
+    \item \textbf{Keyloggers a nivel de kernel:} interactúan con componentes internos del sistema operativo y son más difíciles de detectar.
+\end{itemize}
+
+\subsection{Riesgos de seguridad}
+
+Los keyloggers representan un riesgo directo para la confidencialidad, ya que pueden registrar información sensible sin que el usuario lo advierta. \textcite{ahmed2014keylogger} indican que estos programas pueden capturar contraseñas, identificadores de usuario y contenido de documentos.
+
+En entornos reales, esta información puede ser utilizada para robo de identidad, acceso no autorizado, fraude financiero o ataques posteriores contra otros sistemas.
+
+\subsection{Detección de keyloggers}
+
+La detección de keyloggers puede realizarse mediante análisis de procesos, monitoreo de comportamiento, revisión de archivos sospechosos y análisis de tráfico de red. Según \textcite{mahmud2025trustworthy}, la detección puede considerar comportamientos anómalos del sistema y patrones de tráfico relacionados con exfiltración de datos.
+
+Actualmente, muchas soluciones defensivas combinan métodos tradicionales con aprendizaje automático para diferenciar comportamientos benignos y maliciosos.
+
+\subsection{Mitigación y buenas prácticas}
+
+Para reducir el riesgo asociado a keyloggers se recomienda:
+
+\begin{itemize}
+    \item Mantener actualizado el sistema operativo.
+    
+    \item Utilizar soluciones antivirus o EDR.
+    
+    \item Evitar instalar software no confiable.
+    
+    \item Revisar procesos y servicios en ejecución.
+    
+    \item Utilizar autenticación multifactor.
+    
+    \item Evitar ingresar credenciales en equipos desconocidos.
+\end{itemize}
+
+\subsection{Consideraciones éticas}
+
+El uso de keyloggers sin consentimiento vulnera la privacidad del usuario y puede constituir una conducta ilegal. Por ello, su estudio debe limitarse a entornos académicos, controlados y autorizados.
+
+En esta práctica, el análisis se enfoca en comprender el funcionamiento general de estas herramientas y en fortalecer capacidades defensivas, evitando capturar información sensible real.
+
+\section{Desarrollo}
+
+\subsection{Paso 1: Verificación del entorno de trabajo}
+
+Inicialmente se verificó la configuración de red de Kali Linux para confirmar el entorno de trabajo utilizado en la práctica.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+ip a
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ipa.png}
+    \caption{Verificación de la configuración de red en Kali Linux}
+\end{figure}
+
+\subsection{Paso 2: Verificación de Logkeys}
+
+Se intentó verificar la disponibilidad de la herramienta \texttt{logkeys}; sin embargo, el sistema indicó que el comando no estaba disponible y que el paquete no podía ser localizado en los repositorios actuales.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+logkeys --help
+sudo apt install logkeys -y
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/logkeys.png}
+    \caption{Verificación de Logkeys no disponible en los repositorios de Kali Linux}
+\end{figure}
+
+Debido a esta limitación, se utilizó la herramienta \texttt{xinput} como alternativa para demostrar el monitoreo de eventos de entrada del teclado en un entorno controlado.
+
+\subsection{Paso 3: Identificación de dispositivos de entrada}
+
+Se listaron los dispositivos de entrada disponibles en el sistema mediante \texttt{xinput}.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+xinput list
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/xinputlist.png}
+    \caption{Listado de dispositivos de entrada mediante xinput}
+\end{figure}
+
+En la salida del comando se identificó el dispositivo correspondiente al teclado, junto con su respectivo identificador.
+
+\subsection{Paso 4: Monitoreo de eventos del teclado}
+
+Una vez identificado el teclado, se inició el monitoreo de eventos de entrada mediante el comando \texttt{xinput test}.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+xinput test ID_DEL_TECLADO
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/xinputtest.png}
+    \caption{Inicio del monitoreo de eventos del teclado mediante xinput}
+\end{figure}
+
+Este comando permitió observar eventos asociados a pulsaciones y liberaciones de teclas.
+
+\subsection{Paso 5: Generación de eventos de teclado}
+
+Con el monitoreo activo, se generaron entradas de teclado utilizando texto de prueba dentro del entorno de laboratorio.
+
+\textbf{Texto de prueba utilizado:}
+
+\begin{verbatim}
+prueba de laboratorio keylogger 123
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/typetest.png}
+    \caption{Generación de eventos de teclado en el entorno controlado}
+\end{figure}
+
+La prueba se realizó únicamente con texto simulado, evitando capturar credenciales o información sensible real.
+
+\subsection{Paso 6: Visualización de eventos registrados}
+
+Durante la prueba se observaron eventos generados por el teclado, representados como pulsaciones y liberaciones de teclas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/events.png}
+    \caption{Visualización de eventos de teclado detectados por xinput}
+\end{figure}
+
+La salida mostró eventos como \texttt{key press} y \texttt{key release}, evidenciando que el sistema puede registrar la actividad del teclado a nivel de eventos.
+
+\subsection{Paso 7: Verificación del proceso}
+
+Se verificó el proceso relacionado con el monitoreo de eventos de entrada.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+ps aux | grep xinput
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/verificacion.png}
+    \caption{Verificación del proceso xinput en ejecución}
+\end{figure}
+
+Esta verificación permitió comprobar que el monitoreo se encontraba activo durante la prueba.
+
+\subsection{Paso 8: Finalización del monitoreo}
+
+Finalmente, se detuvo manualmente el monitoreo de eventos del teclado mediante la combinación de teclas \texttt{Ctrl + C}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/fin.png}
+    \caption{Finalización del monitoreo de eventos del teclado}
+\end{figure}
+
+\subsection{Análisis de resultados}
+
+\begin{table}[H]
+\centering
+\caption{Resultados obtenidos durante el monitoreo de eventos de teclado}
+\begin{tabular}{|p{3cm}|p{5cm}|}
+\hline
+\textbf{Elemento analizado} & \textbf{Resultado observado} \\ \hline
+
+Herramienta inicial & Logkeys no estuvo disponible en los repositorios de Kali Linux. \\ \hline
+
+Herramienta alternativa & Se utilizó \texttt{xinput} para monitorear eventos de entrada del teclado. \\ \hline
+
+Dispositivo identificado & \texttt{AT Translated Set 2 keyboard} con identificador \texttt{id=11}. \\ \hline
+
+Comando de monitoreo & \texttt{xinput test 11}. \\ \hline
+
+Eventos capturados & Se observaron eventos tipo \texttt{key press} y \texttt{key release}. \\ \hline
+
+Texto de prueba & Se generó texto simulado dentro del entorno controlado. \\ \hline
+
+Proceso activo & El proceso \texttt{xinput} fue identificado mediante \texttt{ps aux | grep xinput}. \\ \hline
+
+Finalización & El monitoreo fue detenido correctamente mediante \texttt{Ctrl + C}. \\ \hline
+
+Impacto en seguridad & La captura de eventos de entrada puede representar un riesgo para la confidencialidad si se realiza sin autorización. \\ \hline
+
+Medida ética aplicada & No se capturaron credenciales ni información sensible real. \\ \hline
+
+\end{tabular}
+\end{table}
+El uso de \texttt{xinput} permitió demostrar de forma controlada cómo un sistema Linux puede registrar eventos de entrada del teclado. Aunque la herramienta no almacenó texto legible como un keylogger tradicional, sí permitió observar pulsaciones y liberaciones de teclas, evidenciando el principio básico de monitoreo de entrada.
+
+La práctica se realizó únicamente con texto de prueba y dentro de un entorno autorizado, evitando la captura de información sensible real.
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender el funcionamiento básico de herramientas relacionadas con monitoreo de eventos de teclado en sistemas Linux.
+
+    \item Aunque \texttt{logkeys} no estuvo disponible en los repositorios actuales de Kali Linux, la herramienta \texttt{xinput} permitió demostrar de forma práctica la captura de eventos de entrada.
+
+    \item El monitoreo realizado evidenció que un sistema puede detectar pulsaciones y liberaciones de teclas mediante eventos generados por el teclado.
+
+    \item La práctica permitió relacionar este tipo de técnicas con riesgos asociados a la confidencialidad de la información, especialmente en escenarios donde se capturan credenciales o datos sensibles sin autorización.
+
+    \item El análisis realizado destacó la importancia de monitorear procesos sospechosos y controlar privilegios dentro de sistemas Linux para reducir riesgos relacionados con software espía o captura de entrada.
+
+    \item Se reforzó la importancia del uso ético y responsable de herramientas de análisis de seguridad únicamente en entornos académicos y autorizados.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Ejecutar este tipo de prácticas únicamente en entornos virtuales o laboratorios controlados, evitando afectar sistemas reales o información sensible.
+
+    \item Monitorear periódicamente procesos activos y permisos relacionados con dispositivos de entrada en sistemas Linux.
+
+    \item Mantener actualizado el sistema operativo y las herramientas de seguridad para reducir riesgos asociados a software malicioso.
+
+    \item Evitar descargar o ejecutar aplicaciones provenientes de fuentes no confiables, ya que pueden incorporar mecanismos de captura de entrada.
+
+    \item Implementar autenticación multifactor para reducir el impacto del robo de credenciales mediante keyloggers.
+
+    \item Complementar el análisis técnico con herramientas de detección de comportamiento y monitoreo de procesos sospechosos.
+\end{itemize}
+
+\section{Bibliografía}
+
+\printbibliography
+
+\end{document}

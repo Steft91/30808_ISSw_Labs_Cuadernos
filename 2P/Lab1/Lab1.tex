@@ -1,0 +1,577 @@
+\documentclass[journal]{IEEEtran}
+
+%%\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{tikz}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{ref.bib}
+
+\usepackage{hyperref}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+\begin{titlepage}
+    \centering
+    \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 1\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Criptografía basada en el Código César\par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\clearpage
+\onecolumn
+
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+\tableofcontents
+\clearpage
+
+\listoffigures
+\clearpage
+
+\twocolumn
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% --- INICIO DEL CONTENIDO DEL TRABAJO ---
+
+\section{Introducción}
+
+La criptografía es una disciplina fundamental dentro de la seguridad informática, ya que permite proteger la información frente a accesos no autorizados durante su almacenamiento o transmisión. Aunque actualmente existen algoritmos criptográficos modernos y mucho más seguros, los métodos clásicos siguen siendo útiles para comprender los principios básicos del cifrado, el descifrado y el análisis de mensajes protegidos.
+
+Uno de los métodos históricos más conocidos es el Código César, un cifrado por sustitución en el que cada letra del mensaje original se desplaza un número fijo de posiciones dentro del alfabeto. Su funcionamiento es sencillo, pero permite comprender conceptos importantes como texto plano, texto cifrado, clave de desplazamiento y reversibilidad del proceso de cifrado.
+
+En esta práctica de laboratorio se implementó y analizó el Código César mediante Python. Además, se realizaron ejercicios manuales de cifrado y descifrado, se utilizó CyberChef para comparar resultados criptográficos básicos y se empleó Netcat para enviar mensajes cifrados entre máquinas virtuales. De esta manera, la práctica permitió relacionar la teoría criptográfica con un entorno experimental de comunicación y análisis de seguridad.
+
+\subsection{Objetivo}
+
+Analizar el funcionamiento del Código César mediante ejercicios manuales, implementación en Python, uso de CyberChef y transmisión de mensajes cifrados entre máquinas virtuales utilizando Netcat.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el proceso de cifrado y descifrado mediante el Código César.
+    \item Analizar el funcionamiento del algoritmo implementado en Python.
+    \item Repotenciar el algoritmo básico para permitir cifrado, descifrado, validación de entradas y manejo de caracteres especiales.
+    \item Utilizar CyberChef para realizar operaciones criptográficas básicas y comparar los resultados obtenidos.
+    \item Implementar una comunicación cifrada entre máquinas virtuales utilizando Netcat.
+    \item Evaluar las limitaciones del Código César frente a algoritmos criptográficos modernos.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtualizado, utilizando máquinas virtuales conectadas dentro de una red de laboratorio. Esta configuración permitió realizar pruebas de cifrado, envío y recepción de mensajes sin afectar un entorno real de producción.
+
+\begin{itemize}
+    \item \textbf{Ubuntu Desktop:} estación de trabajo utilizada para ejecutar pruebas, recibir conexiones y verificar mensajes enviados mediante Netcat.
+    
+    \item \textbf{Kali Linux:} máquina utilizada para el análisis, envío de mensajes cifrados y ejecución de comandos de red.
+    
+    \item \textbf{Metasploitable:} máquina objetivo del laboratorio, considerada dentro del entorno de pruebas para actividades de seguridad.
+    
+    \item \textbf{Python:} lenguaje utilizado para implementar el algoritmo del Código César.
+    
+    \item \textbf{CyberChef:} herramienta web utilizada para realizar operaciones de cifrado, descifrado, codificación y decodificación.
+    
+    \item \textbf{Netcat:} herramienta utilizada para establecer comunicación entre máquinas virtuales mediante conexiones TCP.
+\end{itemize}
+
+La comunicación entre máquinas permitió enviar mensajes previamente cifrados y comprobar posteriormente su contenido mediante descifrado manual o con apoyo del algoritmo desarrollado.
+
+\section{Marco Teórico}
+
+\subsection{Criptología}
+
+La criptología es el campo que estudia los métodos relacionados con la protección y el análisis de la información. De forma general, integra dos áreas principales: la criptografía y el criptoanálisis. La primera se orienta al diseño de mecanismos para proteger mensajes, mientras que la segunda analiza la seguridad de dichos mecanismos y busca identificar posibles debilidades \parencite{paredes2006criptografia}.
+
+En seguridad del software, la criptología permite comprender cómo se protege la información cuando se almacena, se procesa o se transmite a través de una red. Por ello, no solo se relaciona con algoritmos matemáticos, sino también con la forma en que estos son implementados dentro de sistemas reales \parencite{alvarez2004criptologia}.
+
+% Imagen sugerida: esquema simple de la criptología dividida en criptografía y criptoanálisis.
+% Archivo sugerido: img/criptologia.png
+
+\subsection{Criptografía}
+
+La criptografía se encarga de transformar información legible en información protegida mediante algoritmos y claves. Su finalidad es evitar que personas no autorizadas puedan comprender el contenido de un mensaje, incluso si logran interceptarlo durante su transmisión \parencite{paredes2006criptografia}.
+
+Dentro de la seguridad informática, la criptografía se asocia con propiedades como confidencialidad, integridad, autenticación y no repudio. La confidencialidad busca que solo los usuarios autorizados accedan al mensaje; la integridad permite identificar alteraciones; la autenticación ayuda a verificar identidades; y el no repudio evita que una acción realizada sea negada posteriormente \parencite{alvarez2004criptologia}.
+
+\subsection{Criptoanálisis}
+
+El criptoanálisis estudia técnicas que permiten evaluar o romper sistemas criptográficos. Su propósito no siempre es malicioso, ya que también puede emplearse para comprobar la resistencia de un algoritmo frente a ataques y mejorar su seguridad antes de utilizarlo en un entorno real \parencite{castro2019criptoanalisis}.
+
+En algoritmos clásicos, como el Código César, el criptoanálisis resulta más sencillo debido a que el espacio de claves es muy reducido. Esto significa que un atacante podría probar todos los desplazamientos posibles hasta encontrar un mensaje coherente. Por este motivo, el estudio de cifras simples es útil para comprender cómo una mala elección criptográfica puede exponer información sensible \parencite{dasilva2023cesar}.
+
+% Imagen sugerida: ejemplo visual de ataque por fuerza bruta probando desplazamientos del 1 al 25.
+% Archivo sugerido: img/fuerza_bruta_cesar.png
+
+\subsection{Código César}
+
+El Código César es un cifrado clásico por sustitución monoalfabética. En este método, cada letra del texto original se reemplaza por otra que se encuentra un número fijo de posiciones adelante dentro del alfabeto. Ese número de posiciones corresponde a la clave o desplazamiento utilizado para cifrar el mensaje.
+
+El proceso de cifrado puede representarse mediante la siguiente expresión:
+
+\begin{equation}
+    C(x) = (x + k) \bmod 26
+\end{equation}
+
+Mientras que el proceso de descifrado se expresa como:
+
+\begin{equation}
+    D(x) = (x - k) \bmod 26
+\end{equation}
+
+Donde $C(x)$ representa la letra cifrada, $D(x)$ representa la letra descifrada, $x$ corresponde a la posición de la letra dentro del alfabeto, $k$ es la clave de desplazamiento y 26 representa la cantidad de letras del alfabeto inglés.
+
+Por ejemplo, con un desplazamiento de tres posiciones, la letra A se transforma en D, la B en E y la C en F. Cuando el desplazamiento llega al final del alfabeto, el operador módulo permite regresar al inicio. Por esa razón, la letra Z puede transformarse en C cuando se aplica una clave de 3.
+
+Aunque este cifrado tiene valor histórico y educativo, no se considera seguro para proteger información real. Su fragilidad se debe a que existen pocos desplazamientos posibles y a que conserva patrones del idioma original, lo cual facilita su análisis mediante fuerza bruta o frecuencia de letras \parencite{dasilva2023cesar}.
+
+% Imagen sugerida: rueda del Código César o alfabeto normal vs. alfabeto desplazado.
+% Archivo sugerido: img/codigo_cesar.png
+
+\subsection{Implementación del Código César en Python}
+
+Python permite implementar el Código César de manera sencilla mediante funciones que trabajan con caracteres y valores numéricos. En este tipo de algoritmo, la función \texttt{ord()} se utiliza para obtener el valor numérico de una letra, mientras que \texttt{chr()} permite convertir un valor numérico nuevamente en carácter.
+
+El algoritmo analiza cada carácter del mensaje ingresado. Si el carácter es una letra, se aplica el desplazamiento definido por el usuario. En cambio, si el carácter corresponde a un espacio, número o símbolo, este se mantiene sin modificación. Esta decisión permite conservar la estructura general del mensaje, aunque solo se cifren los caracteres alfabéticos.
+
+El uso del operador módulo es importante porque evita que el desplazamiento salga del rango del alfabeto. De esta forma, cuando una letra se encuentra cerca del final, el cálculo vuelve al inicio y mantiene la sustitución dentro de las 26 letras disponibles.
+
+\subsection{CyberChef como herramienta de análisis}
+
+CyberChef es una herramienta web utilizada para transformar, codificar, decodificar y analizar datos. En el contexto de esta práctica, permite aplicar operaciones como ROT13, Caesar Cipher, Base64 Encode y Base64 Decode, lo que facilita la comparación entre resultados manuales y resultados obtenidos mediante software.
+
+Su utilidad principal está en que permite construir procesos de análisis mediante una interfaz visual. Esto ayuda a comprender cómo cambia un mensaje cuando se aplican operaciones de cifrado o codificación. Sin embargo, sus resultados dependen de que el usuario seleccione correctamente la operación, la clave y los parámetros adecuados.
+
+% Imagen sugerida: captura de CyberChef aplicando Caesar Cipher o ROT13.
+% Archivo sugerido: img/cyberchef_cesar.png
+
+\subsection{Comunicación cifrada mediante herramientas de red}
+
+En la práctica se utilizó Netcat para enviar mensajes cifrados entre máquinas virtuales. Este tipo de actividad permite observar cómo un mensaje puede ser preparado previamente mediante un algoritmo de cifrado y luego transmitido a través de una conexión de red.
+
+Sin embargo, es importante diferenciar entre cifrar el contenido del mensaje y proteger completamente la comunicación. El Código César solo transforma el texto, pero no ofrece seguridad criptográfica real frente a un atacante. Además, los entornos de red pueden presentar riesgos adicionales, como ataques remotos o análisis de tráfico, por lo que la seguridad no depende únicamente del algoritmo usado para modificar el mensaje \parencite{kurth2020netcat}.
+
+% Imagen sugerida: diagrama de Kali Linux enviando mensaje cifrado hacia Ubuntu mediante Netcat.
+% Archivo sugerido: img/topologia_netcat.png
+
+\subsection{Limitaciones del Código César frente a la criptografía moderna}
+
+El Código César presenta debilidades importantes frente a los criterios actuales de seguridad. La principal limitación es que solo permite un número pequeño de claves posibles, por lo que puede romperse probando todos los desplazamientos. Además, al ser un cifrado de sustitución simple, mantiene ciertos patrones del lenguaje que pueden facilitar el criptoanálisis \parencite{dasilva2023cesar}.
+
+La criptografía moderna, en cambio, utiliza algoritmos con estructuras matemáticas más complejas, claves de mayor tamaño y criterios de seguridad diseñados para resistir ataques computacionales. Por ello, aunque el Código César es útil para aprender conceptos básicos, no debe emplearse para proteger información sensible en aplicaciones reales \parencite{alvarez2004criptologia}.
+
+En este laboratorio, su uso se justifica con fines educativos, ya que permite comprender de manera sencilla los conceptos de texto plano, texto cifrado, clave, desplazamiento, descifrado y vulnerabilidad criptográfica.
+
+\section{Desarrollo}
+
+\subsection{Parte 1: Ejercicios de cifrado}
+
+\subsubsection{Ejercicios de cifrado manual}
+
+En esta primera parte se realizó el cifrado manual de diferentes palabras y frases mediante el Código César, aplicando un desplazamiento de tres posiciones hacia adelante en el alfabeto. Para desarrollar el procedimiento, se elaboraron tablas en Word donde se colocó cada letra del mensaje original, su posición correspondiente, el desplazamiento aplicado y la letra cifrada obtenida.
+
+El procedimiento manual permitió visualizar cómo cada carácter alfabético cambia según la clave establecida. Los espacios se conservaron sin modificación, ya que no forman parte del alfabeto utilizado para el desplazamiento.
+
+Como ejemplo, se realizó el cifrado detallado de la palabra \textit{SOFTWARE}. En este caso, cada letra fue ubicada en el alfabeto, se aplicó el desplazamiento de +3 y posteriormente se obtuvo el texto cifrado correspondiente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ejemplo_cifrado_word.png}
+    \caption{Procedimiento manual del cifrado de la palabra SOFTWARE mediante Código César.}
+    \label{fig:ejemplo_cifrado_word}
+\end{figure}
+
+Después de realizar el ejemplo paso a paso, se desarrollaron todos los ejercicios de cifrado solicitados. En la Figura \ref{fig:tabla_cifrado_word} se presentan los resultados completos obtenidos manualmente para cada palabra o frase.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/tabla_cifrado_word.png}
+    \caption{Tabla completa de ejercicios de cifrado manual con desplazamiento de tres posiciones.}
+    \label{fig:tabla_cifrado_word}
+\end{figure}
+
+Los resultados obtenidos en el proceso de cifrado fueron los siguientes: \textit{SOFTWARE} se transformó en \textit{VRIWZDUH}, \textit{SEGURIDAD} en \textit{VHJXULGDG}, \textit{CRIPTOGRAFIA} en \textit{FULSWRJUDILD}, \textit{I LOVE LINUX} en \textit{L ORYH OLQXA} y \textit{GOD IS LOVE} en \textit{JRG LV ORYH}. Estos resultados muestran que el desplazamiento se aplicó únicamente a las letras, mientras que los espacios permanecieron iguales.
+
+\subsubsection{Ejercicios de descifrado manual}
+
+En esta sección se aplicó el proceso inverso del Código César. Para ello, se utilizó un desplazamiento de tres posiciones hacia atrás en el alfabeto, es decir, un desplazamiento de -3. Este procedimiento permitió recuperar el mensaje original a partir del texto cifrado.
+
+Para evidenciar el proceso manual, se elaboró una tabla detallada con el mensaje cifrado \textit{KROD PXQGR}. En esta tabla se identificó cada letra cifrada, su posición, el desplazamiento inverso aplicado y la letra original obtenida. Como resultado, el mensaje descifrado fue \textit{HOLA MUNDO}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ejemplo_descifrado_word.png}
+    \caption{Procedimiento manual del descifrado del mensaje KROD PXQGR mediante desplazamiento inverso.}
+    \label{fig:ejemplo_descifrado_word}
+\end{figure}
+
+Posteriormente, se realizó el descifrado de todos los mensajes propuestos en la práctica. En la Figura \ref{fig:tabla_descifrado_word} se muestran los resultados completos obtenidos a partir del desplazamiento inverso.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/tabla_descifrado_word.png}
+    \caption{Tabla completa de ejercicios de descifrado manual con desplazamiento inverso de tres posiciones.}
+    \label{fig:tabla_descifrado_word}
+\end{figure}
+
+Los resultados obtenidos en el proceso de descifrado fueron los siguientes: \textit{KROD PXQGR} corresponde a \textit{HOLA MUNDO}, \textit{FUBSWRVHJXULGDG} corresponde a \textit{CRYPTOSEGURIDAD}, \textit{SURJUDPDFLRQ HQ S BWKRQ} corresponde a \textit{PROGRAMACION EN P YTHON}, \textit{OLQXA LV DZHVRPH} corresponde a \textit{LINUX IS AWESOME} y \textit{VDIH QHWZRUN} corresponde a \textit{SAFE NETWORK}.
+
+En el tercer ejercicio de descifrado se conservó el espacio presente en el texto cifrado original. Por sentido del mensaje, puede interpretarse como \textit{PROGRAMACION EN PYTHON}; sin embargo, en el desarrollo se mantuvo la separación obtenida directamente al aplicar el desplazamiento inverso.
+
+
+
+
+\subsection{Parte 2: Comprensión del algoritmo en Python}
+
+En esta parte se analizó el funcionamiento del algoritmo del Código César implementado en Python. El programa solicita al usuario un mensaje y una clave de desplazamiento. Luego, recorre cada carácter del texto ingresado y aplica el cifrado únicamente si el carácter corresponde a una letra. En caso de encontrar espacios, números o símbolos, estos se conservan sin modificación.
+
+El código utilizado durante la práctica se muestra en la Figura \ref{fig:codigo_cesar_python}. Este algoritmo permite observar de manera práctica cómo se realiza el desplazamiento de caracteres dentro del alfabeto.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/codigo_cesar_python.png}
+    \caption{Implementación del algoritmo del Código César en Python.}
+    \label{fig:codigo_cesar_python}
+\end{figure}
+
+Para comprobar el funcionamiento del programa, se ejecutó el algoritmo ingresando un mensaje de prueba y una clave de desplazamiento. El resultado obtenido permitió verificar que el texto cifrado coincide con el procedimiento manual realizado anteriormente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ejecucion_cesar_python.png}
+    \caption{Ejecución del algoritmo del Código César en la terminal.}
+    \label{fig:ejecucion_cesar_python}
+\end{figure}
+
+A continuación, se presenta el análisis de las principales instrucciones utilizadas en el algoritmo:
+
+\subsubsection{Función \texttt{ord()}}
+
+La función \texttt{ord()} permite obtener el valor numérico asociado a un carácter. En este algoritmo, se utiliza para convertir una letra en un número y así poder aplicar operaciones matemáticas sobre ella. Por ejemplo, al usar \texttt{ord('A')} se obtiene el valor numérico correspondiente a la letra A según la codificación utilizada por Python.
+
+Dentro del Código César, esta función es importante porque permite calcular la posición relativa de cada letra dentro del alfabeto antes de aplicar el desplazamiento.
+
+\subsubsection{Función \texttt{chr()}}
+
+La función \texttt{chr()} cumple el proceso contrario a \texttt{ord()}. Es decir, convierte un valor numérico en su carácter correspondiente. Después de calcular la nueva posición de una letra cifrada, el algoritmo utiliza \texttt{chr()} para transformar ese número nuevamente en una letra.
+
+Por ejemplo, si después del cálculo se obtiene la posición correspondiente a la letra D, \texttt{chr()} permite convertir ese valor numérico en el carácter visible dentro del mensaje cifrado.
+
+\subsubsection{Uso del operador \texttt{\% 26}}
+
+El operador \texttt{\% 26} representa una operación módulo. En el Código César se utiliza para asegurar que el desplazamiento se mantenga dentro de las 26 letras del alfabeto inglés.
+
+Su función principal es permitir que, al llegar al final del alfabeto, el conteo vuelva al inicio. Por ejemplo, si se aplica un desplazamiento de +3 a la letra Z, el resultado no debe salirse del alfabeto, sino regresar a la letra C. Por eso, el módulo 26 es esencial para que el cifrado funcione correctamente.
+
+\subsubsection{Funcionamiento del desplazamiento}
+
+El desplazamiento consiste en mover cada letra un número fijo de posiciones dentro del alfabeto. En el caso del cifrado, el desplazamiento se suma a la posición original de la letra. Por ejemplo, con una clave de +3, la letra A se convierte en D, la B en E y la C en F.
+
+En el algoritmo de Python, este proceso se realiza mediante la siguiente operación:
+
+\begin{equation}
+    (ord(caracter) - base + desplazamiento) \bmod 26 + base
+\end{equation}
+
+Primero, se resta la base para obtener la posición de la letra dentro del alfabeto. Luego, se suma el desplazamiento. Después, se aplica el módulo 26 para evitar salir del rango alfabético. Finalmente, se vuelve a sumar la base para obtener el valor numérico real del carácter cifrado.
+
+\subsubsection{Manejo de símbolos, números y espacios}
+
+El algoritmo verifica si cada carácter es una letra mediante la función \texttt{isalpha()}. Si el carácter es alfabético, se aplica el proceso de cifrado. En cambio, si el carácter corresponde a un espacio, número, signo de puntuación o símbolo especial, este se agrega al resultado sin cambios.
+
+Esto permite que el mensaje cifrado mantenga una estructura similar al texto original. Por ejemplo, una frase con espacios seguirá teniendo espacios después del cifrado, y los signos como comas, puntos o números no serán modificados.
+
+En conclusión, el algoritmo implementado en Python permite comprender de forma clara cómo funciona el Código César. Además, facilita la comparación entre el procedimiento manual y el procedimiento automatizado, demostrando que ambos aplican la misma lógica de desplazamiento alfabético.
+
+\subsection{Parte 3: Comunicación cifrada entre máquinas virtuales}
+
+En esta parte de la práctica se realizó una comunicación cifrada entre máquinas virtuales utilizando la herramienta Netcat. El objetivo fue enviar un mensaje previamente cifrado con Código César desde Kali Linux hacia Ubuntu Desktop, verificar su recepción y posteriormente descifrarlo para recuperar el contenido original.
+
+Primero, se identificó la dirección IP de la máquina Ubuntu Desktop mediante el comando \texttt{ip a}. La interfaz activa fue \texttt{enp0s3}, donde se observó la dirección IPv4 \texttt{192.168.200.4}. Esta dirección se utilizó como destino para el envío del mensaje desde Kali Linux.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ubuntu_ip.png}
+    \caption{Identificación de la dirección IP de Ubuntu Desktop utilizada para la comunicación.}
+    \label{fig:ubuntu_ip}
+\end{figure}
+
+Posteriormente, en Ubuntu Desktop se ejecutó Netcat en modo escucha utilizando el puerto 4444. Para ello se empleó el siguiente comando:
+
+\begin{verbatim}
+nc -lvnp 4444
+\end{verbatim}
+
+Este comando permitió que Ubuntu quedara esperando conexiones entrantes desde otra máquina virtual. En la Figura \ref{fig:ubuntu_escucha_netcat} se observa la terminal en modo escucha.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ubuntu_escucha_netcat.png}
+    \caption{Ubuntu Desktop en modo escucha mediante Netcat en el puerto 4444.}
+    \label{fig:ubuntu_escucha_netcat}
+\end{figure}
+
+Durante la prueba inicial, el mensaje no se recibió correctamente debido a que el firewall de Ubuntu se encontraba activo y existían reglas de denegación para algunas direcciones de la red local. Para solucionar este inconveniente, se revisó el estado de UFW y se permitió el tráfico TCP hacia el puerto 4444 mediante el siguiente comando:
+
+\begin{verbatim}
+sudo ufw allow 4444/tcp
+\end{verbatim}
+
+Después de habilitar el puerto, se volvió a ejecutar Netcat en modo escucha y se repitió el envío del mensaje desde Kali Linux. Este ajuste permitió continuar con la comunicación entre las máquinas virtuales.
+
+Desde Kali Linux se envió el mensaje cifrado \texttt{PHQVDMH HQFULSWDGR} hacia la dirección IP de Ubuntu. El comando utilizado fue el siguiente:
+
+\begin{verbatim}
+echo "PHQVDMH HQFULSWDGR" | nc 192.168.200.4 4444
+\end{verbatim}
+
+En este caso, \texttt{echo} permitió escribir el mensaje cifrado y \texttt{nc} se encargó de enviarlo hacia Ubuntu mediante el puerto 4444. En la Figura \ref{fig:kali_envio_netcat} se evidencia el envío del mensaje desde Kali Linux.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/kali_envio_netcat.png}
+    \caption{Envío del mensaje cifrado desde Kali Linux hacia Ubuntu Desktop.}
+    \label{fig:kali_envio_netcat}
+\end{figure}
+
+Una vez enviado el mensaje, Ubuntu Desktop recibió correctamente el texto cifrado. En la terminal se visualizó el mensaje \texttt{PHQVDMH HQFULSWDGR}, lo cual permitió comprobar que la comunicación mediante Netcat se realizó de forma exitosa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ubuntu_recepcion_netcat.png}
+    \caption{Recepción del mensaje cifrado en Ubuntu Desktop mediante Netcat.}
+    \label{fig:ubuntu_recepcion_netcat}
+\end{figure}
+
+Finalmente, se realizó el descifrado del mensaje recibido aplicando el desplazamiento inverso del Código César. Debido a que el mensaje fue cifrado con un desplazamiento de tres posiciones, para descifrarlo se aplicó un desplazamiento de -3.
+
+\begin{center}
+\texttt{PHQVDMH HQFULSWDGR} $\rightarrow$ \texttt{MENSAJE ENCRIPTADO}
+\end{center}
+
+En la Figura \ref{fig:descifrado_netcat} se muestra el proceso de descifrado aplicado al mensaje recibido.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/descifrado_netcat.png}
+    \caption{Descifrado del mensaje recibido mediante desplazamiento inverso del Código César.}
+    \label{fig:descifrado_netcat}
+\end{figure}
+
+Con esta prueba se comprobó que Netcat permite establecer una comunicación básica entre máquinas virtuales y transmitir mensajes cifrados. Sin embargo, también se evidenció que el Código César solo ofrece una protección elemental, ya que el mensaje puede recuperarse fácilmente si se conoce o se prueba el desplazamiento utilizado.
+
+\subsection{Parte 4: Repotenciación del algoritmo en Python}
+
+En esta parte se modificó el algoritmo base del Código César con el objetivo de mejorar su funcionamiento y hacerlo más interactivo para el usuario. A diferencia del programa inicial, esta versión permite seleccionar entre cifrar, descifrar o salir del programa mediante un menú. Además, incorpora validación de entradas incorrectas y conserva caracteres especiales, espacios y números sin alterarlos.
+
+La Figura \ref{fig:algoritmo_repotenciado_codigo} muestra la implementación del algoritmo repotenciado en Python. En esta versión se mantiene la lógica principal del Código César, pero se agregan funciones para organizar mejor el programa y facilitar su uso.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/algoritmo_repotenciado_codigo.png}
+    \caption{Implementación del algoritmo repotenciado del Código César en Python.}
+    \label{fig:algoritmo_repotenciado_codigo}
+\end{figure}
+
+El programa utiliza una función principal llamada \texttt{cifrado\_cesar()}, la cual recibe el texto ingresado y el desplazamiento seleccionado. Si el carácter evaluado es una letra, se aplica el desplazamiento correspondiente. En cambio, si el carácter corresponde a un número, espacio o símbolo especial, se conserva sin modificación. Esta característica permite que el mensaje cifrado mantenga una estructura similar al mensaje original.
+
+También se agregó la función \texttt{pedir\_desplazamiento()}, que valida que el desplazamiento ingresado sea un número entero. Si el usuario escribe un valor no válido, el programa muestra un mensaje de error y solicita nuevamente el dato. De esta manera, se evita que el programa falle por entradas incorrectas.
+
+La Figura \ref{fig:algoritmo_repotenciado_menu} muestra el menú interactivo implementado, donde el usuario puede seleccionar si desea cifrar, descifrar o finalizar el programa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/algoritmo_repotenciado_menu.png}
+    \caption{Menú interactivo del programa repotenciado del Código César.}
+    \label{fig:algoritmo_repotenciado_menu}
+\end{figure}
+
+Para comprobar el funcionamiento del algoritmo, se realizaron varias pruebas de evaluación. Primero, se cifró la palabra \texttt{SOFTWARE} con un desplazamiento de tres posiciones, obteniendo como resultado \texttt{VRIWZDUH}. Luego, se descifró el mensaje \texttt{PHQVDMH HQFULSWDGR}, obteniendo como resultado \texttt{MENSAJE ENCRIPTADO}. También se probó el manejo de caracteres especiales con una frase que contenía comas, espacios, números y signos de puntuación.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/algoritmo_repotenciado_pruebas.png}
+    \caption{Pruebas de cifrado, descifrado y validación del algoritmo repotenciado.}
+    \label{fig:algoritmo_repotenciado_pruebas}
+\end{figure}
+
+Los resultados obtenidos muestran que el algoritmo repotenciado cumple con los requerimientos planteados en la práctica. El programa permite cifrar y descifrar mensajes, valida entradas incorrectas, mantiene el uso de mayúsculas y minúsculas, y conserva los caracteres especiales sin modificarlos.
+
+\subsection{Parte 5: Uso de CyberChef}
+
+En esta parte se utilizó CyberChef para realizar operaciones de cifrado, codificación y decodificación. Aunque la guía menciona operaciones como ROT13, Caesar Cipher, Base64 Encode y Base64 Decode, en la versión utilizada de CyberChef algunas opciones aparecieron con nombres equivalentes. Por ello, se trabajó con las siguientes operaciones:
+
+\begin{itemize}
+    \item \textbf{ROT:} utilizado como equivalente de ROT13.
+    \item \textbf{ROT con Amount 3:} utilizado como equivalente del cifrado César con desplazamiento de tres posiciones.
+    \item \textbf{To Base64:} utilizado como equivalente de Base64 Encode.
+    \item \textbf{From Base64:} utilizado como equivalente de Base64 Decode.
+\end{itemize}
+
+\subsubsection{Operación ROT13}
+
+Para la operación ROT13 se utilizó la opción \textit{ROT} disponible en CyberChef. Esta operación permitió aplicar una rotación de letras dentro del alfabeto. En esta prueba se ingresó el texto \texttt{HOLA MUNDO} y se obtuvo el resultado correspondiente mediante la herramienta.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cyberchef_rot13.png}
+    \caption{Aplicación de la operación ROT como equivalente de ROT13 en CyberChef.}
+    \label{fig:cyberchef_rot13}
+\end{figure}
+
+\subsubsection{Operación Caesar Cipher}
+
+Para representar el cifrado César, se utilizó nuevamente la operación \textit{ROT}, pero modificando el parámetro \textit{Amount} a 3. Esta configuración equivale al desplazamiento de tres posiciones aplicado en el Código César durante la práctica.
+
+En esta prueba se ingresó el mensaje \texttt{MENSAJE ENCRIPTADO}. El resultado obtenido fue \texttt{PHQVDMH HQFULSWDGR}, que coincide con el mensaje cifrado enviado posteriormente mediante Netcat.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cyberchef_caesar.png}
+    \caption{Aplicación de ROT con Amount 3 como equivalente del cifrado César en CyberChef.}
+    \label{fig:cyberchef_caesar}
+\end{figure}
+
+\subsubsection{Operación Base64 Encode}
+
+Para la codificación en Base64 se utilizó la operación \textit{To Base64}, equivalente a Base64 Encode. En esta prueba se ingresó el texto \texttt{MENSAJE ENCRIPTADO} y CyberChef generó su representación codificada.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cyberchef_base64_encode.png}
+    \caption{Codificación del mensaje mediante To Base64 en CyberChef.}
+    \label{fig:cyberchef_base64_encode}
+\end{figure}
+
+\subsubsection{Operación Base64 Decode}
+
+Para realizar el proceso inverso se utilizó la operación \textit{From Base64}, equivalente a Base64 Decode. Al ingresar el texto codificado previamente, se recuperó el mensaje original \texttt{MENSAJE ENCRIPTADO}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cyberchef_base64_decode.png}
+    \caption{Decodificación del mensaje mediante From Base64 en CyberChef.}
+    \label{fig:cyberchef_base64_decode}
+\end{figure}
+
+\subsubsection{Comparación con Python}
+
+Finalmente, se comparó el resultado obtenido en CyberChef con el algoritmo implementado en Python. En ambos casos, al aplicar un desplazamiento de tres posiciones al mensaje \texttt{MENSAJE ENCRIPTADO}, se obtuvo el texto cifrado \texttt{PHQVDMH HQFULSWDGR}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/comparacion_python_cyberchef.png}
+    \caption{Comparación entre el resultado obtenido en Python y CyberChef.}
+    \label{fig:comparacion_python_cyberchef}
+\end{figure}
+
+\subsubsection{Análisis de CyberChef}
+
+A partir del uso de CyberChef se identificaron los siguientes aspectos:
+
+\begin{itemize}
+    \item Permite aplicar operaciones de cifrado, codificación y decodificación de forma visual.
+    \item Facilita la comparación de resultados con algoritmos implementados en Python.
+    \item Algunas operaciones pueden aparecer con nombres distintos a los indicados en la guía, pero cumplen una función equivalente.
+    \item La operación ROT con \textit{Amount} 3 permitió representar el Código César usado en la práctica.
+    \item Las operaciones \textit{To Base64} y \textit{From Base64} permitieron diferenciar codificación de cifrado.
+    \item Puede utilizarse como apoyo en análisis forense digital para revisar cadenas codificadas, patrones o datos transformados.
+\end{itemize}
+
+En conclusión, CyberChef permitió validar los resultados obtenidos en Python y comprobar que el mensaje \texttt{MENSAJE ENCRIPTADO} se transforma correctamente en \texttt{PHQVDMH HQFULSWDGR} al aplicar un desplazamiento César de tres posiciones.
+
+\subsubsection{Investigación sobre CyberChef}
+
+A partir del uso de CyberChef y de la revisión de sus funciones, se respondieron las preguntas planteadas en la práctica.
+
+\begin{itemize}
+    \item \textbf{¿Qué otras herramientas ofrece CyberChef?} \\
+    CyberChef ofrece herramientas para codificación y decodificación, cifrado y descifrado, generación de hashes, cálculo de checksums, compresión y descompresión, creación de hexdumps, conversión de formatos, análisis de direcciones IPv6, revisión de certificados X.509 y cambio de codificación de caracteres \parencite{gchqCyberChef}.
+
+    \item \textbf{¿Qué ventajas presenta?} \\
+    Su principal ventaja es que permite aplicar varias operaciones desde una interfaz visual, sin necesidad de programar cada transformación. Además, permite combinar operaciones en una misma receta, comparar resultados rápidamente y trabajar con datos de forma más sencilla.
+
+    \item \textbf{¿Qué limitaciones tiene?} \\
+    CyberChef depende de que el usuario seleccione correctamente la operación y sus parámetros. Si se usa una receta incorrecta, el resultado también será incorrecto. Además, aunque es útil para analizar y transformar datos, no reemplaza el conocimiento técnico necesario para interpretar los resultados obtenidos.
+
+    \item \textbf{¿Puede utilizarse en análisis forense?} \\
+    Sí, puede utilizarse como apoyo en análisis forense digital, especialmente para decodificar cadenas, revisar datos codificados, analizar patrones, transformar formatos y examinar información sospechosa. Sin embargo, debe complementarse con procedimientos formales de preservación, documentación y validación de evidencia.
+\end{itemize}
+
+\section{Preguntas de Reflexión Final}
+
+\begin{itemize}
+    \item \textbf{¿Por qué el cifrado César es vulnerable?} \\
+    El cifrado César es vulnerable porque utiliza un número muy reducido de claves posibles. En un alfabeto de 26 letras, solo existen 25 desplazamientos útiles, por lo que un atacante puede probar todas las combinaciones hasta encontrar un mensaje legible. Además, al ser un cifrado de sustitución simple, conserva patrones del idioma original, lo que facilita su análisis mediante frecuencia de letras o fuerza bruta \parencite{dasilva2023cesar,castro2019criptoanalisis}.
+
+    \item \textbf{¿Qué rol cumple el desarrollador de software en la protección de datos?} \\
+    El desarrollador de software cumple un rol importante en la protección de datos porque debe implementar mecanismos seguros desde el diseño del sistema. Esto incluye usar algoritmos criptográficos adecuados, validar entradas, proteger credenciales, evitar el uso de métodos inseguros y aplicar buenas prácticas durante el desarrollo. Su responsabilidad no se limita a que el programa funcione, sino también a que la información del usuario se mantenga protegida frente a accesos no autorizados.
+\end{itemize}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item El Código César permitió comprender de forma práctica los conceptos básicos de la criptografía clásica, como texto plano, texto cifrado, clave de desplazamiento y proceso de descifrado.
+
+    \item Los ejercicios manuales de cifrado y descifrado facilitaron la comprensión del funcionamiento interno del algoritmo, ya que se observó cómo cada letra cambia de posición dentro del alfabeto según el desplazamiento aplicado.
+
+    \item La implementación en Python permitió automatizar el proceso de cifrado y descifrado, además de validar entradas, conservar espacios, números y caracteres especiales, y trabajar correctamente con letras mayúsculas y minúsculas.
+
+    \item El uso de Netcat permitió comprobar una comunicación básica entre máquinas virtuales, enviando un mensaje cifrado desde Kali Linux hacia Ubuntu Desktop. Esto permitió relacionar el cifrado de mensajes con un escenario simple de transmisión en red.
+
+    \item CyberChef permitió validar los resultados obtenidos con Python mediante operaciones equivalentes, como ROT con desplazamiento 3 para representar el cifrado César, y To Base64 y From Base64 para diferenciar codificación de cifrado.
+
+    \item El laboratorio evidenció que el Código César no es seguro para proteger información real, debido a que posee pocas claves posibles y puede romperse fácilmente mediante fuerza bruta o análisis de patrones.
+
+    \item El desarrollador de software cumple un rol importante en la protección de datos, ya que debe seleccionar algoritmos criptográficos seguros, evitar métodos obsoletos y aplicar buenas prácticas durante el diseño e implementación de sistemas.
+\end{itemize}
+
+
+\section{Bibliografía}
+\printbibliography
+
+\end{document}

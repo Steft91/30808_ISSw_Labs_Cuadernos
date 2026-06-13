@@ -1,0 +1,420 @@
+\documentclass[journal]{IEEEtran}
+
+%%\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{tikz}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{ref.bib}
+
+\usepackage{hyperref}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+\begin{titlepage}
+    \centering
+    \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 3\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Comprensión, exploración y experimentación del algoritmo AES en un entorno virtual controlado de red en Linux\par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\clearpage
+\onecolumn
+
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+\tableofcontents
+\clearpage
+
+\listoffigures
+\clearpage
+
+\twocolumn
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% --- INICIO DEL CONTENIDO DEL TRABAJO ---
+
+\section{Introducción}
+
+La criptografía simétrica es una técnica fundamental dentro de la seguridad informática, ya que permite proteger información mediante una misma clave secreta para cifrar y descifrar datos. Dentro de este tipo de criptografía, AES se considera uno de los algoritmos más utilizados debido a su eficiencia, robustez y aplicación en distintos entornos de seguridad.
+
+En esta práctica de laboratorio se trabajó con el algoritmo AES en un entorno Linux controlado. Primero, se utilizó OpenSSL en Kali Linux para cifrar y descifrar un archivo de texto mediante AES-256-CBC. Luego, se verificó que el archivo cifrado no fuera legible directamente y que el mensaje original pudiera recuperarse al aplicar el proceso de descifrado con la clave correcta.
+
+Además, se ejecutó un programa en Python basado en AES-256-GCM para comprender el uso de claves, nonce, cifrado autenticado y descifrado. Finalmente, se analizaron modificaciones en el texto cifrado y se compararon modos de operación de AES, con el fin de identificar diferencias relevantes para la seguridad de la información.
+
+\subsection{Objetivo}
+
+Aplicar el cifrado simétrico utilizando el algoritmo AES en un entorno virtual controlado con Linux, comprendiendo su funcionamiento, sus modos de operación y los aspectos de seguridad relacionados con la gestión de claves.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el funcionamiento general del algoritmo AES como mecanismo de cifrado simétrico.
+    \item Utilizar OpenSSL en Kali Linux para cifrar y descifrar archivos mediante AES-256-CBC.
+    \item Verificar que un archivo cifrado no pueda interpretarse directamente como texto legible.
+    \item Ejecutar un programa en Python para cifrar y descifrar información mediante AES-256-GCM.
+    \item Analizar la función de la clave, el nonce y el texto cifrado dentro del proceso de cifrado.
+    \item Manipular el ciphertext para observar el comportamiento del descifrado frente a alteraciones.
+    \item Comparar modos de operación de AES y reflexionar sobre su impacto en la seguridad.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtual controlado con Linux. El escenario principal se basó en el uso de Kali Linux y herramientas criptográficas disponibles en terminal.
+
+\begin{itemize}
+    \item \textbf{Kali Linux:} máquina principal utilizada para ejecutar OpenSSL, crear archivos de texto, cifrar y descifrar información con AES.
+    
+    \item \textbf{OpenSSL:} herramienta utilizada para aplicar cifrado y descifrado de archivos mediante AES-256-CBC.
+    
+    \item \textbf{Python 3:} lenguaje utilizado para ejecutar el algoritmo AES-256-GCM mediante la librería \texttt{cryptography}.
+    
+    \item \textbf{Librería cryptography:} biblioteca empleada para implementar cifrado y descifrado autenticado mediante \texttt{AESGCM}.
+    
+    \item \textbf{hexdump:} herramienta utilizada para visualizar el contenido cifrado de archivos en formato hexadecimal y comparar diferencias entre modos de operación.
+\end{itemize}
+
+El uso de este entorno permitió realizar pruebas de cifrado, descifrado, verificación visual del contenido cifrado y análisis básico de seguridad sin afectar sistemas reales.
+
+\section{Marco Teórico}
+
+\subsection{Criptología}
+
+La criptología es el área que estudia los métodos utilizados para proteger y analizar información. Dentro de ella se encuentran la criptografía, orientada al diseño de mecanismos de protección, y el criptoanálisis, encargado de estudiar posibles debilidades en dichos mecanismos.
+
+Según \textcite{paredes2006criptografia}, ``la criptografía se ocupa de transformar mensajes para ocultar su significado''. Esto significa que su finalidad principal es proteger la información frente a accesos no autorizados.
+
+En el contexto de esta práctica, la criptología permite comprender por qué se utilizan algoritmos como AES para cifrar archivos y proteger datos dentro de entornos controlados de red.
+
+\subsection{Criptografía simétrica}
+
+La criptografía simétrica utiliza una misma clave secreta para cifrar y descifrar la información. Esto significa que tanto el emisor como el receptor deben conocer la clave previamente para poder proteger y recuperar el mensaje.
+
+Según \textcite{vargas2015comparacion}, ``los algoritmos simétricos emplean la misma clave para cifrar y descifrar''. Esto permite que el proceso sea rápido y eficiente, pero también genera un reto importante: proteger la clave compartida.
+
+En esta práctica, AES se emplea como algoritmo simétrico porque el archivo cifrado con OpenSSL solo puede descifrarse correctamente usando la misma contraseña o clave utilizada durante el cifrado.
+
+% Imagen sugerida: esquema de cifrado simétrico: mensaje + clave -> cifrado -> misma clave -> descifrado.
+% Archivo sugerido: img/esquema_criptografia_simetrica.png
+
+\subsection{Advanced Encryption Standard}
+
+AES, o Advanced Encryption Standard, es un algoritmo de cifrado simétrico por bloques. Fue adoptado como estándar para reemplazar a DES, debido a que DES comenzó a considerarse insuficiente frente a ataques modernos de fuerza bruta.
+
+Según \textcite{rijmen1998rijndael}, ``Rijndael es un cifrador de bloques iterativo''. Esto significa que AES trabaja aplicando varias rondas de transformación sobre bloques de datos hasta obtener el texto cifrado.
+
+Según \textcite{pousa2011aes}, ``AES es un algoritmo de cifrado simétrico de bloques''. En la práctica, esto se refleja en el uso de AES-256-CBC para cifrar un archivo completo mediante OpenSSL.
+
+AES trabaja con bloques de 128 bits y permite claves de 128, 192 y 256 bits. Dependiendo del tamaño de la clave, se aplican distintas rondas internas de transformación. En esta práctica se utilizó AES-256, por lo que la clave corresponde a una longitud de 256 bits.
+
+% Imagen sugerida: tabla simple AES-128, AES-192 y AES-256 con número de rondas.
+% Archivo sugerido: img/tamanos_clave_aes.png
+
+\subsection{Operaciones internas de AES}
+
+AES realiza varias operaciones internas sobre los datos. Entre ellas se encuentran SubBytes, ShiftRows, MixColumns y AddRoundKey. Estas transformaciones permiten sustituir, permutar y combinar los datos con la clave de ronda.
+
+Según \textcite{pousa2011aes}, ``AES realiza transformaciones sucesivas sobre una matriz de bytes''. Esto significa que el algoritmo no cifra letra por letra, sino que procesa bloques completos mediante operaciones matemáticas organizadas en rondas.
+
+Estas operaciones son importantes porque aportan confusión y difusión al proceso criptográfico. La confusión dificulta relacionar el texto cifrado con la clave, mientras que la difusión permite que un cambio pequeño en el texto original afecte múltiples partes del resultado cifrado.
+
+\subsection{OpenSSL y cifrado AES en Linux}
+
+OpenSSL es una herramienta utilizada en sistemas Linux para ejecutar operaciones criptográficas, gestionar certificados y aplicar algoritmos de cifrado. En esta práctica se utilizó para cifrar y descifrar archivos mediante AES-256-CBC.
+
+Según \textcite{angueta2004ssl}, ``OpenSSL proporciona herramientas para implementar seguridad en servidores Linux''. Esto significa que puede utilizarse tanto en escenarios de administración de sistemas como en prácticas de cifrado y protección de información.
+
+El comando \texttt{openssl enc -aes-256-cbc} permite cifrar archivos usando AES con una clave de 256 bits en modo CBC. En el laboratorio, este comando permitió transformar un mensaje legible en un archivo cifrado cuyo contenido no podía interpretarse directamente.
+
+\subsection{Modos de operación de AES}
+
+Como AES cifra bloques de tamaño fijo, necesita modos de operación para proteger mensajes o archivos más largos. Entre los modos más conocidos se encuentran ECB, CBC, CFB, OFB y GCM.
+
+El modo ECB cifra cada bloque de forma independiente, por lo que puede revelar patrones cuando se cifran bloques repetidos. CBC encadena cada bloque con el bloque anterior, reduciendo patrones visibles, pero requiere un vector de inicialización. CFB y OFB convierten el cifrado por bloques en un flujo de datos. GCM, además de cifrar, permite autenticar la información.
+
+Según \textcite{vargas2015comparacion}, ``la seguridad y la eficiencia diferencian a los algoritmos de cifrado''. Esto también puede aplicarse a los modos de operación, ya que cada modo presenta ventajas, limitaciones y usos específicos.
+
+% Imagen sugerida: esquema comparativo ECB vs CBC mostrando bloques independientes y bloques encadenados.
+% Archivo sugerido: img/modos_ecb_cbc.png
+
+\subsection{AES-GCM y nonce}
+
+AES-GCM es un modo de operación que combina cifrado con autenticación. Esto significa que no solo protege la confidencialidad del mensaje, sino que también permite detectar modificaciones en el texto cifrado.
+
+En el programa de Python de esta práctica se utilizó un nonce, que funciona como un valor único empleado durante el cifrado. Si se reutiliza la misma clave con el mismo nonce en mensajes diferentes, se debilita la seguridad del sistema.
+
+Según \textcite{cano2016gestion}, ``la gestión segura de la información exige asumir consecuencias sobre su tratamiento''. Esto se relaciona con AES-GCM porque el manejo correcto de claves y nonce es parte esencial de la protección de los datos.
+
+\subsection{Gestión de claves y seguridad de la información}
+
+La seguridad de AES no depende únicamente del algoritmo, sino también de cómo se manejen las claves. Si la clave se comparte por un canal inseguro, se reutiliza sin control o queda expuesta, el sistema puede quedar comprometido aunque el algoritmo sea fuerte.
+
+Según \textcite{cano2016gestion}, ``la protección de la información requiere prácticas definidas de seguridad''. Esto significa que el cifrado debe formar parte de una gestión más amplia que incluya cuidado de claves, control de accesos y buenas prácticas de implementación.
+
+En esta práctica, la clave se utilizó en OpenSSL como contraseña de cifrado y en Python como clave AES-256. En ambos casos, la confidencialidad del mensaje depende de que la clave permanezca protegida.
+
+
+\section{Desarrollo}
+
+\subsection{Paso 1: Preparación del entorno}
+
+La práctica se desarrolló en Kali Linux utilizando OpenSSL como herramienta principal para aplicar cifrado y descifrado mediante AES. Primero, se verificó que OpenSSL estuviera instalado en el sistema mediante el siguiente comando:
+
+\begin{verbatim}
+openssl version
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/openssl_version.png}
+    \caption{Verificación de la versión de OpenSSL instalada en Kali Linux.}
+    \label{fig:openssl_version}
+\end{figure}
+
+\subsection{Paso 2: Creación del archivo de texto}
+
+Luego, se creó un archivo llamado \texttt{mensaje.txt} con el contenido solicitado en la práctica. Para ello se utilizó el comando:
+
+\begin{verbatim}
+echo "Este es un mensaje secreto que vamos a cifrar usando AES" > mensaje.txt
+cat mensaje.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/mensaje_original.png}
+    \caption{Creación y verificación del archivo de texto original.}
+    \label{fig:mensaje_original}
+\end{figure}
+
+\subsection{Paso 3: Cifrado con AES-256-CBC}
+
+Para cifrar el archivo se utilizó AES-256-CBC mediante OpenSSL. El parámetro \texttt{-salt} permitió agregar una sal al proceso de cifrado, aumentando la seguridad frente a ataques basados en valores repetidos.
+
+\begin{verbatim}
+openssl enc -aes-256-cbc -salt -in mensaje.txt -out mensaje_cifrado.txt
+\end{verbatim}
+
+Durante la ejecución, OpenSSL solicitó una contraseña, la cual fue utilizada como clave secreta para el proceso de cifrado. Después, se verificó la creación del archivo cifrado con el comando:
+
+\begin{verbatim}
+ls -l mensaje_cifrado.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/cifrado_aes_cbc.png}
+    \caption{Cifrado del archivo mensaje.txt mediante AES-256-CBC en OpenSSL.}
+    \label{fig:cifrado_aes_cbc}
+\end{figure}
+
+\subsection{Paso 4: Verificación del archivo cifrado}
+
+Para comprobar que el archivo fue cifrado correctamente, se intentó visualizar su contenido directamente desde la terminal. El resultado fue un conjunto de caracteres no legibles, lo que evidenció que el contenido original ya no podía interpretarse como texto plano.
+
+\begin{verbatim}
+cat mensaje_cifrado.txt
+\end{verbatim}
+
+También se puede revisar el contenido cifrado en formato hexadecimal mediante:
+
+\begin{verbatim}
+hexdump -C mensaje_cifrado.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/archivo_cifrado_cat.png}
+    \caption{Verificación del contenido cifrado del archivo mediante terminal.}
+    \label{fig:archivo_cifrado_cat}
+\end{figure}
+
+\subsection{Paso 5: Descifrado del archivo}
+
+Para recuperar el mensaje original, se aplicó el proceso inverso utilizando el mismo algoritmo y la misma contraseña empleada durante el cifrado.
+
+\begin{verbatim}
+openssl enc -d -aes-256-cbc -in mensaje_cifrado.txt -out mensaje_descifrado.txt
+cat mensaje_descifrado.txt
+\end{verbatim}
+
+El resultado obtenido fue el mensaje original, lo que confirmó que el proceso de cifrado y descifrado se realizó correctamente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/descifrado_aes_cbc.png}
+    \caption{Descifrado del archivo cifrado y recuperación del mensaje original.}
+    \label{fig:descifrado_aes_cbc}
+\end{figure}
+
+\subsection{Actividad complementaria 1: AES-256-GCM en Python}
+
+En esta actividad se ejecutó un programa en Python utilizando la librería \texttt{cryptography}. El objetivo fue cifrar y descifrar un mensaje mediante AES-256-GCM, observando el uso de una clave de 256 bits, un nonce y el texto cifrado generado.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/python_aesgcm_codigo.png}
+    \caption{Implementación del cifrado AES-256-GCM en Python.}
+    \label{fig:python_aesgcm_codigo}
+\end{figure}
+
+Al ejecutar el programa, se generó una clave AES-256, un nonce aleatorio y el ciphertext correspondiente. Posteriormente, el programa descifró el contenido y recuperó el mensaje original.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/python_aesgcm_ejecucion.png}
+    \caption{Ejecución del programa AES-256-GCM en Python.}
+    \label{fig:python_aesgcm_ejecucion}
+\end{figure}
+
+\subsection{Actividad complementaria 2: Manipulación del ciphertext}
+
+Para analizar la robustez del cifrado AES-256-GCM, se modificó manualmente el primer byte del \textit{ciphertext}. Para ello, se convirtió el texto cifrado en un arreglo de bytes, se alteró el primer valor mediante una operación XOR y luego se intentó descifrar nuevamente.
+
+\begin{verbatim}
+ciphertext = bytearray(ciphertext)
+ciphertext[0] ^= 1
+ciphertext = bytes(ciphertext)
+\end{verbatim}
+
+Al intentar descifrar el mensaje modificado, el programa detectó la alteración y no permitió recuperar el texto original. Esto demuestra que AES-GCM proporciona autenticación del mensaje y permite identificar modificaciones en el contenido cifrado.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ciphertext_modificado.png}
+    \caption{Manipulación del ciphertext y error durante el descifrado en AES-GCM.}
+    \label{fig:ciphertext_modificado}
+\end{figure}
+
+\subsection{Actividad complementaria 3: Comparación de modos de operación AES}
+
+Finalmente, se investigaron distintos modos de operación de AES, como ECB, CBC, CFB, OFB y GCM. Para la parte experimental se cifró un archivo de texto utilizando dos modos de operación mediante OpenSSL: CBC y ECB.
+
+\begin{verbatim}
+openssl enc -aes-256-cbc -salt -in modos.txt -out modos_cbc.bin -pass pass:aes12345
+openssl enc -aes-256-ecb -salt -in modos.txt -out modos_ecb.bin -pass pass:aes12345
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/modos_aes_openssl.png}
+    \caption{Cifrado de un archivo utilizando los modos CBC y ECB con OpenSSL.}
+    \label{fig:modos_aes_openssl}
+\end{figure}
+
+Después, se visualizaron los archivos cifrados mediante \texttt{hexdump} para comparar sus salidas en formato hexadecimal.
+
+\begin{verbatim}
+hexdump -C modos_cbc.bin
+hexdump -C modos_ecb.bin
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/hexdump_comparacion.png}
+    \caption{Comparación visual mediante hexdump de los archivos cifrados en CBC y ECB.}
+    \label{fig:hexdump_comparacion}
+\end{figure}
+
+Al comparar los resultados, se observó que ambos archivos generaron contenido no legible. Sin embargo, desde el punto de vista de seguridad, CBC es más adecuado que ECB porque encadena los bloques de cifrado y reduce la exposición de patrones repetidos. ECB, en cambio, cifra bloques iguales de la misma manera, lo que puede revelar información estructural del archivo.
+
+\section{Preguntas de Análisis}
+
+\subsection{Actividad complementaria 1: AES-256-GCM en Python}
+
+\begin{itemize}
+    \item \textbf{¿Por qué la clave AES-256 tiene exactamente 32 bytes?} \\
+    La clave AES-256 tiene exactamente 32 bytes porque cada byte equivale a 8 bits. Por lo tanto, al multiplicar 32 bytes por 8 bits se obtiene una clave de 256 bits. Esta longitud corresponde al tamaño de clave utilizado por AES-256.
+
+    \item \textbf{¿Qué función cumple el nonce en el proceso de cifrado?} \\
+    El nonce funciona como un valor único que se utiliza junto con la clave durante el proceso de cifrado. Su objetivo es evitar que el mismo mensaje cifrado con la misma clave produzca siempre el mismo resultado. En AES-GCM, el nonce es fundamental porque permite generar un flujo de cifrado distinto para cada operación.
+
+    \item \textbf{¿Qué ocurre si se utiliza la misma clave y nonce en dos mensajes diferentes?} \\
+    Si se reutiliza la misma clave y el mismo nonce para cifrar mensajes diferentes, la seguridad del cifrado se debilita. Esto puede permitir que un atacante compare los textos cifrados y obtenga información sobre los mensajes originales. Por esta razón, en AES-GCM el nonce debe ser único para cada cifrado.
+
+    \item \textbf{¿Por qué AES se considera un algoritmo simétrico?} \\
+    AES se considera un algoritmo simétrico porque utiliza la misma clave secreta para cifrar y descifrar la información. Esto significa que quien cifra y quien descifra deben conocer la misma clave. Por esta razón, la seguridad del sistema depende no solo del algoritmo, sino también de la correcta protección de la clave.
+
+    \item \textbf{¿Qué ventaja tiene el modo GCM frente a CBC?} \\
+    El modo GCM tiene la ventaja de proporcionar cifrado autenticado. Esto significa que no solo protege la confidencialidad del mensaje, sino que también permite detectar si el texto cifrado fue modificado. En cambio, CBC cifra la información, pero por sí solo no verifica la autenticidad o integridad del mensaje.
+\end{itemize}
+
+\subsection{Actividad complementaria 2: Manipulación del ciphertext}
+
+\begin{itemize}
+    \item \textbf{¿Qué ocurre al intentar descifrar el mensaje modificado?} \\
+    Al modificar el primer byte del \textit{ciphertext} e intentar descifrarlo, el programa no recupera el mensaje original y genera un error. Esto ocurre porque AES-GCM incluye autenticación del mensaje; por lo tanto, si el contenido cifrado cambia, la verificación falla y el descifrado se rechaza.
+
+    Este comportamiento demuestra que AES-GCM permite detectar alteraciones en el texto cifrado. Por ello, resulta más seguro frente a manipulaciones no autorizadas que modos que solo cifran, pero no autentican el contenido.
+\end{itemize}
+
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item AES permitió comprender el funcionamiento de la criptografía simétrica, ya que el mismo secreto utilizado para cifrar fue necesario para recuperar el mensaje original durante el descifrado.
+
+    \item OpenSSL facilitó la aplicación práctica de AES-256-CBC en Kali Linux, permitiendo cifrar un archivo de texto, verificar que su contenido ya no era legible y descifrarlo correctamente con la contraseña adecuada.
+
+    \item La práctica evidenció que un archivo cifrado no puede interpretarse directamente como texto plano, ya que su contenido se transforma en datos no legibles para quien no posee la clave correcta.
+
+    \item La implementación de AES-256-GCM en Python permitió analizar elementos importantes del cifrado moderno, como la clave de 256 bits, el nonce, el ciphertext y el proceso de descifrado autenticado.
+
+    \item La manipulación del ciphertext demostró que AES-GCM detecta alteraciones en el mensaje cifrado, ya que al modificar un byte el programa no permitió recuperar el texto original.
+
+    \item La comparación de modos de operación permitió identificar que no todos los modos ofrecen el mismo nivel de seguridad. ECB puede revelar patrones, mientras que CBC reduce esa exposición al encadenar bloques de cifrado.
+
+    \item La seguridad de AES depende de una implementación correcta y de una adecuada gestión de claves. Si la clave o el nonce se reutilizan o se exponen, el sistema puede quedar comprometido aunque el algoritmo sea fuerte.
+
+    \item En general, el laboratorio permitió relacionar el uso de OpenSSL, Python y herramientas de análisis como \texttt{hexdump} para comprender la aplicación práctica del cifrado simétrico en entornos Linux.
+\end{itemize}
+
+\section{Bibliografía}
+\printbibliography
+\end{document}

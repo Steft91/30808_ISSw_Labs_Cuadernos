@@ -1,0 +1,11 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Verificación de la versión de OpenSSL instalada en Kali Linux.}}{3}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Generación de la clave privada RSA de 2048 bits mediante OpenSSL.}}{3}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Generación de la clave pública RSA a partir de la clave privada.}}{3}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Verificación de los archivos de clave privada y clave pública generados.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Creación y visualización del archivo de texto original.}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Encriptación del archivo mensaje.txt utilizando la clave pública RSA.}}{4}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Verificación del archivo encriptado generado mediante RSA.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Desencriptación del archivo mediante la clave privada RSA.}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Verificación de coincidencia entre el archivo original y el archivo desencriptado.}}{4}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Implementación básica del algoritmo RSA en Python.}}{4}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Ejecución del algoritmo RSA básico en Python.}}{5}{figure.11}%

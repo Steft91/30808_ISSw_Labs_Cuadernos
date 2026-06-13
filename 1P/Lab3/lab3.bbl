@@ -1,0 +1,375 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{albitz2006dns}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e209ad8ba9e651d3b5deac05374e08dc}{%
+           family={Albitz},
+           familyi={A\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6f5c8c4506e488a5ea5ef2b33dd9113f}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Cricket},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {O'Reilly Media}%
+      }
+      \strng{namehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{fullhash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{fullhashraw}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{bibnamehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authorbibnamehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authornamehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authorfullhash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authorfullhashraw}{cf8210fc0a08124259d0dfc2e296c539}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{5}
+      \field{title}{DNS and BIND}
+      \field{year}{2006}
+    \endentry
+    \entry{hutchins2011intelligence}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e351d10f988c7ae23feefb1b74338fa1}{%
+           family={Hutchins},
+           familyi={H\bibinitperiod},
+           given={Eric\bibnamedelima M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=295871df91189444fba841ef91b5d786}{%
+           family={Cloppert},
+           familyi={C\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=70c4581d9eb32b88a928c4d426eccbdd}{%
+           family={Amin},
+           familyi={A\bibinitperiod},
+           given={Rohan\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{077878fbe3d108811b58814f14bdbfe5}
+      \strng{fullhash}{996b3f601f0973e9438f7df93beab406}
+      \strng{fullhashraw}{996b3f601f0973e9438f7df93beab406}
+      \strng{bibnamehash}{996b3f601f0973e9438f7df93beab406}
+      \strng{authorbibnamehash}{996b3f601f0973e9438f7df93beab406}
+      \strng{authornamehash}{077878fbe3d108811b58814f14bdbfe5}
+      \strng{authorfullhash}{996b3f601f0973e9438f7df93beab406}
+      \strng{authorfullhashraw}{996b3f601f0973e9438f7df93beab406}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Leading Issues in Information Warfare \& Security Research}
+      \field{title}{Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains}
+      \field{volume}{1}
+      \field{year}{2011}
+      \field{pages}{80\bibrangedash 106}
+      \range{pages}{27}
+    \endentry
+    \entry{scarfone2008testing}{report}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffbf3d2da7973bafe66533b2afd05546}{%
+           family={Souppaya},
+           familyi={S\bibinitperiod},
+           given={Murugiah},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bfca12c4b2ee6dc23317175ba6adfb13}{%
+           family={Cody},
+           familyi={C\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dcd0ff078f088ae18dc4ce37d978718}{%
+           family={Orebaugh},
+           familyi={O\bibinitperiod},
+           given={Angela},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{fullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{fullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \strng{bibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorbibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authornamehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{authorfullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorfullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{SP 800-115}
+      \field{title}{Technical Guide to Information Security Testing and Assessment}
+      \field{type}{techreport}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+    \endentry
+    \entry{skoudis2006counterhack}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8cd78b14ec2ddf59fe20e36bfabdea91}{%
+           family={Skoudis},
+           familyi={S\bibinitperiod},
+           given={Ed},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8ba6f99272d82b8988e84b6016387062}{%
+           family={Liston},
+           familyi={L\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Prentice Hall}%
+      }
+      \strng{namehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{fullhash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{fullhashraw}{a03bec6d86d551149fb63de76203b70f}
+      \strng{bibnamehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authorbibnamehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authornamehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authorfullhash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authorfullhashraw}{a03bec6d86d551149fb63de76203b70f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{Counter Hack Reloaded}
+      \field{year}{2006}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{albitz2006dns}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e209ad8ba9e651d3b5deac05374e08dc}{%
+           family={Albitz},
+           familyi={A\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6f5c8c4506e488a5ea5ef2b33dd9113f}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Cricket},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {O'Reilly Media}%
+      }
+      \strng{namehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{fullhash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{fullhashraw}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{bibnamehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authorbibnamehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authornamehash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authorfullhash}{cf8210fc0a08124259d0dfc2e296c539}
+      \strng{authorfullhashraw}{cf8210fc0a08124259d0dfc2e296c539}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{5}
+      \field{title}{DNS and BIND}
+      \field{year}{2006}
+    \endentry
+    \entry{hutchins2011intelligence}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e351d10f988c7ae23feefb1b74338fa1}{%
+           family={Hutchins},
+           familyi={H\bibinitperiod},
+           given={Eric\bibnamedelima M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=295871df91189444fba841ef91b5d786}{%
+           family={Cloppert},
+           familyi={C\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=70c4581d9eb32b88a928c4d426eccbdd}{%
+           family={Amin},
+           familyi={A\bibinitperiod},
+           given={Rohan\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{077878fbe3d108811b58814f14bdbfe5}
+      \strng{fullhash}{996b3f601f0973e9438f7df93beab406}
+      \strng{fullhashraw}{996b3f601f0973e9438f7df93beab406}
+      \strng{bibnamehash}{996b3f601f0973e9438f7df93beab406}
+      \strng{authorbibnamehash}{996b3f601f0973e9438f7df93beab406}
+      \strng{authornamehash}{077878fbe3d108811b58814f14bdbfe5}
+      \strng{authorfullhash}{996b3f601f0973e9438f7df93beab406}
+      \strng{authorfullhashraw}{996b3f601f0973e9438f7df93beab406}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Leading Issues in Information Warfare \& Security Research}
+      \field{title}{Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains}
+      \field{volume}{1}
+      \field{year}{2011}
+      \field{pages}{80\bibrangedash 106}
+      \range{pages}{27}
+    \endentry
+    \entry{scarfone2008testing}{report}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffbf3d2da7973bafe66533b2afd05546}{%
+           family={Souppaya},
+           familyi={S\bibinitperiod},
+           given={Murugiah},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bfca12c4b2ee6dc23317175ba6adfb13}{%
+           family={Cody},
+           familyi={C\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dcd0ff078f088ae18dc4ce37d978718}{%
+           family={Orebaugh},
+           familyi={O\bibinitperiod},
+           given={Angela},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{fullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{fullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \strng{bibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorbibnamehash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authornamehash}{e78c6af0c60d5232f50e342025fca0b5}
+      \strng{authorfullhash}{3551b727355953e42e86918b39f6fd66}
+      \strng{authorfullhashraw}{3551b727355953e42e86918b39f6fd66}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{SP 800-115}
+      \field{title}{Technical Guide to Information Security Testing and Assessment}
+      \field{type}{techreport}
+      \field{year}{2008}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/pubs/sp/800/115/final
+      \endverb
+    \endentry
+    \entry{skoudis2006counterhack}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8cd78b14ec2ddf59fe20e36bfabdea91}{%
+           family={Skoudis},
+           familyi={S\bibinitperiod},
+           given={Ed},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8ba6f99272d82b8988e84b6016387062}{%
+           family={Liston},
+           familyi={L\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Prentice Hall}%
+      }
+      \strng{namehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{fullhash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{fullhashraw}{a03bec6d86d551149fb63de76203b70f}
+      \strng{bibnamehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authorbibnamehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authornamehash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authorfullhash}{a03bec6d86d551149fb63de76203b70f}
+      \strng{authorfullhashraw}{a03bec6d86d551149fb63de76203b70f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{Counter Hack Reloaded}
+      \field{year}{2006}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

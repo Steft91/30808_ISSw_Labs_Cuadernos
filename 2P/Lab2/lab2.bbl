@@ -1,0 +1,681 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{abril2019firmas}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=efc14e0402ab20199b2446dd436fa5aa}{%
+           family={Abril},
+           familyi={A\bibinitperiod},
+           given={Rubén\bibnamedelima Rodríguez},
+           giveni={R\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{fullhash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{fullhashraw}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{bibnamehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authorbibnamehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authornamehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authorfullhash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authorfullhashraw}{efc14e0402ab20199b2446dd436fa5aa}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Derecom: Revista Internacional de Derecho de la Comunicación y las Nuevas Tecnologías}
+      \field{number}{27}
+      \field{title}{On the cryptographic certification of signatures in agreements}
+      \field{year}{2019}
+      \field{pages}{112\bibrangedash 138}
+      \range{pages}{27}
+      \verb{urlraw}
+      \verb https://dialnet.unirioja.es/servlet/articulo?codigo=7064840
+      \endverb
+      \verb{url}
+      \verb https://dialnet.unirioja.es/servlet/articulo?codigo=7064840
+      \endverb
+    \endentry
+    \entry{andrade2019funciones}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4d8fea18aaee46dd3183db6275c29ffd}{%
+           family={Andrade\bibnamedelima Bazurto},
+           familyi={A\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Alicia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Alicante}%
+      }
+      \strng{namehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{fullhash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{fullhashraw}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{bibnamehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authorbibnamehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authornamehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authorfullhash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authorfullhashraw}{4d8fea18aaee46dd3183db6275c29ffd}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Características y aplicaciones de las funciones resumen criptográficas en la gestión de contraseñas}
+      \field{type}{Tesis doctoral}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://rua.ua.es/dspace/bitstream/10045/96849/1/tesis_alicia_andrade.pdf
+      \endverb
+      \verb{url}
+      \verb https://rua.ua.es/dspace/bitstream/10045/96849/1/tesis_alicia_andrade.pdf
+      \endverb
+    \endentry
+    \entry{cardenas2001llaves}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1938a0b34ac7b610434622ab0f79f7b1}{%
+           family={Cárdenas},
+           familyi={C\bibinitperiod},
+           given={Roberto\bibnamedelima Gómez},
+           giveni={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8bfebf75e5c7bc14f46df340436f3820}{%
+           family={Plaza},
+           familyi={P\bibinitperiod},
+           given={Ricardo\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1abc90fc5d80b7b1ce793277ed79b6c3}{%
+           family={Grego},
+           familyi={G\bibinitperiod},
+           given={Adolfo},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {México}%
+      }
+      \strng{namehash}{7b8716315cdb5ba2695980314e584583}
+      \strng{fullhash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{fullhashraw}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{bibnamehash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{authorbibnamehash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{authornamehash}{7b8716315cdb5ba2695980314e584583}
+      \strng{authorfullhash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{authorfullhashraw}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{X Congreso Internacional de Computación}
+      \field{title}{Esquema de almacenamiento seguro de llaves criptográficas}
+      \field{year}{2001}
+      \verb{urlraw}
+      \verb https://cryptomex.org/Publicaciones/CIC2001.pdf
+      \endverb
+      \verb{url}
+      \verb https://cryptomex.org/Publicaciones/CIC2001.pdf
+      \endverb
+    \endentry
+    \entry{castillo2020md5}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c2cef7e5d4fba892710489ad74956d6e}{%
+           family={Castillo\bibnamedelima Barquero},
+           familyi={C\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Randall},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{fullhash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{fullhashraw}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{bibnamehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authorbibnamehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authornamehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authorfullhash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authorfullhashraw}{c2cef7e5d4fba892710489ad74956d6e}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Repositorio Universidad San Marcos}
+      \field{title}{Algoritmo MD5 (Message Digest Algorithm 5)}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2178
+      \endverb
+      \verb{url}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2178
+      \endverb
+    \endentry
+    \entry{leka2024python}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=2774287477d004bb2b572ce8aa19742d}{%
+           family={Leka},
+           familyi={L\bibinitperiod},
+           given={Hizer},
+           giveni={H\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=1159a9440a4e83fd30c6ca7b7fe4c0a5}{%
+           family={Leka},
+           familyi={L\bibinitperiod},
+           given={Arta},
+           giveni={A\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{fullhash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{fullhashraw}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{bibnamehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authorbibnamehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authornamehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authorfullhash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authorfullhashraw}{6527aef5b85f2857c078c668f50c66bf}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Business and Technology}
+      \field{number}{2}
+      \field{title}{Applied cryptography with Python}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{1\bibrangedash 17}
+      \range{pages}{17}
+      \verb{urlraw}
+      \verb https://knowledgecenter.ubt-uni.net/ijbte/vol12/iss2/9/
+      \endverb
+      \verb{url}
+      \verb https://knowledgecenter.ubt-uni.net/ijbte/vol12/iss2/9/
+      \endverb
+    \endentry
+    \entry{michail2016sha}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=5a22477a912a45adc8d00ccfe4419a61}{%
+           family={Michail},
+           familyi={M\bibinitperiod},
+           given={Harris\bibnamedelima E.},
+           giveni={H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b1633fdaf24e4f0a0f7931e26763193b}{%
+           family={Athanasiou},
+           familyi={A\bibinitperiod},
+           given={Georgios\bibnamedelima S.},
+           giveni={G\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4afdc0abc610699720a2361612a8f7e2}{%
+           family={Theodoridis},
+           familyi={T\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99e14ab7b3ff4167d71bae333781a249}{%
+           family={Gregoriades},
+           familyi={G\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=42ed09b6c6c9cff25aea9e074e42cbbd}{%
+           family={Goutis},
+           familyi={G\bibinitperiod},
+           given={Costas\bibnamedelima E.},
+           giveni={C\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f52dce0eb551fbfbd0ac4b2304cec707}
+      \strng{fullhash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{fullhashraw}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{bibnamehash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{authorbibnamehash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{authornamehash}{f52dce0eb551fbfbd0ac4b2304cec707}
+      \strng{authorfullhash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{authorfullhashraw}{b3173dd52d70488dabe7d257c284a1e0}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Microprocessors and Microsystems}
+      \field{title}{Design and implementation of totally-self checking SHA-1 and SHA-256 hash functions' architectures}
+      \field{volume}{45}
+      \field{year}{2016}
+      \field{pages}{227\bibrangedash 240}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1016/j.micpro.2016.05.009
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0141933116300473
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0141933116300473
+      \endverb
+    \endentry
+    \entry{owaspPasswordStorage}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b0d7a4bf1a0878d4e92cdd7461e48710}{%
+           family={{OWASP Foundation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{bibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorbibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authornamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado para buenas prácticas de almacenamiento de contraseñas}
+      \field{title}{Password Storage Cheat Sheet}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+      \endverb
+      \verb{url}
+      \verb https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+      \endverb
+    \endentry
+    \entry{pythonHmac}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c7b5508dc5e59a2846d22617276cc27c}{%
+           family={{Python Software Foundation}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhashraw}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{bibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorbibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authornamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhashraw}{c7b5508dc5e59a2846d22617276cc27c}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Documentación oficial sobre comparación segura con compare\_digest}
+      \field{title}{hmac --- Keyed-Hashing for Message Authentication}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://docs.python.org/3/library/hmac.html
+      \endverb
+      \verb{url}
+      \verb https://docs.python.org/3/library/hmac.html
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{abril2019firmas}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=efc14e0402ab20199b2446dd436fa5aa}{%
+           family={Abril},
+           familyi={A\bibinitperiod},
+           given={Rubén\bibnamedelima Rodríguez},
+           giveni={R\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{fullhash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{fullhashraw}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{bibnamehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authorbibnamehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authornamehash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authorfullhash}{efc14e0402ab20199b2446dd436fa5aa}
+      \strng{authorfullhashraw}{efc14e0402ab20199b2446dd436fa5aa}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Derecom: Revista Internacional de Derecho de la Comunicación y las Nuevas Tecnologías}
+      \field{number}{27}
+      \field{title}{On the cryptographic certification of signatures in agreements}
+      \field{year}{2019}
+      \field{pages}{112\bibrangedash 138}
+      \range{pages}{27}
+      \verb{urlraw}
+      \verb https://dialnet.unirioja.es/servlet/articulo?codigo=7064840
+      \endverb
+      \verb{url}
+      \verb https://dialnet.unirioja.es/servlet/articulo?codigo=7064840
+      \endverb
+    \endentry
+    \entry{andrade2019funciones}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4d8fea18aaee46dd3183db6275c29ffd}{%
+           family={Andrade\bibnamedelima Bazurto},
+           familyi={A\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Alicia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad de Alicante}%
+      }
+      \strng{namehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{fullhash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{fullhashraw}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{bibnamehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authorbibnamehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authornamehash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authorfullhash}{4d8fea18aaee46dd3183db6275c29ffd}
+      \strng{authorfullhashraw}{4d8fea18aaee46dd3183db6275c29ffd}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Características y aplicaciones de las funciones resumen criptográficas en la gestión de contraseñas}
+      \field{type}{Tesis doctoral}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://rua.ua.es/dspace/bitstream/10045/96849/1/tesis_alicia_andrade.pdf
+      \endverb
+      \verb{url}
+      \verb https://rua.ua.es/dspace/bitstream/10045/96849/1/tesis_alicia_andrade.pdf
+      \endverb
+    \endentry
+    \entry{cardenas2001llaves}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1938a0b34ac7b610434622ab0f79f7b1}{%
+           family={Cárdenas},
+           familyi={C\bibinitperiod},
+           given={Roberto\bibnamedelima Gómez},
+           giveni={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8bfebf75e5c7bc14f46df340436f3820}{%
+           family={Plaza},
+           familyi={P\bibinitperiod},
+           given={Ricardo\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1abc90fc5d80b7b1ce793277ed79b6c3}{%
+           family={Grego},
+           familyi={G\bibinitperiod},
+           given={Adolfo},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {México}%
+      }
+      \strng{namehash}{7b8716315cdb5ba2695980314e584583}
+      \strng{fullhash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{fullhashraw}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{bibnamehash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{authorbibnamehash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{authornamehash}{7b8716315cdb5ba2695980314e584583}
+      \strng{authorfullhash}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \strng{authorfullhashraw}{bb191d0ebab3ddb3a885f8a1ccdd4ec6}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{X Congreso Internacional de Computación}
+      \field{title}{Esquema de almacenamiento seguro de llaves criptográficas}
+      \field{year}{2001}
+      \verb{urlraw}
+      \verb https://cryptomex.org/Publicaciones/CIC2001.pdf
+      \endverb
+      \verb{url}
+      \verb https://cryptomex.org/Publicaciones/CIC2001.pdf
+      \endverb
+    \endentry
+    \entry{castillo2020md5}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c2cef7e5d4fba892710489ad74956d6e}{%
+           family={Castillo\bibnamedelima Barquero},
+           familyi={C\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Randall},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{fullhash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{fullhashraw}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{bibnamehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authorbibnamehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authornamehash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authorfullhash}{c2cef7e5d4fba892710489ad74956d6e}
+      \strng{authorfullhashraw}{c2cef7e5d4fba892710489ad74956d6e}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Repositorio Universidad San Marcos}
+      \field{title}{Algoritmo MD5 (Message Digest Algorithm 5)}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2178
+      \endverb
+      \verb{url}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2178
+      \endverb
+    \endentry
+    \entry{leka2024python}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=2774287477d004bb2b572ce8aa19742d}{%
+           family={Leka},
+           familyi={L\bibinitperiod},
+           given={Hizer},
+           giveni={H\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=1159a9440a4e83fd30c6ca7b7fe4c0a5}{%
+           family={Leka},
+           familyi={L\bibinitperiod},
+           given={Arta},
+           giveni={A\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{fullhash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{fullhashraw}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{bibnamehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authorbibnamehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authornamehash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authorfullhash}{6527aef5b85f2857c078c668f50c66bf}
+      \strng{authorfullhashraw}{6527aef5b85f2857c078c668f50c66bf}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Business and Technology}
+      \field{number}{2}
+      \field{title}{Applied cryptography with Python}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{1\bibrangedash 17}
+      \range{pages}{17}
+      \verb{urlraw}
+      \verb https://knowledgecenter.ubt-uni.net/ijbte/vol12/iss2/9/
+      \endverb
+      \verb{url}
+      \verb https://knowledgecenter.ubt-uni.net/ijbte/vol12/iss2/9/
+      \endverb
+    \endentry
+    \entry{michail2016sha}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=5a22477a912a45adc8d00ccfe4419a61}{%
+           family={Michail},
+           familyi={M\bibinitperiod},
+           given={Harris\bibnamedelima E.},
+           giveni={H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b1633fdaf24e4f0a0f7931e26763193b}{%
+           family={Athanasiou},
+           familyi={A\bibinitperiod},
+           given={Georgios\bibnamedelima S.},
+           giveni={G\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4afdc0abc610699720a2361612a8f7e2}{%
+           family={Theodoridis},
+           familyi={T\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99e14ab7b3ff4167d71bae333781a249}{%
+           family={Gregoriades},
+           familyi={G\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=42ed09b6c6c9cff25aea9e074e42cbbd}{%
+           family={Goutis},
+           familyi={G\bibinitperiod},
+           given={Costas\bibnamedelima E.},
+           giveni={C\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f52dce0eb551fbfbd0ac4b2304cec707}
+      \strng{fullhash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{fullhashraw}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{bibnamehash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{authorbibnamehash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{authornamehash}{f52dce0eb551fbfbd0ac4b2304cec707}
+      \strng{authorfullhash}{b3173dd52d70488dabe7d257c284a1e0}
+      \strng{authorfullhashraw}{b3173dd52d70488dabe7d257c284a1e0}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Microprocessors and Microsystems}
+      \field{title}{Design and implementation of totally-self checking SHA-1 and SHA-256 hash functions' architectures}
+      \field{volume}{45}
+      \field{year}{2016}
+      \field{pages}{227\bibrangedash 240}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1016/j.micpro.2016.05.009
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0141933116300473
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0141933116300473
+      \endverb
+    \endentry
+    \entry{owaspPasswordStorage}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b0d7a4bf1a0878d4e92cdd7461e48710}{%
+           family={{OWASP Foundation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{bibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorbibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authornamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consultado para buenas prácticas de almacenamiento de contraseñas}
+      \field{title}{Password Storage Cheat Sheet}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+      \endverb
+      \verb{url}
+      \verb https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+      \endverb
+    \endentry
+    \entry{pythonHmac}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c7b5508dc5e59a2846d22617276cc27c}{%
+           family={{Python Software Foundation}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhashraw}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{bibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorbibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authornamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhashraw}{c7b5508dc5e59a2846d22617276cc27c}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Documentación oficial sobre comparación segura con compare\_digest}
+      \field{title}{hmac --- Keyed-Hashing for Message Authentication}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://docs.python.org/3/library/hmac.html
+      \endverb
+      \verb{url}
+      \verb https://docs.python.org/3/library/hmac.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

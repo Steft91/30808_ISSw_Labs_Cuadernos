@@ -1,0 +1,463 @@
+\documentclass[journal]{IEEEtran}
+
+%%\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{tikz}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{ref.bib}
+
+\usepackage{hyperref}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+\begin{titlepage}
+    \centering
+    \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 2\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Criptografía mediante HASH en entornos virtuales controlados con Linux\par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\clearpage
+\onecolumn
+
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+\tableofcontents
+\clearpage
+
+\listoffigures
+\clearpage
+
+\twocolumn
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% --- INICIO DEL CONTENIDO DEL TRABAJO ---
+
+\section{Introducción}
+
+Las funciones hash criptográficas son herramientas fundamentales dentro de la seguridad informática, ya que permiten transformar datos de cualquier tamaño en una cadena de longitud fija. Su uso es importante en procesos de verificación de integridad, almacenamiento seguro de contraseñas, firmas digitales y validación de archivos.
+
+En esta práctica de laboratorio se trabajó con funciones hash en un entorno virtualizado con Linux. Para ello, se generaron valores hash de un archivo de texto utilizando diferentes algoritmos, se modificó el contenido del archivo para observar el efecto producido en los hashes y se verificó la integridad del archivo después de transferirlo a un servidor.
+
+Además, se implementó un script en Python utilizando la librería \texttt{hashlib}, con el fin de generar hashes SHA-256 a partir de contraseñas ingresadas por el usuario. Finalmente, se analizó una vulnerabilidad relacionada con el almacenamiento de contraseñas en texto plano y se propuso una solución basada en funciones hash.
+
+\subsection{Objetivo}
+
+Aplicar funciones hash criptográficas en Linux y Python para verificar la integridad de archivos, analizar cambios en los valores hash y mejorar la seguridad en el manejo de contraseñas.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el funcionamiento general de las funciones hash criptográficas.
+    \item Utilizar comandos de Linux para calcular valores hash mediante MD5, SHA-1 y SHA-256.
+    \item Comparar valores hash antes y después de modificar un archivo.
+    \item Verificar la integridad de un archivo transferido hacia un servidor Ubuntu.
+    \item Implementar hashing en Python mediante la librería \texttt{hashlib}.
+    \item Identificar riesgos asociados al almacenamiento de contraseñas en texto plano.
+    \item Proponer una mejora para comparar contraseñas mediante funciones hash.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtualizado con máquinas Linux. Esta topología permitió realizar pruebas de generación, transferencia y verificación de archivos de forma controlada.
+
+\begin{itemize}
+    \item \textbf{Ubuntu Desktop:} máquina utilizada como estación principal para crear el archivo, generar hashes y ejecutar scripts en Python.
+    
+    \item \textbf{Kali Linux:} máquina utilizada como equipo receptor para la transferencia del archivo mediante SCP y para la verificación de integridad mediante SHA-256. Se empleó Kali Linux debido a que no se contaba con una máquina Ubuntu Server disponible.
+    
+    \item \textbf{Python:} lenguaje utilizado para implementar el cálculo de hashes mediante la librería \texttt{hashlib}.
+    
+    \item \textbf{Comandos hash en Linux:} herramientas utilizadas para calcular los valores MD5, SHA-1 y SHA-256 de archivos.
+    
+    \item \textbf{SCP y SSH:} herramientas utilizadas para transferir el archivo entre máquinas virtuales y acceder a la máquina receptora.
+\end{itemize}
+
+La comunicación entre Ubuntu Desktop y Kali Linux permitió transferir un archivo y verificar si su contenido se mantenía íntegro después del envío. Para ello, se comparó el valor hash calculado antes y después de la transferencia.
+
+\section{Marco Teórico}
+
+
+\subsection{Funciones hash criptográficas}
+
+Las funciones hash criptográficas permiten transformar datos de tamaño variable en una salida de longitud fija, conocida como resumen, huella digital o valor hash. Este valor sirve para representar el contenido original sin mostrar directamente la información inicial.
+
+Según \textcite{andrade2019funciones}, ``las funciones resumen criptográficas permiten obtener una huella digital de la información''. Esto significa que un archivo, mensaje o contraseña puede representarse mediante una cadena única que facilita su verificación.
+
+En esta práctica, las funciones hash se utilizaron para calcular el resumen de un archivo de texto, comparar cambios después de modificarlo y aplicar hashing sobre contraseñas mediante Python.
+
+% Imagen sugerida: esquema Entrada -> Función hash -> Hash de longitud fija.
+% Archivo sugerido: img/esquema_funcion_hash.png
+
+\subsection{Propiedades de las funciones hash}
+
+Las funciones hash criptográficas presentan propiedades importantes para la seguridad informática. Entre ellas se encuentran el determinismo, la unidireccionalidad, la resistencia a colisiones y el efecto avalancha.
+
+Según \textcite{andrade2019funciones}, ``una misma entrada debe producir siempre el mismo resumen''. Esto corresponde al determinismo, ya que permite verificar archivos o contraseñas comparando hashes generados en distintos momentos.
+
+La unidireccionalidad implica que no debería ser posible recuperar el dato original a partir del hash. La resistencia a colisiones busca que sea difícil encontrar dos entradas diferentes con el mismo resumen. El efecto avalancha indica que un cambio mínimo en la entrada debe producir un hash totalmente diferente.
+
+Según \textcite{michail2016sha}, ``SHA-1 y SHA-256 son funciones hash utilizadas en implementaciones criptográficas''. Esto se relaciona con la práctica, ya que se utilizaron algoritmos de la familia SHA para observar cómo los hashes cambian cuando se modifica el contenido de un archivo.
+
+% Imagen sugerida: comparación de dos textos casi iguales con hashes completamente distintos.
+% Archivo sugerido: img/efecto_avalancha.png
+
+\subsection{Algoritmos hash: MD5, SHA-1 y SHA-256}
+
+Entre los algoritmos hash más conocidos se encuentran MD5, SHA-1 y SHA-256. En el laboratorio se utilizaron mediante los comandos \texttt{md5sum}, \texttt{sha1sum} y \texttt{sha256sum} para generar resúmenes de un archivo en Linux.
+
+Según \textcite{castillo2020md5}, ``MD5 fue desarrollado en 1991 como reemplazo del algoritmo MD4''. Esto permite comprender que MD5 surgió como una evolución de algoritmos previos, aunque actualmente no se recomienda para aplicaciones críticas de seguridad.
+
+Según \textcite{castillo2020md5}, ``los problemas de seguridad detectados plantean dudas sobre su uso futuro''. Por esta razón, MD5 puede usarse con fines educativos o de verificación básica, pero no como mecanismo principal para proteger información sensible.
+
+Por otro lado, SHA-256 genera una salida más extensa que MD5 y SHA-1, por lo que se utiliza con mayor frecuencia en procesos actuales de verificación de integridad. Según \textcite{michail2016sha}, ``SHA-256 es relevante en arquitecturas criptográficas de verificación''. Esto explica su uso en la práctica para validar que un archivo no haya sido alterado.
+
+\subsection{Integridad y autenticidad de archivos}
+
+La integridad se refiere a la garantía de que un archivo no ha sido modificado. Para comprobarla, se puede calcular el hash del archivo antes y después de una transferencia. Si ambos valores coinciden, se considera que el contenido se mantuvo sin cambios.
+
+Según \textcite{abril2019firmas}, ``la certificación criptográfica fortalece la confianza en acuerdos digitales''. Esto significa que los mecanismos criptográficos, como hashes y firmas, ayudan a respaldar la autenticidad e integridad de la información en entornos electrónicos.
+
+En esta práctica, la integridad se verificó al transferir un archivo desde Ubuntu Desktop hacia Ubuntu Server y comparar el valor SHA-256 generado en ambas máquinas.
+
+% Imagen sugerida: esquema Ubuntu Desktop -> transferencia SCP -> Ubuntu Server -> comparación SHA-256.
+% Archivo sugerido: img/integridad_transferencia.png
+
+\subsection{Hashing en Python}
+
+Python permite aplicar funciones hash mediante librerías criptográficas. En esta práctica se utilizó \texttt{hashlib}, una librería que permite generar resúmenes como SHA-256 a partir de cadenas de texto.
+
+Según \textcite{leka2024python}, ``Python permite aplicar criptografía mediante ejemplos prácticos''. Esto se relaciona con el laboratorio porque se implementó un script que recibe una contraseña y genera su hash SHA-256.
+
+El uso de Python permitió comprobar que pequeñas diferencias en una contraseña generan hashes distintos. Esto refuerza el concepto de efecto avalancha y muestra la utilidad del hashing en procesos de autenticación.
+
+% Imagen sugerida: contraseña -> hashlib.sha256() -> hash.
+% Archivo sugerido: img/hashlib_python.png
+
+\subsection{Almacenamiento seguro de contraseñas}
+
+El almacenamiento de contraseñas en texto plano representa una vulnerabilidad grave. Si un atacante accede al archivo o base de datos donde se guardan, puede leer directamente las credenciales sin necesidad de realizar ningún proceso adicional.
+
+Según \textcite{andrade2019funciones}, ``las funciones resumen criptográficas se aplican en la gestión de contraseñas''. Esto significa que, en lugar de almacenar la contraseña original, un sistema puede guardar un valor hash para comparar accesos posteriores.
+
+En el laboratorio se analizó un código vulnerable que comparaba contraseñas en texto plano. Después, se propuso una mejora donde las contraseñas se almacenan como hashes y el ingreso del usuario se transforma antes de compararlo.
+
+Según \textcite{cardenas2001llaves}, ``la seguridad requiere políticas y mecanismos para proteger recursos''. Esto se relaciona con el almacenamiento de contraseñas, ya que no basta con que el sistema funcione; también debe proteger adecuadamente la información sensible.
+
+\subsection{Llaves criptográficas y protección de información sensible}
+
+Las contraseñas y las llaves criptográficas son elementos sensibles dentro de un sistema. Si se almacenan de forma insegura, pueden comprometer la confidencialidad, integridad y autenticación de los usuarios.
+
+Según \textcite{cardenas2001llaves}, ``las llaves criptográficas deben mantenerse protegidas durante su almacenamiento''. Esto significa que cualquier sistema que maneje credenciales o claves debe aplicar medidas para reducir el riesgo de exposición.
+
+En consecuencia, el desarrollador de software debe evitar prácticas inseguras como guardar contraseñas en texto plano, reutilizar algoritmos débiles o implementar comparaciones sin protección. El uso de hashes es una primera medida para reducir estos riesgos, aunque en sistemas reales debe complementarse con sal, algoritmos especializados y buenas prácticas de seguridad.
+
+\section{Desarrollo}
+
+\subsection{Parte 1: Generación y comparación de hashes}
+
+En esta parte se creó un archivo de texto en Ubuntu Desktop y se generaron sus valores hash mediante los algoritmos MD5, SHA-1 y SHA-256. Para ello, se utilizó el siguiente comando:
+
+\begin{verbatim}
+echo "Seguridad en redes 2025" > documento.txt
+\end{verbatim}
+
+Posteriormente, se verificó el contenido del archivo y se calcularon los hashes correspondientes mediante los comandos:
+
+\begin{verbatim}
+cat documento.txt
+md5sum documento.txt
+sha1sum documento.txt
+sha256sum documento.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/hash_archivo_original.png}
+    \caption{Generación de hashes MD5, SHA-1 y SHA-256 del archivo original.}
+    \label{fig:hash_archivo_original}
+\end{figure}
+
+Después, se modificó el contenido del archivo para comprobar cómo cambia el valor hash ante una alteración mínima. Para ello, se reemplazó el contenido original por una versión modificada y se volvieron a calcular los hashes.
+
+\begin{verbatim}
+echo "Seguridad en redes 2026" > documento.txt
+md5sum documento.txt
+sha1sum documento.txt
+sha256sum documento.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/hash_archivo_modificado.png}
+    \caption{Generación de hashes después de modificar el contenido del archivo.}
+    \label{fig:hash_archivo_modificado}
+\end{figure}
+
+Al comparar los resultados, se observó que los valores MD5, SHA-1 y SHA-256 cambiaron completamente después de modificar el archivo. Esto demuestra el efecto avalancha de las funciones hash, ya que un cambio pequeño en la entrada produce una salida diferente.
+
+\subsection{Verificación de integridad en Kali Linux}
+
+Debido a que no se contaba con una máquina Ubuntu Server disponible, se utilizó Kali Linux como máquina receptora dentro del entorno virtualizado. Esta adaptación permitió cumplir el objetivo de la práctica, ya que el archivo fue transferido desde Ubuntu Desktop hacia otra máquina virtual y posteriormente se verificó su integridad mediante SHA-256.
+
+Primero, se identificó la dirección IP de Kali Linux y se comprobó que el servicio SSH estuviera disponible. Luego, desde Ubuntu Desktop se transfirió el archivo \texttt{documento.txt} mediante el comando \texttt{scp}.
+
+\begin{verbatim}
+scp documento.txt kali@IP_KALI:/home/kali/
+\end{verbatim}
+
+En el comando anterior, \texttt{IP\_KALI} representa la dirección IP asignada a la máquina Kali Linux dentro de la red virtual. La Figura \ref{fig:transferencia_scp} muestra la transferencia del archivo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/transferencia_scp.png}
+    \caption{Transferencia del archivo documento.txt desde Ubuntu Desktop hacia Kali Linux mediante SCP.}
+    \label{fig:transferencia_scp}
+\end{figure}
+
+Después de la transferencia, se ingresó a Kali Linux mediante SSH y se calculó nuevamente el hash SHA-256 del archivo recibido.
+
+\begin{verbatim}
+ssh kali@IP_KALI
+sha256sum documento.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/verificacion_kali.png}
+    \caption{Verificación del hash SHA-256 del archivo recibido en Kali Linux.}
+    \label{fig:verificacion_kali}
+\end{figure}
+
+El valor SHA-256 obtenido en Kali Linux se comparó con el valor generado previamente en Ubuntu Desktop. Al coincidir ambos hashes, se verificó que el archivo no fue alterado durante la transferencia.
+
+\subsection{Parte 2: Hashing en Python}
+
+En esta parte se implementó un script en Python utilizando la librería \texttt{hashlib}. El programa solicita una contraseña al usuario, la codifica y genera su hash SHA-256.
+
+El código utilizado fue el siguiente:
+
+\begin{verbatim}
+import hashlib
+
+def hash_password(password):
+    return hashlib.sha256(password.encode()).hexdigest()
+
+passwd = input("Introduce una contraseña: ")
+print("Hash SHA-256:", hash_password(passwd))
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/hash_script_codigo.png}
+    \caption{Script en Python para generar hashes SHA-256 de contraseñas.}
+    \label{fig:hash_script_codigo}
+\end{figure}
+
+Posteriormente, se ejecutó el script con diferentes contraseñas. Los resultados mostraron que cada contraseña genera un hash diferente, incluso cuando el cambio entre entradas es mínimo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/hash_script_ejecucion.png}
+    \caption{Ejecución del script de hashing en Python con diferentes contraseñas.}
+    \label{fig:hash_script_ejecucion}
+\end{figure}
+
+Con esta prueba se comprobó que SHA-256 genera una salida fija para cada entrada y que pequeñas variaciones en la contraseña producen hashes completamente distintos.
+
+\subsection{Parte 3: Vulnerabilidad y protección con hash}
+
+En esta parte se analizó un código vulnerable que almacena contraseñas en texto plano. Esta práctica representa un riesgo de seguridad, ya que cualquier persona con acceso al código podría visualizar directamente las credenciales válidas.
+
+El código vulnerable analizado fue el siguiente:
+
+\begin{verbatim}
+passwords = ["admin123", "qwerty"]
+
+user_input = input("Contraseña: ")
+
+if user_input in passwords:
+    print("Acceso concedido")
+else:
+    print("Acceso denegado")
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/password_vulnerable.png}
+    \caption{Código vulnerable con contraseñas almacenadas en texto plano.}
+    \label{fig:password_vulnerable}
+\end{figure}
+
+Para mejorar la seguridad, se implementó una versión que almacena y compara hashes SHA-256 de las contraseñas. En este caso, el ingreso del usuario se transforma en hash y luego se compara con los hashes previamente almacenados.
+
+El código mejorado fue el siguiente:
+
+\begin{verbatim}
+import hashlib
+
+def generar_hash(password):
+    return hashlib.sha256(password.encode()).hexdigest()
+
+hashes = [
+    generar_hash("admin123"),
+    generar_hash("qwerty")
+]
+
+user_input = input("Contraseña: ")
+user_hash = generar_hash(user_input)
+
+if user_hash in hashes:
+    print("Acceso concedido")
+else:
+    print("Acceso denegado")
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/password_hash_seguro.png}
+    \caption{Código mejorado que compara contraseñas mediante hashes SHA-256.}
+    \label{fig:password_hash_seguro}
+\end{figure}
+
+La versión mejorada evita almacenar directamente las contraseñas en texto plano. Sin embargo, en un sistema real sería recomendable complementar esta solución con sal y algoritmos especializados para almacenamiento seguro de contraseñas.
+
+\section{Actividad de Investigación}
+
+\begin{itemize}
+    \item \textbf{¿Qué riesgos presenta almacenar contraseñas en texto plano?} \\
+    Almacenar contraseñas en texto plano representa un riesgo alto porque cualquier persona que acceda al código, archivo o base de datos puede leer directamente las credenciales. Según \textcite{owaspPasswordStorage}, ``las contraseñas nunca deben almacenarse en texto plano''. Esto significa que, si ocurre una filtración, las cuentas quedan expuestas de forma inmediata.
+
+    Además, el texto plano facilita ataques posteriores, como reutilización de contraseñas en otros servicios, suplantación de identidad y acceso no autorizado. Por esta razón, guardar contraseñas visibles dentro del código o en listas simples, como \texttt{["admin123", "qwerty"]}, es una mala práctica de seguridad.
+
+    \item \textbf{¿Qué ventajas ofrece el uso de hashing?} \\
+    El hashing permite almacenar una representación de la contraseña en lugar de guardar la contraseña original. Según \textcite{andrade2019funciones}, ``las funciones resumen criptográficas se aplican en la gestión de contraseñas''. Esto permite comparar accesos sin exponer directamente el dato sensible.
+
+    Entre sus ventajas principales están:
+    \begin{itemize}
+        \item Reduce la exposición de contraseñas originales.
+        \item Permite verificar entradas sin guardar el texto real.
+        \item Ayuda a detectar cambios en datos o archivos.
+        \item Dificulta la recuperación directa de la contraseña original.
+    \end{itemize}
+
+    \item \textbf{¿Qué algoritmos de hash son recomendables para el almacenamiento de contraseñas?} \\
+    Para almacenamiento real de contraseñas no se recomienda usar hashes rápidos como MD5, SHA-1 o SHA-256 de forma directa. Según \textcite{owaspPasswordStorage}, ``deben usarse algoritmos fuertes y lentos como Argon2id, bcrypt o PBKDF2''. Estos algoritmos están diseñados para dificultar ataques masivos de fuerza bruta.
+
+    En un entorno educativo, SHA-256 permite comprender el funcionamiento del hashing. Sin embargo, en sistemas reales se recomienda:
+    \begin{itemize}
+        \item \textbf{Argon2id:} opción recomendada actualmente para almacenamiento de contraseñas.
+        \item \textbf{bcrypt:} alternativa ampliamente utilizada y resistente a fuerza bruta.
+        \item \textbf{PBKDF2:} opción válida cuando se requiere compatibilidad con estándares o librerías existentes.
+    \end{itemize}
+
+    También debe utilizarse una sal única por contraseña, ya que esto evita que dos usuarios con la misma contraseña tengan el mismo hash y reduce el riesgo de ataques con tablas precalculadas.
+
+    \item \textbf{¿Cómo implementar una comparación segura de contraseñas en Python?} \\
+    Una comparación segura debe evitar guardar contraseñas en texto plano y debe comparar valores derivados. En Python, una alternativa básica consiste en generar el hash de la contraseña ingresada y compararlo con hashes almacenados.
+
+    Además, para comparar hashes se recomienda usar funciones de comparación segura. Según la documentación de Python, ``se recomienda usar \texttt{compare\_digest()} en lugar del operador \texttt{==}'' para reducir riesgos de ataques de temporización \parencite{pythonHmac}.
+
+    Un ejemplo básico de comparación segura en Python es:
+
+\begin{verbatim}
+import hashlib
+import hmac
+
+def generar_hash(password):
+    return hashlib.sha256(password.encode()).hexdigest()
+
+hashes = [
+    generar_hash("admin123"),
+    generar_hash("qwerty")
+]
+
+user_input = input("Contraseña: ")
+user_hash = generar_hash(user_input)
+
+acceso = False
+
+for stored_hash in hashes:
+    if hmac.compare_digest(user_hash, stored_hash):
+        acceso = True
+        break
+
+if acceso:
+    print("Acceso concedido")
+else:
+    print("Acceso denegado")
+\end{verbatim}
+
+    Este ejemplo mejora el código vulnerable porque ya no compara la contraseña ingresada directamente con texto plano. Sin embargo, para aplicaciones reales se debería usar sal y algoritmos especializados como Argon2id, bcrypt o PBKDF2.
+\end{itemize}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item Las funciones hash permitieron comprobar la integridad de archivos, ya que cualquier cambio en el contenido produjo valores MD5, SHA-1 y SHA-256 diferentes.
+
+    \item La modificación del archivo demostró el efecto avalancha, debido a que un cambio pequeño en el texto generó hashes completamente distintos.
+
+    \item La transferencia del archivo hacia Kali Linux permitió verificar que el hash SHA-256 puede utilizarse para comprobar si un archivo fue alterado durante el envío.
+
+    \item El uso de Python y la librería \texttt{hashlib} facilitó la generación de hashes SHA-256 a partir de contraseñas ingresadas por el usuario.
+
+    \item El análisis del código vulnerable evidenció que almacenar contraseñas en texto plano es una práctica insegura, porque expone directamente las credenciales ante cualquier acceso no autorizado.
+
+    \item La comparación mediante hashes mejora la seguridad frente al almacenamiento en texto plano; sin embargo, en sistemas reales debe complementarse con sal, comparación segura y algoritmos especializados para contraseñas, como Argon2id, bcrypt o PBKDF2.
+
+    \item El laboratorio permitió relacionar el uso de comandos de Linux, scripts en Python y buenas prácticas de seguridad para comprender la importancia del hashing en la protección de datos.
+\end{itemize}
+
+
+\section{Bibliografía}
+\printbibliography
+
+\end{document}

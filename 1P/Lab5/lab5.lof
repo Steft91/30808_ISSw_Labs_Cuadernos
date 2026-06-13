@@ -1,0 +1,9 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Verificación de conectividad hacia Metasploitable 2}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Descubrimiento de hosts activos mediante Nmap}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Escaneo SYN con detección de servicios y sistema operativo}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Enumeración SMB utilizando enum4linux}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Escaneo rápido de puertos y servicios mediante Nmap}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Análisis de vulnerabilidades mediante scripts NSE}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Escaneo avanzado mediante Nmap}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Escaneo de vulnerabilidades web mediante NSE}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Análisis SSL/TLS mediante ssl-enum-ciphers}}{4}{figure.9}%

@@ -1,0 +1,19 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'Lab1.blg'
+[114] biber:342> INFO - === Fri Jun 12, 2026, 23:30:03
+[155] Biber.pm:421> INFO - Reading 'Lab1.bcf'
+[242] Biber.pm:1002> INFO - Found 6 citekeys in bib section 0
+[268] Biber.pm:4487> INFO - Processing section 0
+[286] Biber.pm:4678> INFO - Looking for bibtex file 'ref.bib' for section 0
+[290] bibtex.pm:1713> INFO - LaTeX decoding ...
+[303] bibtex.pm:1519> INFO - Found BibTeX data source 'ref.bib'
+[446] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[446] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[446] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'en-US'
+[446] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[477] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[477] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[477] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'en-US'
+[477] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[495] bbl.pm:676> INFO - Writing 'Lab1.bbl' with encoding 'UTF-8'
+[505] bbl.pm:779> INFO - Output to Lab1.bbl

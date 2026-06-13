@@ -1,0 +1,335 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 2\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Reconocimiento (Footprinting) con operadores de Google Dork
+\par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+El reconocimiento pasivo, también conocido como \textit{footprinting}, es una etapa inicial dentro del análisis de seguridad, ya que permite recopilar información pública disponible en Internet sin interactuar directamente con los sistemas objetivo. En esta práctica se emplean operadores avanzados de búsqueda, conocidos como Google Dorks, para identificar información indexada que podría representar riesgos de seguridad si no se administra correctamente.
+
+El uso de operadores como \texttt{site:}, \texttt{filetype:}, \texttt{intitle:}, \texttt{inurl:} e \texttt{intext:} permite delimitar los resultados y localizar documentos, páginas o rutas específicas. Google indica que el operador \texttt{site:} permite solicitar resultados de un dominio o URL específica \parencite{google2026site}. Por ello, estos operadores pueden ser útiles en actividades académicas, auditorías autorizadas y revisión de exposición pública.
+
+Esta práctica se realiza con fines educativos, evitando el acceso no autorizado a sistemas, credenciales, cámaras o información privada. El análisis se enfoca en comprender cómo la información expuesta puede afectar la confidencialidad, integridad y disponibilidad de una organización.
+
+\subsection{Objetivo}
+
+Aplicar técnicas de reconocimiento pasivo mediante operadores avanzados de búsqueda, identificando posibles riesgos asociados a la exposición de información pública en la web.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el uso de operadores avanzados de búsqueda en Google.
+    \item Identificar información pública potencialmente sensible mediante búsquedas controladas.
+    \item Analizar los riesgos asociados a la exposición de información en la web.
+    \item Relacionar los hallazgos con los principios de confidencialidad, integridad y disponibilidad.
+    \item Proponer medidas de mitigación para reducir la exposición de información pública.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno controlado utilizando una máquina virtual Ubuntu Desktop 24.04.5 LTS para realizar búsquedas en el navegador. Kali Linux 2026.3 se consideró como apoyo opcional para el análisis de seguridad, aunque no se realizó captura de tráfico de red en esta práctica.
+
+\begin{itemize}
+    \item \textbf{Máquina principal:} Ubuntu Desktop 24.04.5 LTS.
+    \item \textbf{Máquina de apoyo:} Kali Linux 2026.3.
+    \item \textbf{Herramientas utilizadas:} navegador web Firefox o Chrome.
+    \item \textbf{Red:} red NAT en VirtualBox.
+\end{itemize}
+
+\section{Marco Teórico}
+
+\subsection{Reconocimiento pasivo}
+
+El reconocimiento pasivo consiste en recopilar información pública sin establecer interacción directa con los sistemas objetivo. Según \textcite{nist2008testing}, las pruebas de seguridad ayudan a las organizaciones a planificar, ejecutar y analizar evaluaciones técnicas de seguridad.
+
+En este tipo de reconocimiento se pueden revisar motores de búsqueda, documentos públicos, metadatos, sitios web institucionales y registros expuestos. La ventaja principal es que permite identificar posibles superficies de exposición sin modificar ni afectar el sistema analizado.
+
+\subsection{Google Dorks}
+
+Los Google Dorks son búsquedas avanzadas que utilizan operadores especiales para filtrar resultados con mayor precisión. De acuerdo con \textcite{google2026search}, las comillas permiten buscar una coincidencia exacta de una palabra o frase.
+
+Entre los operadores más usados se encuentran:
+
+\begin{itemize}
+    \item \texttt{site:} limita la búsqueda a un dominio específico.
+    \item \texttt{filetype:} busca archivos por extensión.
+    \item \texttt{intitle:} localiza palabras en el título de una página.
+    \item \texttt{inurl:} busca términos dentro de una URL.
+    \item \texttt{intext:} busca palabras dentro del contenido de una página.
+\end{itemize}
+
+Estos operadores no son maliciosos por sí mismos; sin embargo, pueden revelar información que fue publicada o indexada de forma inadecuada.
+
+\subsection{Exposición de información}
+
+La exposición de información ocurre cuando datos internos, documentos, rutas administrativas o configuraciones quedan disponibles públicamente. OWASP señala que su guía WSTG proporciona un marco de buenas prácticas utilizado por evaluadores de seguridad y organizaciones \parencite{owasp2026wstg}.
+
+En un contexto real, esta exposición puede facilitar ataques posteriores, como ingeniería social, acceso no autorizado o identificación de tecnologías utilizadas por una organización.
+
+\subsection{Relación con la triada CIA}
+
+La triada CIA está compuesta por confidencialidad, integridad y disponibilidad. En esta práctica, los hallazgos se analizan con base en estos tres principios:
+
+\begin{itemize}
+    \item \textbf{Confidencialidad:} se afecta cuando información sensible queda expuesta públicamente.
+    \item \textbf{Integridad:} puede verse comprometida si un atacante usa la información encontrada para modificar datos.
+    \item \textbf{Disponibilidad:} puede afectarse si la exposición facilita ataques contra servicios públicos.
+\end{itemize}
+
+\section{Desarrollo}
+
+\subsection{Ejercicio 1: Búsqueda de archivos PDF sobre seguridad informática}
+
+Se realizó una búsqueda de documentos PDF relacionados con seguridad informática en dominios educativos de Ecuador.
+
+\textbf{Operador utilizado:}
+
+\begin{verbatim}
+site:edu.ec filetype:pdf "seguridad informática"
+\end{verbatim}
+
+\textbf{Captura sugerida:} resultados de Google mostrando documentos PDF académicos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/dork.png}
+    \caption{Búsqueda de archivos PDF sobre seguridad informática en dominios educativos}
+\end{figure}
+
+\textbf{Análisis:} 
+El operador \texttt{filetype:pdf} permitió localizar documentos académicos relacionados con seguridad informática dentro de dominios educativos ecuatorianos. Este tipo de búsquedas facilita la identificación de información pública disponible en la web y evidencia cómo ciertos documentos pueden quedar indexados por motores de búsqueda.
+
+\subsection{Ejercicio 2: Cámaras IP indexadas}
+
+Este ejercicio se abordó de manera conceptual, sin acceder a cámaras reales ni intentar visualizar sistemas de terceros. El objetivo fue comprender que algunos dispositivos pueden quedar indexados si no cuentan con autenticación adecuada.
+
+\textbf{Búsqueda segura sugerida:}
+
+\begin{verbatim}
+"IP camera" "default password" filetype:pdf
+\end{verbatim}
+
+\textbf{Captura sugerida:} resultados informativos o manuales públicos sobre seguridad de cámaras IP.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/camera.png}
+    \caption{Búsqueda conceptual sobre exposición de cámaras IP}
+\end{figure}
+
+\textbf{Análisis:} La exposición de cámaras sin autenticación representa un riesgo alto para la confidencialidad y privacidad. Como mitigación, se recomienda cambiar credenciales por defecto, deshabilitar acceso público y usar redes privadas.
+
+\subsection{Ejercicio 3: Páginas de login administrativas}
+
+Se realizó una búsqueda controlada para identificar páginas de inicio de sesión en sitios educativos, sin intentar ingresar credenciales ni acceder a paneles internos.
+
+\textbf{Operador utilizado:}
+
+\begin{verbatim}
+site:edu.ec inurl:login
+\end{verbatim}
+
+\textbf{Captura sugerida:} resultados de páginas de login públicas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/login.png}
+    \caption{Búsqueda de páginas de inicio de sesión en dominios educativos}
+\end{figure}
+
+\textbf{Análisis:} La presencia de páginas de login públicas no siempre representa una vulnerabilidad, pero puede facilitar reconocimiento previo. Se relaciona principalmente con confidencialidad y disponibilidad.
+
+\subsection{Ejercicio 4: Documentos Excel con posibles credenciales}
+
+Este ejercicio se realizó de forma segura, sin buscar credenciales reales. Se empleó una búsqueda orientada a documentos de ejemplo o material académico.
+
+\textbf{Búsqueda segura sugerida:}
+
+\begin{verbatim}
+filetype:xlsx "usuario" "contraseña" "ejemplo"
+\end{verbatim}
+
+\textbf{Captura sugerida:} resultados de documentos de ejemplo o material académico.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/xlsx.png}
+    \caption{Búsqueda controlada de documentos Excel con términos relacionados a credenciales}
+\end{figure}
+
+\textbf{Análisis:} Si una organización publicara archivos con credenciales reales, se comprometería la confidencialidad y podría facilitar accesos no autorizados.
+
+\subsection{Ejercicio 5: Archivos de configuración expuestos}
+
+Se analizó de forma controlada cómo ciertos archivos de configuración pueden aparecer indexados si no se restringe correctamente su publicación.
+
+\textbf{Búsqueda segura sugerida:}
+
+\begin{verbatim}
+filetype:txt "configuración" "servidor" "ejemplo"
+\end{verbatim}
+
+\textbf{Captura sugerida:} resultados de archivos informativos o ejemplos públicos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/txt.png}
+    \caption{Búsqueda controlada de archivos de configuración publicados}
+\end{figure}
+
+\textbf{Análisis:} La exposición de archivos de configuración puede revelar rutas internas, versiones, servicios o parámetros sensibles. Esto puede afectar la confidencialidad y facilitar ataques posteriores.
+
+\subsection{Ejercicio 6: Archivos XLS relacionados con nómina}
+
+Se realizó una búsqueda orientada a documentos públicos o ejemplos relacionados con nómina, evitando abrir archivos que pudieran contener información personal real.
+
+\textbf{Búsqueda segura sugerida:}
+
+\begin{verbatim}
+filetype:xls "nómina" "ejemplo"
+\end{verbatim}
+
+\textbf{Captura sugerida:} resultados de documentos de ejemplo o plantillas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/nomina.png}
+    \caption{Búsqueda de archivos XLS relacionados con nómina o roles de pago}
+\end{figure}
+
+\textbf{Análisis:} Los documentos de nómina pueden contener datos personales o financieros. Su exposición afecta directamente la confidencialidad y puede generar riesgos legales o reputacionales.
+
+\subsection{Ejercicio 7: Búsqueda de película en Netflix}
+
+Se utilizó un operador de búsqueda para localizar resultados relacionados con una película específica dentro del dominio de Netflix.
+
+\textbf{Operador utilizado:}
+
+\begin{verbatim}
+site:netflix.com "Hilo rojo"
+\end{verbatim}
+
+\textbf{Captura sugerida:} resultados de Google relacionados con Netflix y la película buscada.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/netflix.png}
+    \caption{Búsqueda de contenido en Netflix utilizando el operador site}
+\end{figure}
+
+\textbf{Análisis:} Este ejercicio demuestra que los operadores también pueden utilizarse para búsquedas no sensibles, delimitando resultados a un sitio específico.
+
+\section{Análisis de Resultados}
+
+\begin{table}[H]
+\centering
+\caption{Análisis de hallazgos según la triada CIA}
+\begin{tabular}{|p{3cm}|p{3cm}|p{3cm}|p{4cm}|}
+\hline
+\textbf{Hallazgo} & \textbf{Riesgo} & \textbf{Principio CIA} & \textbf{Mitigación} \\ \hline
+PDF académicos & Exposición de información interna & Confidencialidad & Revisar documentos antes de publicarlos \\ \hline
+Cámaras IP & Acceso no autorizado & Confidencialidad / Disponibilidad & Usar autenticación fuerte y redes privadas \\ \hline
+Login público & Reconocimiento de sistemas & Confidencialidad & Implementar MFA y limitar intentos \\ \hline
+Excel con credenciales & Robo de accesos & Confidencialidad / Integridad & No almacenar claves en documentos públicos \\ \hline
+Archivos de configuración & Exposición técnica & Confidencialidad & Bloquear indexación y restringir permisos \\ \hline
+Nómina o roles de pago & Exposición de datos personales & Confidencialidad & Clasificar y proteger documentos sensibles \\ \hline
+Búsqueda en Netflix & Sin riesgo sensible & No aplica directamente & Uso adecuado de operadores \\ \hline
+\end{tabular}
+\end{table}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item El reconocimiento pasivo permite identificar información pública sin interactuar directamente con los sistemas objetivo.
+    \item Los operadores de Google Dorks facilitan la búsqueda de documentos, páginas y rutas específicas dentro de la web.
+    \item La exposición de archivos, credenciales, configuraciones o datos personales puede afectar principalmente la confidencialidad de una organización.
+    \item El análisis mediante la triada CIA permite comprender el impacto de los hallazgos desde una perspectiva de seguridad.
+    \item La práctica evidenció la importancia de revisar la información publicada en Internet y aplicar controles de protección adecuados.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Realizar auditorías periódicas de información pública indexada en buscadores.
+    \item Evitar publicar documentos con credenciales, datos personales o configuraciones internas.
+    \item Usar archivos \texttt{robots.txt}, controles de acceso y configuraciones adecuadas para reducir la indexación no deseada.
+    \item Implementar autenticación multifactor en páginas administrativas expuestas.
+    \item Capacitar al personal sobre los riesgos de publicar información sensible en sitios web institucionales.
+\end{itemize}
+
+\section{Bibliografía}
+
+\printbibliography
+
+\end{document}

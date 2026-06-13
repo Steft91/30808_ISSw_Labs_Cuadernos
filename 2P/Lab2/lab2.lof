@@ -1,0 +1,8 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Generación de hashes MD5, SHA-1 y SHA-256 del archivo original.}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Generación de hashes después de modificar el contenido del archivo.}}{3}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Transferencia del archivo documento.txt desde Ubuntu Desktop hacia Kali Linux mediante SCP.}}{3}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Verificación del hash SHA-256 del archivo recibido en Kali Linux.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Script en Python para generar hashes SHA-256 de contraseñas.}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Ejecución del script de hashing en Python con diferentes contraseñas.}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Código vulnerable con contraseñas almacenadas en texto plano.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Código mejorado que compara contraseñas mediante hashes SHA-256.}}{4}{figure.8}%

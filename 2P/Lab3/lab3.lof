@@ -1,0 +1,10 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Verificación de la versión de OpenSSL instalada en Kali Linux.}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Creación y verificación del archivo de texto original.}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Cifrado del archivo mensaje.txt mediante AES-256-CBC en OpenSSL.}}{3}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Verificación del contenido cifrado del archivo mediante terminal.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Descifrado del archivo cifrado y recuperación del mensaje original.}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Implementación del cifrado AES-256-GCM en Python.}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Ejecución del programa AES-256-GCM en Python.}}{3}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Manipulación del ciphertext y error durante el descifrado en AES-GCM.}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Cifrado de un archivo utilizando los modos CBC y ECB con OpenSSL.}}{4}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Comparación visual mediante hexdump de los archivos cifrados en CBC y ECB.}}{4}{figure.10}%

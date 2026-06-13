@@ -1,0 +1,13 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Consulta WHOIS realizada sobre el dominio example.com}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Consulta WHOIS realizada sobre el dominio google.com}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Consulta de registros tipo A mediante dig}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Consulta de registros MX mediante dig}}{2}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Consulta de registros TXT mediante dig}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Consulta de registros NS mediante dig}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Consultas DNS realizadas mediante nslookup}}{3}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Consultas DNS realizadas mediante host}}{3}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Enumeración de subdominios utilizando dnsenum}}{3}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Enumeración de subdominios utilizando dnsrecon}}{4}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Visualización de infraestructura y subdominios mediante DNSDumpster}}{4}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Consulta de información pública mediante Whois Domain Tools}}{4}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Consulta de exposición de correos mediante Have I Been Pwned}}{5}{figure.13}%

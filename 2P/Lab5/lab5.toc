@@ -1,0 +1,32 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Criptografía y protección de la información}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}Infraestructura de Clave Pública}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}Certificado digital}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Claves públicas y privadas}{2}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Solicitud de Firma de Certificado}{2}{subsection.3.5}%
+\contentsline {subsection}{\numberline {\mbox {III-F}}Certificados autofirmados}{2}{subsection.3.6}%
+\contentsline {subsection}{\numberline {\mbox {III-G}}Certificados X.509}{2}{subsection.3.7}%
+\contentsline {subsection}{\numberline {\mbox {III-H}}OpenSSL}{2}{subsection.3.8}%
+\contentsline {subsection}{\numberline {\mbox {III-I}}Criptografía simétrica y asimétrica en PKI}{2}{subsection.3.9}%
+\contentsline {subsection}{\numberline {\mbox {III-J}}Firma digital}{2}{subsection.3.10}%
+\contentsline {subsection}{\numberline {\mbox {III-K}}Integridad, autenticidad y no repudio}{2}{subsection.3.11}%
+\contentsline {subsection}{\numberline {\mbox {III-L}}Seguridad de claves y factorización}{3}{subsection.3.12}%
+\contentsline {section}{\numberline {IV}Desarrollo}{3}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Fase I: Creación y gestión de certificados digitales}{3}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-A}1}Generación de la clave privada}{3}{subsubsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-A}2}Generación de la solicitud CSR}{3}{subsubsection.4.1.2}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-A}3}Creación del certificado autofirmado}{3}{subsubsection.4.1.3}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-A}4}Inspección del certificado}{3}{subsubsection.4.1.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Fase II: Aplicación de criptografía simétrica y asimétrica}{4}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-B}1}Cifrado asimétrico}{4}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-B}2}Cifrado simétrico}{4}{subsubsection.4.2.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Fase III: Generación y verificación de firmas digitales}{4}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-C}1}Generación de la firma digital}{4}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-C}2}Verificación de la firma}{5}{subsubsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {\mbox {IV-C}3}Prueba de integridad}{5}{subsubsection.4.3.3}%
+\contentsline {section}{\numberline {V}Conclusiones}{5}{section.5}%
+\contentsline {section}{\numberline {VI}Bibliografía}{5}{section.6}%

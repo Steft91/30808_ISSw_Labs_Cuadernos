@@ -1,0 +1,26 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Criptología y criptografía}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}Criptografía asimétrica}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}Algoritmo RSA}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Fundamento matemático de RSA}{2}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Clave pública y clave privada}{2}{subsection.3.5}%
+\contentsline {subsection}{\numberline {\mbox {III-F}}Longitud de clave y poder computacional}{2}{subsection.3.6}%
+\contentsline {subsection}{\numberline {\mbox {III-G}}OpenSSL y gestión de claves RSA}{2}{subsection.3.7}%
+\contentsline {subsection}{\numberline {\mbox {III-H}}Firmas digitales y certificados}{2}{subsection.3.8}%
+\contentsline {subsection}{\numberline {\mbox {III-I}}Limitaciones y buenas prácticas de RSA}{2}{subsection.3.9}%
+\contentsline {section}{\numberline {IV}Desarrollo}{2}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Paso 1: Preparación del entorno}{2}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Paso 2: Generación de claves RSA}{3}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Paso 3: Creación del archivo de prueba}{3}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Paso 4: Encriptación con la clave pública}{3}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Paso 5: Verificación del archivo encriptado}{4}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Paso 6: Desencriptación con la clave privada}{4}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Paso 7: Verificación de integridad}{4}{subsection.4.7}%
+\contentsline {subsection}{\numberline {\mbox {IV-H}}Actividad complementaria: RSA básico en Python}{4}{subsection.4.8}%
+\contentsline {section}{\numberline {V}Preguntas de Análisis}{5}{section.5}%
+\contentsline {section}{\numberline {VI}Conclusiones}{5}{section.6}%
+\contentsline {section}{\numberline {VII}Bibliografía}{6}{section.7}%

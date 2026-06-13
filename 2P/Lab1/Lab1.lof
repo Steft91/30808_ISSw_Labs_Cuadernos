@@ -1,0 +1,19 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Procedimiento manual del cifrado de la palabra SOFTWARE mediante Código César.}}{3}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Tabla completa de ejercicios de cifrado manual con desplazamiento de tres posiciones.}}{3}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Procedimiento manual del descifrado del mensaje KROD PXQGR mediante desplazamiento inverso.}}{3}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Tabla completa de ejercicios de descifrado manual con desplazamiento inverso de tres posiciones.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Implementación del algoritmo del Código César en Python.}}{4}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Ejecución del algoritmo del Código César en la terminal.}}{4}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Identificación de la dirección IP de Ubuntu Desktop utilizada para la comunicación.}}{5}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Ubuntu Desktop en modo escucha mediante Netcat en el puerto 4444.}}{5}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Envío del mensaje cifrado desde Kali Linux hacia Ubuntu Desktop.}}{5}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Recepción del mensaje cifrado en Ubuntu Desktop mediante Netcat.}}{5}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Descifrado del mensaje recibido mediante desplazamiento inverso del Código César.}}{5}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Implementación del algoritmo repotenciado del Código César en Python.}}{6}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Menú interactivo del programa repotenciado del Código César.}}{6}{figure.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Pruebas de cifrado, descifrado y validación del algoritmo repotenciado.}}{6}{figure.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Aplicación de la operación ROT como equivalente de ROT13 en CyberChef.}}{7}{figure.15}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Aplicación de ROT con Amount 3 como equivalente del cifrado César en CyberChef.}}{7}{figure.16}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Codificación del mensaje mediante To Base64 en CyberChef.}}{7}{figure.17}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Decodificación del mensaje mediante From Base64 en CyberChef.}}{7}{figure.18}%
+\contentsline {figure}{\numberline {19}{\ignorespaces Comparación entre el resultado obtenido en Python y CyberChef.}}{7}{figure.19}%

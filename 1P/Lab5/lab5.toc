@@ -1,0 +1,25 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Escaneo en ciberseguridad}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}Escaneo SYN}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}Detección de servicios y versiones}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Detección de sistema operativo}{1}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Scripts NSE y análisis de vulnerabilidades}{2}{subsection.3.5}%
+\contentsline {subsection}{\numberline {\mbox {III-F}}Enumeración SMB}{2}{subsection.3.6}%
+\contentsline {subsection}{\numberline {\mbox {III-G}}Relación con la triada CIA}{2}{subsection.3.7}%
+\contentsline {section}{\numberline {IV}Desarrollo}{2}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Paso 1: Reconocimiento inicial y descubrimiento de hosts}{2}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Paso 2: Escaneo activo de puertos y servicios}{2}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Paso 3: Enumeración SMB mediante Enum4linux}{3}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Paso 4: Escaneo rápido de vulnerabilidades}{3}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Paso 5: Escaneo de vulnerabilidades mediante NSE}{3}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Paso 6: Fingerprinting y detección avanzada}{4}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Paso 7: Escaneo de vulnerabilidades web}{4}{subsection.4.7}%
+\contentsline {subsection}{\numberline {\mbox {IV-H}}Paso 8: Escaneo SSL/TLS}{4}{subsection.4.8}%
+\contentsline {subsection}{\numberline {\mbox {IV-I}}Análisis de resultados}{5}{subsection.4.9}%
+\contentsline {section}{\numberline {V}Conclusiones}{5}{section.5}%
+\contentsline {section}{\numberline {VI}Recomendaciones}{5}{section.6}%
+\contentsline {section}{\numberline {VII}Bibliografía}{5}{section.7}%

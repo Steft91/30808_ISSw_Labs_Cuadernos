@@ -1,0 +1,12 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Generación y verificación de la clave privada RSA en Kali Linux.}}{3}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Generación e inspección de la solicitud de firma de certificado.}}{3}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Creación del certificado digital autofirmado mediante OpenSSL.}}{3}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Inspección del certificado X.509 generado en Kali Linux.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Obtención de la huella digital SHA-256 del certificado.}}{4}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Creación del mensaje asimétrico y extracción de la clave pública.}}{4}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Cifrado asimétrico del mensaje mediante la clave pública.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Creación del archivo utilizado para cifrado simétrico.}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Cifrado y descifrado simétrico del archivo mediante AES-256-CBC.}}{4}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Generación de la firma digital del archivo code\_release.txt.}}{5}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Verificación exitosa de la firma digital mediante la clave pública del certificado.}}{5}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Fallo de verificación después de modificar el archivo firmado.}}{5}{figure.12}%

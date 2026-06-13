@@ -1,0 +1,480 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 7 \par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Requerimientos Funcionales de Ciberseguridad: Implementación y Evaluación de Controles NIST en Entorno Virtual.
+
+ \par}
+    \vspace{2cm}
+
+    \begin{minipage}{1\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808 \\
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today \par}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+
+\section{Introducción}
+
+La implementación de controles de seguridad constituye uno de los pilares fundamentales dentro de la protección de la información y la gestión de riesgos en sistemas informáticos. Actualmente, organizaciones y entornos tecnológicos utilizan marcos de referencia como NIST SP 800-171 y FIPS PUB 200 para establecer requisitos mínimos relacionados con autenticación, control de acceso, auditoría y monitoreo de seguridad.
+
+En ciberseguridad, la protección efectiva de un sistema no depende únicamente de herramientas ofensivas o defensivas aisladas, sino de la aplicación coordinada de múltiples controles orientados a reducir vulnerabilidades y fortalecer la supervisión continua. La implementación de firewalls, políticas de autenticación, análisis de logs y monitoreo de tráfico representan medidas básicas pero esenciales para disminuir la superficie de ataque de un sistema.
+
+En esta práctica se trabajó dentro de un entorno virtual controlado utilizando Kali Linux como máquina atacante, Metasploitable 2 como sistema vulnerable y Ubuntu Desktop como entorno de monitoreo y aplicación de controles. El laboratorio permitió analizar vulnerabilidades, observar eventos de red y aplicar configuraciones básicas alineadas con principios del National Institute of Standards and Technology (NIST).
+
+La práctica fue desarrollada con fines exclusivamente académicos y defensivos, respetando principios éticos y legales relacionados con pruebas de seguridad y análisis de sistemas vulnerables.
+
+\subsection{Objetivo}
+
+Implementar y evaluar controles básicos de seguridad basados en NIST dentro de un entorno virtual controlado, utilizando herramientas de monitoreo, autenticación y análisis de tráfico.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Identificar servicios y vulnerabilidades presentes en sistemas expuestos mediante herramientas de reconocimiento.
+    
+    \item Implementar controles básicos de acceso utilizando firewall y políticas de autenticación.
+    
+    \item Analizar eventos de red y tráfico sospechoso mediante herramientas de monitoreo.
+    
+    \item Configurar políticas básicas de contraseñas y autenticación en Linux.
+    
+    \item Relacionar los controles implementados con dominios de seguridad definidos por NIST.
+    
+    \item Evaluar la importancia del monitoreo continuo y la auditoría en la protección de sistemas.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtualizado utilizando VirtualBox o VMware con red interna o Host-Only.
+
+\begin{itemize}
+    \item \textbf{Kali Linux:} máquina atacante utilizada para reconocimiento y análisis de vulnerabilidades.
+    
+    \item \textbf{Metasploitable 2:} sistema vulnerable utilizado como objetivo de pruebas.
+    
+    \item \textbf{Ubuntu Desktop:} sistema de monitoreo y aplicación de controles de seguridad.
+    
+    \item \textbf{Herramientas utilizadas:}
+    \begin{itemize}
+        \item \texttt{nmap}
+        \item \texttt{wireshark}
+        \item \texttt{netstat}
+        \item \texttt{ufw}
+    \end{itemize}
+    
+    \item \textbf{Configuración de red:} laboratorio virtual aislado.
+\end{itemize}
+
+\section{Marco Teórico}
+
+\subsection{Controles de seguridad basados en NIST}
+
+El National Institute of Standards and Technology (NIST) define controles mínimos orientados a proteger información sensible y reducir riesgos de seguridad. Según \textcite{nist1712020}, ``the requirements are designed to protect the confidentiality of controlled unclassified information''. En español, los controles buscan proteger la confidencialidad de la información sensible en sistemas no federales.
+
+Los controles de NIST incluyen dominios relacionados con:
+\begin{itemize}
+    \item Control de acceso
+    \item Auditoría y monitoreo
+    \item Identificación y autenticación
+    \item Protección de comunicaciones
+    \item Gestión de riesgos
+\end{itemize}
+
+\subsection{Firewall y control de acceso}
+
+Un firewall permite controlar conexiones entrantes y salientes mediante reglas de filtrado. En Linux, UFW (\textit{Uncomplicated Firewall}) facilita la administración de reglas de red de forma simplificada.
+
+El control de acceso representa un mecanismo fundamental para reducir interacciones no autorizadas entre sistemas y limitar la superficie de ataque.
+
+\subsection{Monitoreo de tráfico y auditoría}
+
+El monitoreo de tráfico permite identificar conexiones sospechosas, intentos de reconocimiento y posibles actividades maliciosas. Herramientas como Wireshark facilitan la inspección de paquetes y el análisis de protocolos de red.
+
+Según \textcite{scarfone2008guide}, el monitoreo y análisis de eventos constituye una parte esencial dentro de los procesos de respuesta y gestión de incidentes.
+
+\subsection{Autenticación y políticas de contraseñas}
+
+Las políticas de autenticación buscan fortalecer la seguridad de las credenciales mediante requisitos mínimos de complejidad, expiración y longitud de contraseñas.
+
+En Linux, archivos como:
+
+\begin{itemize}
+    \item \texttt{/etc/login.defs}
+    \item \texttt{/etc/pam.d/common-password}
+\end{itemize}
+
+permiten configurar políticas relacionadas con expiración y complejidad de contraseñas.
+
+\subsection{Análisis de vulnerabilidades}
+
+El análisis de vulnerabilidades permite identificar servicios inseguros, configuraciones débiles y versiones obsoletas presentes en un sistema.
+
+Herramientas como Nmap facilitan:
+\begin{itemize}
+    \item Detección de puertos abiertos
+    \item Identificación de servicios
+    \item Enumeración de versiones
+    \item Fingerprinting de sistemas operativos
+\end{itemize}
+
+La identificación temprana de vulnerabilidades permite implementar medidas preventivas antes de que sean explotadas.
+
+\subsection{Relación con la triada CIA}
+
+Los controles aplicados durante la práctica se relacionan directamente con los principios de seguridad:
+
+\begin{itemize}
+    \item \textbf{Confidencialidad:} protección de credenciales y control de acceso.
+    
+    \item \textbf{Integridad:} monitoreo y detección de actividades sospechosas.
+    
+    \item \textbf{Disponibilidad:} restricción de accesos no autorizados y reducción de riesgos de intrusión.
+\end{itemize}
+
+La combinación de monitoreo, autenticación y control de acceso permite fortalecer la protección integral de los sistemas.
+
+
+\section{Desarrollo}
+
+\subsection{Fase 1: Reconocimiento de servicios}
+
+Inicialmente se realizó un reconocimiento sobre la máquina Metasploitable 2 utilizando Nmap para identificar servicios activos y versiones expuestas.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -sV 192.168.200.5
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/nmapSV.png}
+    \caption{Reconocimiento de servicios mediante Nmap}
+\end{figure}
+
+El análisis permitió identificar múltiples puertos abiertos y servicios activos como FTP, SSH, Telnet, HTTP y SMB.
+
+La opción \texttt{-sV} permitió detectar versiones específicas de servicios, facilitando la identificación de posibles vulnerabilidades y configuraciones inseguras.
+
+\subsection{Fase 2: Simulación de ataque y análisis avanzado}
+
+Posteriormente se ejecutó un escaneo avanzado utilizando capacidades de fingerprinting y scripts automáticos de Nmap.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+nmap -A 192.168.200.5
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/nmapadvanced.png}
+    \caption{Escaneo avanzado y análisis de vulnerabilidades mediante Nmap}
+\end{figure}
+
+El escaneo permitió obtener:
+
+\begin{itemize}
+    \item Detección de sistema operativo
+    \item Enumeración de servicios
+    \item Información adicional de protocolos
+    \item Scripts automáticos NSE
+\end{itemize}
+
+Los resultados evidenciaron la presencia de múltiples servicios vulnerables y configuraciones inseguras dentro de Metasploitable 2.
+
+\subsection{Fase 3: Implementación de controles de acceso}
+
+A continuación se implementaron controles básicos de acceso mediante UFW (\textit{Uncomplicated Firewall}) en Ubuntu Desktop.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+sudo ufw enable
+sudo ufw deny from 192.168.200.50
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ufwenable.png}
+    \caption{Habilitación y configuración de reglas básicas en UFW}
+\end{figure}
+
+La configuración realizada permitió restringir conexiones provenientes de la máquina Kali Linux.
+
+Posteriormente se verificó el estado del firewall.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+sudo ufw status numbered
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/ufwstatus.png}
+    \caption{Verificación de reglas activas en UFW}
+\end{figure}
+
+\subsection{Fase 4: Verificación de conexiones activas}
+
+Se analizaron las conexiones activas y puertos en escucha dentro del sistema Ubuntu utilizando Netstat.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+netstat -tulnp
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/netstatTUL.png}
+    \caption{Visualización de conexiones activas y puertos en escucha}
+\end{figure}
+
+El análisis permitió identificar servicios activos y conexiones abiertas dentro del sistema.
+
+\subsection{Fase 5: Monitoreo de tráfico mediante Wireshark}
+
+Posteriormente se inició Wireshark para monitorear el tráfico generado durante los escaneos realizados desde Kali Linux.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+sudo wireshark
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/wireshark.png}
+    \caption{Monitoreo de tráfico de red mediante Wireshark}
+\end{figure}
+
+Durante la captura se observaron paquetes relacionados con:
+
+\begin{itemize}
+    \item Escaneo TCP
+    \item Conexiones SSH
+    \item Tráfico HTTP
+    \item Intentos de reconocimiento
+\end{itemize}
+
+El monitoreo permitió evidenciar cómo herramientas de análisis de red pueden detectar actividades sospechosas y eventos asociados a reconocimiento activo.
+
+\subsection{Fase 6: Configuración de políticas de contraseñas}
+
+A continuación se modificaron políticas básicas de autenticación mediante el archivo \texttt{/etc/login.defs}.
+
+\textbf{Archivo editado:}
+
+\begin{verbatim}
+/etc/login.defs
+\end{verbatim}
+
+\textbf{Parámetros configurados:}
+
+\begin{verbatim}
+PASS_MAX_DAYS 30
+PASS_MIN_DAYS 2
+PASS_WARN_AGE 7
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/logindefs.png}
+    \caption{Configuración de políticas de expiración de contraseñas}
+\end{figure}
+
+Estas políticas permitieron fortalecer el control de autenticación y expiración de credenciales.
+
+\subsection{Fase 7: Creación de usuario de prueba}
+
+Posteriormente se creó un usuario de prueba para validar las políticas configuradas.
+
+\textbf{Comandos ejecutados:}
+
+\begin{verbatim}
+sudo adduser estudiante1
+sudo passwd estudiante1
+sudo chage -l estudiante1
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/policy.png}
+    \caption{Validación de políticas de contraseña mediante usuario de prueba}
+\end{figure}
+
+La verificación mostró la configuración aplicada relacionada con expiración y administración de contraseñas.
+
+\subsection{Fase 8: Configuración de complejidad de contraseñas}
+
+Finalmente se configuró una política básica de complejidad utilizando PAM.
+
+\textbf{Archivo editado:}
+
+\begin{verbatim}
+/etc/pam.d/common-password
+\end{verbatim}
+
+\textbf{Configuración aplicada:}
+
+\begin{verbatim}
+password requisite pam_pwquality.so retry=3
+minlen=8 ucredit=-1 lcredit=-1 dcredit=-1
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/pampolicy.png}
+    \caption{Configuración de complejidad de contraseñas mediante PAM}
+\end{figure}
+
+Posteriormente se validó la política utilizando contraseñas débiles y seguras.
+
+\subsection{Análisis de resultados}
+
+\begin{table}[H]
+\centering
+\caption{Resultados obtenidos durante la implementación de controles de seguridad}
+\begin{tabular}{|p{3cm}|p{5cm}|}
+\hline
+\textbf{Elemento evaluado} & \textbf{Resultado observado} \\ \hline
+
+Reconocimiento inicial & El host Metasploitable 2 respondió correctamente dentro de la red virtual 192.168.200.0/24. \\ \hline
+
+Escaneo de servicios & Se identificaron múltiples servicios activos mediante \texttt{nmap -Pn -sV 192.168.200.5}. \\ \hline
+
+Servicios detectados & Se detectaron servicios FTP, SSH, Telnet, HTTP, Samba, MySQL, PostgreSQL, VNC y Tomcat expuestos en Metasploitable 2. \\ \hline
+
+Versiones identificadas & Nmap detectó versiones antiguas como Apache 2.2.8, OpenSSH 4.7p1 y vsftpd 2.3.4. \\ \hline
+
+Escaneo avanzado & El análisis con \texttt{nmap -A} permitió obtener información adicional del sistema operativo y servicios activos. \\ \hline
+
+Firewall UFW & Ubuntu inicialmente presentó el firewall inactivo; posteriormente se habilitó y se bloquearon conexiones provenientes de Kali Linux. \\ \hline
+
+Reglas aplicadas & Se configuró una regla \texttt{DENY} para la IP 192.168.200.50 correspondiente a Kali Linux. \\ \hline
+
+Monitoreo de tráfico & Wireshark capturó paquetes TCP SYN generados durante el escaneo realizado desde Kali Linux. \\ \hline
+
+Filtrado de tráfico & Se utilizó el filtro \texttt{ip.addr == 192.168.200.50} para identificar tráfico relacionado con el reconocimiento. \\ \hline
+
+Conexiones activas & Netstat permitió visualizar puertos y servicios activos dentro de Ubuntu Desktop. \\ \hline
+
+Políticas de autenticación & Se configuraron parámetros de expiración de contraseñas mediante \texttt{/etc/login.defs}. \\ \hline
+
+Complejidad de contraseñas & Se implementó \texttt{pam\_pwquality} para exigir longitud mínima y complejidad en credenciales. \\ \hline
+
+Usuario de prueba & Se creó el usuario \texttt{estudiante1} para validar políticas de autenticación y expiración. \\ \hline
+
+Relación con NIST & Los controles implementados fortalecieron autenticación, monitoreo y control de acceso dentro del laboratorio virtual. \\ \hline
+
+\end{tabular}
+\end{table}
+
+El análisis realizado permitió evidenciar cómo herramientas de monitoreo, reconocimiento y control de acceso pueden utilizarse para fortalecer la seguridad dentro de un entorno virtualizado. Asimismo, la práctica permitió observar la importancia de implementar políticas de autenticación y mecanismos de supervisión continua para reducir riesgos relacionados con exposición de servicios y accesos no autorizados.
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió identificar múltiples servicios vulnerables presentes en Metasploitable 2 mediante herramientas de reconocimiento como Nmap.
+
+    \item El análisis de puertos y versiones evidenció la exposición de servicios inseguros y software desactualizado, incrementando la superficie de ataque del sistema.
+
+    \item La implementación de controles básicos mediante UFW permitió comprender la importancia del filtrado de tráfico y restricción de conexiones no autorizadas.
+
+    \item El monitoreo realizado con Wireshark permitió visualizar paquetes generados durante los escaneos, demostrando cómo las actividades de reconocimiento pueden detectarse mediante análisis de tráfico.
+
+    \item La configuración de políticas de autenticación y complejidad de contraseñas fortaleció la protección de credenciales dentro del entorno Linux.
+
+    \item La práctica permitió relacionar controles técnicos básicos con principios de seguridad definidos por NIST, especialmente en autenticación, monitoreo y control de acceso.
+
+    \item El entorno virtualizado facilitó la ejecución segura de pruebas de seguridad sin afectar sistemas reales ni infraestructura externa.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Mantener actualizados los servicios y aplicaciones para reducir vulnerabilidades asociadas a versiones antiguas o inseguras.
+
+    \item Implementar firewalls y reglas de filtrado adecuadas para restringir accesos no autorizados dentro de la red.
+
+    \item Monitorear constantemente el tráfico de red utilizando herramientas como Wireshark para detectar actividades sospechosas o intentos de reconocimiento.
+
+    \item Aplicar políticas de contraseñas robustas que incluyan requisitos mínimos de complejidad y expiración periódica.
+
+    \item Deshabilitar servicios innecesarios para disminuir la superficie de ataque de los sistemas.
+
+    \item Realizar auditorías y escaneos periódicos de vulnerabilidades como medida preventiva de seguridad.
+
+    \item Ejecutar este tipo de prácticas únicamente en laboratorios controlados y entornos virtualizados con fines académicos y autorizados.
+\end{itemize}
+
+\section{Bibliografía}
+
+\printbibliography
+
+\end{document}

@@ -1,0 +1,24 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Controles de seguridad basados en NIST}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}Firewall y control de acceso}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}Monitoreo de tráfico y auditoría}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Autenticación y políticas de contraseñas}{1}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Análisis de vulnerabilidades}{2}{subsection.3.5}%
+\contentsline {subsection}{\numberline {\mbox {III-F}}Relación con la triada CIA}{2}{subsection.3.6}%
+\contentsline {section}{\numberline {IV}Desarrollo}{2}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Fase 1: Reconocimiento de servicios}{2}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Fase 2: Simulación de ataque y análisis avanzado}{2}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Fase 3: Implementación de controles de acceso}{2}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Fase 4: Verificación de conexiones activas}{3}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Fase 5: Monitoreo de tráfico mediante Wireshark}{3}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Fase 6: Configuración de políticas de contraseñas}{3}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Fase 7: Creación de usuario de prueba}{3}{subsection.4.7}%
+\contentsline {subsection}{\numberline {\mbox {IV-H}}Fase 8: Configuración de complejidad de contraseñas}{4}{subsection.4.8}%
+\contentsline {subsection}{\numberline {\mbox {IV-I}}Análisis de resultados}{4}{subsection.4.9}%
+\contentsline {section}{\numberline {V}Conclusiones}{4}{section.5}%
+\contentsline {section}{\numberline {VI}Recomendaciones}{5}{section.6}%
+\contentsline {section}{\numberline {VII}Bibliografía}{5}{section.7}%

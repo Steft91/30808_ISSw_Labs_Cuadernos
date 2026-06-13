@@ -1,0 +1,21 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Protocolo HTTP}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}Protocolo HTTPS}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}TLS y cifrado de datos}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Wireshark como herramienta de análisis}{1}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Importancia de HTTPS en seguridad}{2}{subsection.3.5}%
+\contentsline {section}{\numberline {IV}Desarrollo}{2}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Paso 1: Verificación de conectividad}{2}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Paso 2: Inicio de captura en Wireshark}{2}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Paso 3: Generación de tráfico HTTP}{2}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Paso 4: Análisis del tráfico HTTP}{3}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Paso 5: Generación de tráfico HTTPS}{3}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Paso 6: Análisis del tráfico HTTPS}{3}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Paso 7: Comparación entre HTTP y HTTPS}{3}{subsection.4.7}%
+\contentsline {section}{\numberline {V}Conclusiones}{4}{section.5}%
+\contentsline {section}{\numberline {VI}Recomendaciones}{4}{section.6}%
+\contentsline {section}{\numberline {VII}Bibliografía}{4}{section.7}%

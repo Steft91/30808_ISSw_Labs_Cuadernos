@@ -1,0 +1,20 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {subsection}{\numberline {\mbox {I-A}}Objetivo}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {\mbox {I-B}}Objetivos Específicos}{1}{subsection.1.2}%
+\contentsline {section}{\numberline {II}Topología de Prueba}{1}{section.2}%
+\contentsline {section}{\numberline {III}Marco Teórico}{1}{section.3}%
+\contentsline {subsection}{\numberline {\mbox {III-A}}Funciones hash criptográficas}{1}{subsection.3.1}%
+\contentsline {subsection}{\numberline {\mbox {III-B}}Propiedades de las funciones hash}{1}{subsection.3.2}%
+\contentsline {subsection}{\numberline {\mbox {III-C}}Algoritmos hash: MD5, SHA-1 y SHA-256}{1}{subsection.3.3}%
+\contentsline {subsection}{\numberline {\mbox {III-D}}Integridad y autenticidad de archivos}{2}{subsection.3.4}%
+\contentsline {subsection}{\numberline {\mbox {III-E}}Hashing en Python}{2}{subsection.3.5}%
+\contentsline {subsection}{\numberline {\mbox {III-F}}Almacenamiento seguro de contraseñas}{2}{subsection.3.6}%
+\contentsline {subsection}{\numberline {\mbox {III-G}}Llaves criptográficas y protección de información sensible}{2}{subsection.3.7}%
+\contentsline {section}{\numberline {IV}Desarrollo}{2}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Parte 1: Generación y comparación de hashes}{2}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Verificación de integridad en Kali Linux}{3}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}Parte 2: Hashing en Python}{3}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Parte 3: Vulnerabilidad y protección con hash}{3}{subsection.4.4}%
+\contentsline {section}{\numberline {V}Actividad de Investigación}{4}{section.5}%
+\contentsline {section}{\numberline {VI}Conclusiones}{5}{section.6}%
+\contentsline {section}{\numberline {VII}Bibliografía}{5}{section.7}%

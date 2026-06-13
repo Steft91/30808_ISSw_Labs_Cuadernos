@@ -1,0 +1,337 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 1\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Análisis de tráfico HTTP vs HTTPS con Wireshark \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+% --- INICIO DEL CONTENIDO DEL TRABAJO ---
+\section{Introducción}
+
+En la actualidad, gran parte de la comunicación en Internet se realiza mediante protocolos web que permiten el intercambio de información entre usuarios, navegadores y servidores. Entre estos protocolos se encuentran HTTP y HTTPS, los cuales cumplen una función similar en la transferencia de datos, pero presentan diferencias importantes en cuanto a seguridad.
+
+HTTP permite la transmisión de información en la web; sin embargo, los datos viajan en texto plano, por lo que pueden ser observados si alguien captura el tráfico de red. En cambio, HTTPS utiliza mecanismos de cifrado mediante TLS, lo que permite proteger la información durante su transmisión y reducir el riesgo de exposición de datos sensibles.
+
+Esta práctica de laboratorio permite analizar de forma práctica la diferencia entre ambos protocolos utilizando Wireshark. Para ello, se emplean dos máquinas virtuales conectadas en una misma red: una máquina Ubuntu encargada de generar tráfico web y una máquina Kali Linux utilizada para capturar y analizar los paquetes de red. A través de esta actividad, se busca evidenciar cómo la información puede observarse claramente en HTTP, mientras que en HTTPS aparece protegida mediante cifrado.
+
+\subsection{Objetivo}
+
+Analizar el tráfico de red generado por los protocolos HTTP y HTTPS mediante Wireshark, identificando las diferencias de seguridad entre la transmisión de datos en texto plano y la transmisión cifrada.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender las diferencias entre HTTP y HTTPS en términos de seguridad.
+    \item Capturar tráfico de red utilizando Wireshark en un entorno controlado.
+    \item Identificar información visible en paquetes HTTP.
+    \item Reconocer la protección que ofrece HTTPS mediante el uso de TLS.
+    \item Comparar el nivel de exposición de datos entre ambos protocolos.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtualizado utilizando VirtualBox o VMware, con dos máquinas virtuales conectadas mediante una red NAT interna para permitir la comunicación entre ambas.
+
+\begin{itemize}
+    \item \textbf{Máquina 1:} Ubuntu 24.04.4 LTS, utilizada para generar tráfico web mediante un navegador.
+    
+    \item \textbf{Máquina 2:} Kali Linux 2026.3, utilizada para capturar y analizar el tráfico de red.
+    
+    \item \textbf{Herramienta principal:} Wireshark, instalado en Kali Linux para la inspección de paquetes.
+\end{itemize}
+
+La conexión entre ambas máquinas permitió observar el comportamiento del tráfico HTTP y HTTPS dentro de un entorno controlado de laboratorio.
+
+\section{Marco Teórico}
+
+\subsection{Protocolo HTTP}
+
+El protocolo HTTP (HyperText Transfer Protocol) es uno de los principales mecanismos de comunicación utilizados en Internet para el intercambio de información entre clientes y servidores web. Según \textcite{fielding2022http}, ``HTTP proporciona una interfaz uniforme para la comunicación entre sistemas distribuidos''.
+
+HTTP funciona mediante un modelo cliente-servidor, donde el navegador realiza solicitudes al servidor utilizando métodos como GET o POST. Sin embargo, una de sus principales limitaciones es que la información se transmite en texto plano, lo que permite que pueda ser interceptada fácilmente durante la transmisión.
+
+De acuerdo con \textcite{mozilla2025http}, ``HTTP es la base de cualquier intercambio de datos en la Web'', lo que evidencia su importancia dentro de la infraestructura de Internet.
+
+\subsection{Protocolo HTTPS}
+
+HTTPS (HyperText Transfer Protocol Secure) es una versión segura de HTTP que incorpora mecanismos de cifrado utilizando TLS (Transport Layer Security). Su objetivo principal es proteger la confidencialidad e integridad de la información transmitida entre el cliente y el servidor.
+
+Según \textcite{rescorla2018tls}, ``TLS permite que aplicaciones cliente/servidor se comuniquen de manera segura a través de Internet''. Esto significa que los datos enviados dejan de ser visibles en texto plano y pasan a transmitirse de forma cifrada.
+
+El uso de HTTPS reduce significativamente el riesgo de robo de credenciales, interceptación de datos o manipulación de la información durante la comunicación.
+
+\subsection{TLS y cifrado de datos}
+
+TLS es un protocolo criptográfico encargado de proporcionar seguridad a las comunicaciones en red. Antes de iniciar el intercambio de información, cliente y servidor realizan un proceso denominado \textit{TLS Handshake}, en el cual negocian claves, algoritmos y certificados digitales.
+
+De acuerdo con \textcite{rescorla2018tls}, ``TLS 1.3 reduce la complejidad del protocolo y mejora la seguridad y rendimiento''. Gracias a este mecanismo, los datos transmitidos permanecen protegidos frente a terceros que intenten capturar el tráfico.
+
+Durante el análisis en Wireshark, el tráfico HTTPS aparece cifrado, impidiendo visualizar directamente el contenido intercambiado.
+
+\subsection{Wireshark como herramienta de análisis}
+
+Wireshark es un analizador de protocolos de red ampliamente utilizado para capturar e inspeccionar paquetes en tiempo real. Esta herramienta permite observar información relacionada con direcciones IP, protocolos utilizados, encabezados y contenido de los paquetes.
+
+Según \textcite{wireshark2025guide}, Wireshark permite ``capturar paquetes de red y mostrar información detallada sobre ellos''. Esto convierte a la herramienta en un recurso importante para auditorías, análisis forense y prácticas de seguridad informática.
+
+En conexiones HTTP, Wireshark puede mostrar solicitudes, URLs y contenido transmitido en texto plano. En cambio, en conexiones HTTPS únicamente es posible visualizar información relacionada con TLS y certificados, ya que los datos permanecen cifrados.
+
+\subsection{Importancia de HTTPS en seguridad}
+
+La implementación de HTTPS representa una medida fundamental para la protección de datos en aplicaciones web modernas. El uso de cifrado evita que atacantes puedan leer información sensible como contraseñas, cookies o datos personales durante la transmisión.
+
+Según \textcite{fielding2022http}, HTTP por sí solo no proporciona mecanismos de confidencialidad, por lo que depende de protocolos adicionales para garantizar comunicaciones seguras.
+
+Por ello, actualmente la mayoría de servicios web utilizan HTTPS como estándar de seguridad para proteger la privacidad e integridad de la información de los usuarios.
+
+\section{Desarrollo}
+
+\subsection{Paso 1: Verificación de conectividad}
+
+Inicialmente se verificó la comunicación entre las máquinas virtuales Ubuntu y Kali Linux mediante el comando \texttt{ping}. Esto permitió confirmar que ambas máquinas se encontraban dentro de la misma red y podían intercambiar paquetes correctamente.
+
+\textbf{Comando ejecutado:}
+
+\begin{verbatim}
+ping <IP_de_Ubuntu>
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/pingubuntu.png}
+    \caption{Verificación de conectividad entre Kali Linux y Ubuntu}
+\end{figure}
+
+
+
+\subsection{Paso 2: Inicio de captura en Wireshark}
+
+Posteriormente se abrió Wireshark en Kali Linux y se seleccionó la interfaz de red activa para iniciar la captura de paquetes en tiempo real.
+
+\textbf{Procedimiento realizado:}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/wireshark.png}
+    \caption{Pantalla principal de Wireshark mostrando las interfaces disponibles.}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/wire2.png}
+    \caption{Inicio de la captura de paquetes.}
+\end{figure}
+
+
+
+
+\subsection{Paso 3: Generación de tráfico HTTP}
+
+Desde la máquina Ubuntu se accedió a páginas web que utilizan el protocolo HTTP con el fin de generar tráfico sin cifrado para su posterior análisis.
+
+\textbf{Sitios utilizados:}
+
+\begin{verbatim}
+http://neverssl.com
+\end{verbatim}
+
+En Wireshark se aplicó el filtro:
+
+\begin{verbatim}
+http
+\end{verbatim}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/wirehttp.png}
+    \caption{Captura de tráfico HTTP entre Ubuntu y Kali Linux utilizando Wireshark}
+    \label{fig:placeholder}
+\end{figure}
+
+Durante la captura de tráfico se observó actividad de paquetes en la interfaz \texttt{eth0}. Wireshark registró múltiples paquetes de red mientras Ubuntu accedía a un sitio HTTP, evidenciando la generación de tráfico para su posterior análisis.
+
+
+\subsection{Paso 4: Análisis del tráfico HTTP}
+
+Se analizaron los paquetes HTTP capturados para observar información transmitida en texto plano.
+
+\textbf{Elementos observados:}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/wirehttpNO.png}
+\caption{Monitoreo de tráfico HTTP entre Ubuntu y Kali Linux utilizando Wireshark}    
+\end{figure}
+
+Durante la captura de tráfico HTTP se observó comunicación mediante el puerto 80, utilizado comúnmente por el protocolo HTTP. Wireshark registró paquetes provenientes de la máquina Ubuntu mientras se realizaba una solicitud hacia el servidor \texttt{http.badssl.com}. 
+
+Aunque no fue posible visualizar completamente todos los encabezados HTTP debido al entorno virtualizado y las limitaciones de captura de VirtualBox NAT, se evidenció la generación de tráfico sin cifrado asociado al protocolo HTTP.
+
+
+\subsection{Paso 5: Generación de tráfico HTTPS}
+
+Posteriormente se accedió a sitios web que utilizan HTTPS para generar tráfico cifrado mediante TLS.
+
+\textbf{Sitios utilizados:}
+
+\begin{verbatim}
+https://example.com
+https://www.google.com
+\end{verbatim}
+
+En Wireshark se utilizó el filtro:
+
+\begin{verbatim}
+ip.addr == 192.168.200.4
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/wireltsNO.png}
+\caption{Captura de tráfico de red generado desde Ubuntu durante conexiones HTTPS monitoreadas con Wireshark}
+\end{figure}
+
+Durante el monitoreo de conexiones HTTPS se observó actividad de red proveniente de la máquina Ubuntu. A diferencia del tráfico HTTP, no fue posible visualizar contenido legible relacionado con las páginas visitadas debido al uso de mecanismos de cifrado asociados a HTTPS y TLS.
+
+
+\subsection{Paso 6: Análisis del tráfico HTTPS}
+
+Posteriormente se analizaron los paquetes asociados a conexiones HTTPS generadas desde la máquina Ubuntu. Para ello, se monitoreó el tráfico de red utilizando Wireshark mientras se accedía a sitios web seguros mediante el protocolo HTTPS.
+
+A diferencia del tráfico HTTP, durante la captura no fue posible visualizar directamente el contenido de las comunicaciones debido al cifrado implementado por TLS. Esto evidenció cómo HTTPS protege la confidencialidad de la información transmitida entre cliente y servidor.
+
+\textbf{Elementos observados:}
+
+\begin{itemize}
+    \item Actividad de red asociada a conexiones HTTPS.
+    \item Tráfico generado desde la máquina Ubuntu.
+    \item Imposibilidad de visualizar contenido en texto plano.
+    \item Protección de datos mediante cifrado TLS.
+\end{itemize}
+
+\textbf{Capturas sugeridas:}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/conexiontcpNO.png}
+    \caption{Captura de tráfico de red generado desde Ubuntu durante conexiones HTTPS monitoreadas con Wireshark}
+\end{figure}
+
+Durante el monitoreo de conexiones HTTPS se observó actividad de red proveniente de la máquina Ubuntu. A diferencia del tráfico HTTP, no fue posible visualizar contenido legible relacionado con las páginas visitadas debido al uso de mecanismos de cifrado asociados a HTTPS y TLS.
+
+\subsection{Paso 7: Comparación entre HTTP y HTTPS}
+
+Finalmente se comparó el comportamiento del tráfico HTTP y HTTPS durante las capturas realizadas en Wireshark. 
+
+En el caso de HTTP, se evidenció comunicación mediante el puerto 80 y generación de tráfico asociado a solicitudes web sin mecanismos de cifrado. Por otro lado, HTTPS presentó tráfico relacionado con conexiones seguras utilizando TLS y el puerto 443.
+
+Se observó que HTTPS protege la confidencialidad de la información mediante cifrado, dificultando la visualización directa del contenido transmitido durante la comunicación.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{img/compa.png}
+\caption{Comparación entre tráfico HTTP y HTTPS monitoreado mediante Wireshark}
+\end{figure}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item El análisis realizado permitió comprender las diferencias de seguridad entre los protocolos HTTP y HTTPS durante la transmisión de información en redes.
+
+    \item Mediante el uso de Wireshark fue posible monitorear y capturar tráfico de red generado desde la máquina Ubuntu, evidenciando cómo las comunicaciones HTTP presentan menor protección frente a HTTPS.
+
+    \item Se observó que HTTPS implementa mecanismos de cifrado mediante TLS, dificultando la visualización directa del contenido transmitido y mejorando la confidencialidad de la información.
+
+    \item La práctica permitió reforzar conocimientos relacionados con monitoreo de tráfico, análisis de paquetes y fundamentos básicos de seguridad en redes y aplicaciones web.
+
+    \item El uso de herramientas de análisis de red resulta fundamental en procesos de auditoría, diagnóstico y evaluación de seguridad informática.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Utilizar redes correctamente configuradas en VirtualBox o VMware para facilitar la captura de tráfico durante prácticas de monitoreo de red.
+
+    \item Verificar previamente la conectividad entre máquinas virtuales antes de iniciar la captura de paquetes en Wireshark.
+
+    \item Emplear sitios de prueba controlados como \texttt{http.badssl.com} para generar tráfico HTTP de manera segura.
+
+    \item Evitar el uso de protocolos sin cifrado en entornos reales debido al riesgo de exposición de información sensible.
+
+    \item Implementar HTTPS y TLS en aplicaciones y servicios web para garantizar la protección de los datos transmitidos.
+\end{itemize}
+
+\section{Bibliografía}
+
+\printbibliography
+
+\end{document}

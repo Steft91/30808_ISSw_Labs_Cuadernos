@@ -1,0 +1,8 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Verificación de conectividad entre Kali Linux y Ubuntu}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Pantalla principal de Wireshark mostrando las interfaces disponibles.}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Inicio de la captura de paquetes.}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Captura de tráfico HTTP entre Ubuntu y Kali Linux utilizando Wireshark}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Monitoreo de tráfico HTTP entre Ubuntu y Kali Linux utilizando Wireshark}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Captura de tráfico de red generado desde Ubuntu durante conexiones HTTPS monitoreadas con Wireshark}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Captura de tráfico de red generado desde Ubuntu durante conexiones HTTPS monitoreadas con Wireshark}}{3}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Comparación entre tráfico HTTP y HTTPS monitoreado mediante Wireshark}}{4}{figure.8}%

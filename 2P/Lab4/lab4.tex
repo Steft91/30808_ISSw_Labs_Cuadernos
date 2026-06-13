@@ -1,0 +1,474 @@
+\documentclass[journal]{IEEEtran}
+
+%%\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{tikz}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{ref.bib}
+
+\usepackage{hyperref}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+\begin{titlepage}
+    \centering
+    \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 4\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Implementación de encriptación asimétrica con RSA utilizando OpenSSL en un entorno virtual de Linux\par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\clearpage
+\onecolumn
+
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+\tableofcontents
+\clearpage
+
+\listoffigures
+\clearpage
+
+\twocolumn
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% --- INICIO DEL CONTENIDO DEL TRABAJO ---
+
+\section{Introducción}
+
+La criptografía asimétrica es un mecanismo fundamental dentro de la seguridad informática, ya que permite proteger información mediante el uso de un par de claves: una clave pública y una clave privada. A diferencia de la criptografía simétrica, no se utiliza la misma clave para cifrar y descifrar, sino que cada clave cumple una función específica dentro del proceso.
+
+En esta práctica de laboratorio se trabajó con el algoritmo RSA utilizando OpenSSL en un entorno virtual de Linux. Primero, se generó una clave privada RSA y, a partir de ella, una clave pública. Luego, se creó un archivo de texto de prueba, se cifró utilizando la clave pública y se descifró mediante la clave privada correspondiente.
+
+Además, se verificó que el archivo original y el archivo descifrado fueran equivalentes mediante el comando \texttt{diff}. Finalmente, se analizó un script básico de RSA en Python, con el propósito de comprender el papel de los números primos, el módulo, el exponente público y el exponente privado dentro del algoritmo.
+
+\subsection{Objetivo}
+
+Implementar encriptación asimétrica con RSA utilizando OpenSSL en Linux, comprendiendo la generación de claves, el cifrado con clave pública, el descifrado con clave privada y la verificación de integridad del archivo recuperado.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender los fundamentos de la criptografía asimétrica y su diferencia frente a la criptografía simétrica.
+    \item Generar claves públicas y privadas RSA utilizando OpenSSL.
+    \item Crear un archivo de texto de prueba para aplicar cifrado asimétrico.
+    \item Encriptar un archivo mediante la clave pública RSA.
+    \item Desencriptar el archivo mediante la clave privada RSA correspondiente.
+    \item Verificar que el archivo descifrado coincida con el archivo original.
+    \item Analizar una implementación básica del algoritmo RSA en Python.
+    \item Identificar aplicaciones prácticas de RSA en sistemas reales.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrolló en un entorno virtual controlado con Linux. El escenario principal se basó en el uso de OpenSSL para generar claves RSA, cifrar archivos y descifrarlos posteriormente.
+
+\begin{itemize}
+    \item \textbf{Ubuntu Desktop o Kali Linux:} máquina utilizada para ejecutar los comandos de OpenSSL, generar claves RSA y realizar las pruebas de cifrado y descifrado.
+    
+    \item \textbf{OpenSSL:} herramienta utilizada para generar la clave privada, extraer la clave pública, cifrar el archivo de prueba y descifrar el archivo protegido.
+    
+    \item \textbf{Python 3:} lenguaje utilizado para analizar una implementación básica del algoritmo RSA sin librerías criptográficas externas.
+    
+    \item \textbf{Archivos PEM:} formato utilizado para almacenar la clave privada y la clave pública generadas durante la práctica.
+    
+    \item \textbf{Comando diff:} herramienta utilizada para comparar el archivo original con el archivo descifrado y verificar si el contenido fue recuperado correctamente.
+\end{itemize}
+
+El uso de este entorno permitió observar el flujo básico de RSA: generación de claves, cifrado con clave pública, descifrado con clave privada y verificación del contenido recuperado.
+
+\section{Marco Teórico}
+
+\subsection{Criptología y criptografía}
+
+La criptología estudia los métodos que permiten proteger y analizar la información. Dentro de ella se encuentran la criptografía, que se enfoca en ocultar o proteger mensajes, y el criptoanálisis, que busca estudiar debilidades en los sistemas criptográficos.
+
+Según \textcite{paredes2006criptografia}, ``la criptografía se ocupa de transformar mensajes para ocultar su significado''. Esto significa que su propósito principal es evitar que personas no autorizadas comprendan el contenido de la información.
+
+En esta práctica, la criptografía se aplica mediante RSA, un algoritmo asimétrico que permite cifrar información con una clave pública y recuperarla únicamente mediante la clave privada correspondiente.
+
+\subsection{Criptografía asimétrica}
+
+La criptografía asimétrica utiliza dos claves diferentes pero relacionadas matemáticamente: una clave pública y una clave privada. La clave pública puede compartirse, mientras que la clave privada debe mantenerse protegida por su propietario.
+
+Según \textcite{kisbye2005claves}, ``en los sistemas de clave pública cada usuario posee dos claves''. Esto significa que una persona puede recibir información cifrada sin compartir previamente una clave secreta, a diferencia de la criptografía simétrica.
+
+En RSA, la clave pública se utiliza para encriptar el mensaje y la clave privada se utiliza para desencriptarlo. Este modelo facilita la comunicación segura cuando las partes no han acordado una clave secreta de forma previa.
+
+% Imagen sugerida: esquema de criptografía asimétrica: clave pública para cifrar y clave privada para descifrar.
+% Archivo sugerido: img/esquema_criptografia_asimetrica.png
+
+\subsection{Algoritmo RSA}
+
+RSA es uno de los algoritmos de criptografía asimétrica más conocidos. Su nombre proviene de sus creadores: Rivest, Shamir y Adleman. El algoritmo se basa en propiedades matemáticas de los números primos y en la dificultad de factorizar números grandes.
+
+Según \textcite{milanov2009rsa}, ``RSA es un criptosistema de clave pública''. Esto significa que el algoritmo permite trabajar con una clave pública para cifrar o verificar y una clave privada para descifrar o firmar.
+
+En esta práctica, RSA se implementó mediante OpenSSL para generar un par de claves, cifrar un archivo con la clave pública y descifrarlo con la clave privada. Este procedimiento permitió observar el flujo básico de la criptografía asimétrica.
+
+\subsection{Fundamento matemático de RSA}
+
+RSA utiliza dos números primos grandes, representados generalmente como $p$ y $q$. A partir de ellos se calcula el módulo $n$, mediante la multiplicación:
+
+\begin{equation}
+    n = p \cdot q
+\end{equation}
+
+También se calcula la función $\phi(n)$, que en el caso básico se obtiene como:
+
+\begin{equation}
+    \phi(n) = (p - 1)(q - 1)
+\end{equation}
+
+Luego se selecciona un exponente público $e$ y se calcula un exponente privado $d$, que funciona como inverso modular de $e$ respecto a $\phi(n)$.
+
+Según \textcite{milanov2009rsa}, ``la seguridad de RSA depende de la dificultad de factorizar números grandes''. Esto significa que, aunque $n$ sea público, obtener $p$ y $q$ a partir de $n$ debe ser computacionalmente difícil cuando se utilizan claves suficientemente grandes.
+
+En el script educativo de Python se emplean valores pequeños para facilitar el cálculo. Sin embargo, en sistemas reales se utilizan claves mucho más grandes para evitar ataques de factorización.
+
+% Imagen sugerida: flujo matemático básico de RSA: p, q -> n y phi -> e y d -> cifrado/descifrado.
+% Archivo sugerido: img/flujo_matematico_rsa.png
+
+\subsection{Clave pública y clave privada}
+
+En RSA, la clave pública contiene los valores necesarios para cifrar un mensaje o verificar una firma. En cambio, la clave privada permite descifrar información o generar firmas digitales.
+
+Según \textcite{sandoval2014criptografia}, ``la criptografía permite proteger información mediante claves''. Esto se relaciona con RSA porque la protección no depende solo del algoritmo, sino también de la correcta generación y manejo de las claves.
+
+Durante la práctica, OpenSSL generó una clave privada en formato \texttt{.pem} y a partir de ella se extrajo la clave pública. La clave pública se utilizó para encriptar el archivo \texttt{mensaje.txt}, mientras que la clave privada permitió recuperar el contenido original.
+
+\subsection{Longitud de clave y poder computacional}
+
+La seguridad de RSA depende directamente del tamaño de la clave. A mayor longitud de clave, mayor dificultad computacional para factorizar el módulo $n$. Sin embargo, también aumenta el costo de procesamiento.
+
+Según \textcite{dasso2017rsa}, ``el poder computacional condiciona la longitud segura de la clave RSA''. Esto significa que las claves deben actualizarse conforme aumenta la capacidad de cómputo disponible para posibles atacantes.
+
+En el laboratorio se utilizó una clave RSA de 2048 bits, que permite realizar una práctica realista con OpenSSL. En el script educativo de Python, en cambio, se usan primos pequeños solo para comprender el algoritmo, no para proteger información real.
+
+\subsection{OpenSSL y gestión de claves RSA}
+
+OpenSSL es una herramienta ampliamente utilizada en Linux para generar claves, gestionar certificados y aplicar operaciones criptográficas. En esta práctica se utilizó para generar una clave privada RSA, extraer la clave pública, cifrar un archivo y descifrarlo posteriormente.
+
+Según \textcite{aciicmez2008rsa}, ``OpenSSL es una implementación ampliamente utilizada de operaciones criptográficas''. Esto evidencia su importancia práctica, aunque también muestra que una implementación debe cuidarse para evitar vulnerabilidades.
+
+El uso de OpenSSL permitió aplicar RSA desde la terminal mediante comandos como \texttt{openssl genpkey}, \texttt{openssl rsa}, \texttt{rsautl -encrypt} y \texttt{rsautl -decrypt}. De esta manera se conectó la teoría del algoritmo con una herramienta real de seguridad.
+
+\subsection{Firmas digitales y certificados}
+
+RSA no solo se utiliza para cifrado, también es importante en firmas digitales, certificados y mecanismos de autenticación. En una firma digital, la clave privada permite firmar un documento y la clave pública permite verificar que la firma corresponde al emisor.
+
+Según \textcite{garcia2021firmas}, ``la firma digital permite garantizar la autoría de un documento''. Esto significa que RSA puede aportar autenticación e integridad, además de confidencialidad cuando se usa para cifrado.
+
+Según \textcite{alvarez1999firma}, ``las entidades de certificación vinculan una identidad con una clave pública''. Esto permite que los certificados digitales funcionen como mecanismos de confianza en comunicaciones seguras, como ocurre en entornos SSL/TLS.
+
+% Imagen sugerida: esquema de firma digital: documento -> firma con clave privada -> verificación con clave pública.
+% Archivo sugerido: img/esquema_firma_digital.png
+
+\subsection{Limitaciones y buenas prácticas de RSA}
+
+Aunque RSA es un algoritmo importante, no se recomienda usarlo para cifrar archivos grandes directamente. En la práctica, se utiliza principalmente para proteger claves o firmar información, mientras que el cifrado de grandes volúmenes de datos suele realizarse con algoritmos simétricos como AES.
+
+Según \textcite{valoyes2025criptoanalisis}, ``AES y RSA son esenciales para la seguridad del internet''. Esto significa que ambos algoritmos suelen complementarse: RSA permite proteger el intercambio de claves y AES permite cifrar datos de manera eficiente.
+
+Además, una implementación insegura puede comprometer el sistema incluso si el algoritmo es sólido. Según \textcite{aciicmez2008rsa}, ``las implementaciones de RSA pueden presentar vulnerabilidades por análisis de caché''. Esto muestra que la seguridad depende tanto del diseño matemático como de la forma en que se implementa el algoritmo.
+
+\section{Desarrollo}
+
+\subsection{Paso 1: Preparación del entorno}
+
+La práctica se desarrolló en Kali Linux utilizando OpenSSL como herramienta principal para generar claves RSA, cifrar y descifrar archivos. Primero, se verificó la versión de OpenSSL instalada en el sistema mediante el siguiente comando:
+
+\begin{verbatim}
+openssl version
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_openssl_version.png}
+    \caption{Verificación de la versión de OpenSSL instalada en Kali Linux.}
+    \label{fig:rsa_openssl_version}
+\end{figure}
+
+\subsection{Paso 2: Generación de claves RSA}
+
+Para iniciar el proceso de encriptación asimétrica, se generó una clave privada RSA de 2048 bits. Esta clave debe mantenerse protegida, ya que permite desencriptar la información cifrada con la clave pública correspondiente.
+
+\begin{verbatim}
+openssl genpkey -algorithm RSA -out clave_privada.pem -pkeyopt rsa_keygen_bits:2048
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_generacion_clave_privada.png}
+    \caption{Generación de la clave privada RSA de 2048 bits mediante OpenSSL.}
+    \label{fig:rsa_generacion_clave_privada}
+\end{figure}
+
+A partir de la clave privada, se generó la clave pública. Esta clave puede compartirse y se utiliza para encriptar la información.
+
+\begin{verbatim}
+openssl rsa -pubout -in clave_privada.pem -out clave_publica.pem
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_generacion_clave_publica.png}
+    \caption{Generación de la clave pública RSA a partir de la clave privada.}
+    \label{fig:rsa_generacion_clave_publica}
+\end{figure}
+
+Después, se verificó el contenido de los archivos generados. Para evitar mostrar todo el contenido de las claves en pantalla, se visualizaron únicamente las primeras líneas.
+
+\begin{verbatim}
+head clave_privada.pem
+head clave_publica.pem
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_verificacion_claves.png}
+    \caption{Verificación de los archivos de clave privada y clave pública generados.}
+    \label{fig:rsa_verificacion_claves}
+\end{figure}
+
+\subsection{Paso 3: Creación del archivo de prueba}
+
+Se creó un archivo de texto llamado \texttt{mensaje.txt} con el contenido indicado en la práctica. Este archivo fue utilizado como mensaje original para el proceso de encriptación.
+
+\begin{verbatim}
+echo "Confidential information for encryption. Linux is recommended for enhanced security" > mensaje.txt
+cat mensaje.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_mensaje_original.png}
+    \caption{Creación y visualización del archivo de texto original.}
+    \label{fig:rsa_mensaje_original}
+\end{figure}
+
+\subsection{Paso 4: Encriptación con la clave pública}
+
+El archivo \texttt{mensaje.txt} fue encriptado utilizando la clave pública RSA. De esta manera, el contenido quedó protegido y solo puede recuperarse mediante la clave privada correspondiente.
+
+\begin{verbatim}
+openssl rsautl -encrypt -inkey clave_publica.pem -pubin -in mensaje.txt -out mensaje_encriptado.bin
+\end{verbatim}
+
+En caso de que la versión de OpenSSL muestre advertencia o no permita utilizar \texttt{rsautl}, puede emplearse el comando moderno \texttt{pkeyutl}:
+
+\begin{verbatim}
+openssl pkeyutl -encrypt -pubin -inkey clave_publica.pem -in mensaje.txt -out mensaje_encriptado.bin
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_cifrado_archivo.png}
+    \caption{Encriptación del archivo mensaje.txt utilizando la clave pública RSA.}
+    \label{fig:rsa_cifrado_archivo}
+\end{figure}
+
+\subsection{Paso 5: Verificación del archivo encriptado}
+
+Luego se verificó que el archivo encriptado fue creado correctamente. Al intentar visualizarlo directamente, el contenido no se presentó como texto legible, lo que evidencia que el archivo fue transformado mediante RSA.
+
+\begin{verbatim}
+ls -l mensaje_encriptado.bin
+cat mensaje_encriptado.bin
+\end{verbatim}
+
+También se puede visualizar el contenido en formato hexadecimal mediante:
+
+\begin{verbatim}
+hexdump -C mensaje_encriptado.bin
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_archivo_encriptado.png}
+    \caption{Verificación del archivo encriptado generado mediante RSA.}
+    \label{fig:rsa_archivo_encriptado}
+\end{figure}
+
+\subsection{Paso 6: Desencriptación con la clave privada}
+
+Para recuperar el mensaje original, se utilizó la clave privada RSA. Esta clave permitió desencriptar el archivo \texttt{mensaje\_encriptado.bin} y generar el archivo \texttt{mensaje\_desencriptado.txt}.
+
+\begin{verbatim}
+openssl rsautl -decrypt -inkey clave_privada.pem -in mensaje_encriptado.bin -out mensaje_desencriptado.txt
+cat mensaje_desencriptado.txt
+\end{verbatim}
+
+Si se utilizó \texttt{pkeyutl} para encriptar, se debe utilizar también \texttt{pkeyutl} para desencriptar:
+
+\begin{verbatim}
+openssl pkeyutl -decrypt -inkey clave_privada.pem -in mensaje_encriptado.bin -out mensaje_desencriptado.txt
+cat mensaje_desencriptado.txt
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_desencriptado_archivo.png}
+    \caption{Desencriptación del archivo mediante la clave privada RSA.}
+    \label{fig:rsa_desencriptado_archivo}
+\end{figure}
+
+\subsection{Paso 7: Verificación de integridad}
+
+Finalmente, se comparó el archivo original con el archivo desencriptado mediante el comando \texttt{diff}. Si el comando no muestra diferencias, significa que ambos archivos tienen el mismo contenido.
+
+\begin{verbatim}
+diff mensaje.txt mensaje_desencriptado.txt && echo "Los archivos coinciden"
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_diff_verificacion.png}
+    \caption{Verificación de coincidencia entre el archivo original y el archivo desencriptado.}
+    \label{fig:rsa_diff_verificacion}
+\end{figure}
+
+La comparación permitió comprobar que el proceso de encriptación y desencriptación fue exitoso, ya que el contenido recuperado coincidió con el archivo original.
+
+\subsection{Actividad complementaria: RSA básico en Python}
+
+Como actividad complementaria, se analizó una implementación básica del algoritmo RSA en Python. Este script no utiliza librerías criptográficas externas y emplea números primos pequeños únicamente con fines educativos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_python_codigo.png}
+    \caption{Implementación básica del algoritmo RSA en Python.}
+    \label{fig:rsa_python_codigo}
+\end{figure}
+
+Al ejecutar el programa, se calcularon los valores principales del algoritmo: $p$, $q$, $n$, $\phi(n)$, $e$ y $d$. Luego, se cifró un mensaje numérico y posteriormente se descifró para comprobar que el resultado coincidía con el mensaje original.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/rsa_python_ejecucion.png}
+    \caption{Ejecución del algoritmo RSA básico en Python.}
+    \label{fig:rsa_python_ejecucion}
+\end{figure}
+
+El resultado permitió comprender el funcionamiento matemático básico de RSA. Sin embargo, los valores utilizados en el script son demasiado pequeños para proteger información real, por lo que su uso se limita únicamente a fines demostrativos.
+
+\section{Preguntas de Análisis}
+
+\begin{itemize}
+    \item \textbf{¿Qué rol cumple \texttt{e} y \texttt{d} en el cifrado y descifrado?} \\
+    En RSA, \texttt{e} representa el exponente público y se utiliza durante el proceso de cifrado. Este valor forma parte de la clave pública junto con el módulo \texttt{n}. Por otro lado, \texttt{d} representa el exponente privado y se utiliza para descifrar el mensaje. Este valor debe mantenerse secreto, ya que permite recuperar el mensaje original.
+
+    En el script de Python, el mensaje se cifra con la operación:
+
+\begin{verbatim}
+cifrado = pow(mensaje, e, n)
+\end{verbatim}
+
+    y se descifra con:
+
+\begin{verbatim}
+descifrado = pow(cifrado, d, n)
+\end{verbatim}
+
+    Esto demuestra que el cifrado y el descifrado dependen de exponentes diferentes, pero relacionados matemáticamente.
+
+    \item \textbf{¿Por qué se usa el módulo \texttt{n}?} \\
+    El módulo \texttt{n} se obtiene multiplicando dos números primos, es decir, \texttt{n = p * q}. Este valor forma parte tanto de la clave pública como de la clave privada. Su función es limitar los resultados de las operaciones matemáticas dentro de un rango determinado.
+
+    Además, la seguridad de RSA se relaciona con la dificultad de factorizar \texttt{n} cuando este se genera a partir de números primos muy grandes. Según \textcite{milanov2009rsa}, ``la seguridad de RSA depende de la dificultad de factorizar números grandes''. Esto significa que, aunque \texttt{n} sea conocido, obtener \texttt{p} y \texttt{q} debe ser computacionalmente difícil.
+
+    \item \textbf{¿Qué implicaciones tendría usar claves más grandes en este script?} \\
+    Usar claves más grandes aumentaría la seguridad del algoritmo, porque sería más difícil factorizar el módulo \texttt{n}. Sin embargo, también aumentaría el tiempo de cálculo y el consumo de recursos computacionales.
+
+    Según \textcite{dasso2017rsa}, ``el poder computacional condiciona la longitud segura de la clave RSA''. Esto quiere decir que las claves deben ser suficientemente grandes para resistir ataques actuales, pero también deben ser manejables para el sistema que las utiliza.
+
+    En el script educativo se usan valores pequeños como \texttt{p = 17} y \texttt{q = 23} para facilitar la comprensión. En un sistema real, esos valores serían completamente inseguros.
+
+    \item \textbf{¿Cuáles son las principales aplicaciones de RSA?} \\
+    RSA se utiliza principalmente en mecanismos de seguridad basados en clave pública. Entre sus aplicaciones más importantes se encuentran:
+
+    \begin{itemize}
+        \item Cifrado de información pequeña o intercambio seguro de claves.
+        \item Firmas digitales.
+        \item Certificados digitales.
+        \item Autenticación de usuarios o servidores.
+        \item Protocolos de comunicación segura como SSL/TLS.
+    \end{itemize}
+
+    Según \textcite{garcia2021firmas}, ``la firma digital permite garantizar la autoría de un documento''. Esto muestra que RSA no solo se relaciona con cifrado, sino también con autenticación, integridad y verificación de identidad.
+
+    Además, según \textcite{alvarez1999firma}, ``las entidades de certificación vinculan una identidad con una clave pública''. Esto permite que RSA sea utilizado en certificados digitales para establecer confianza en comunicaciones seguras.
+\end{itemize}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender el funcionamiento básico de la criptografía asimétrica, donde se utiliza una clave pública para encriptar y una clave privada para desencriptar la información.
+
+    \item La generación de claves RSA mediante OpenSSL permitió observar el proceso práctico de creación de una clave privada de 2048 bits y la extracción de su clave pública correspondiente.
+
+    \item El cifrado del archivo \texttt{mensaje.txt} con la clave pública permitió proteger su contenido, ya que el archivo encriptado no pudo interpretarse directamente como texto legible.
+
+    \item El descifrado con la clave privada permitió recuperar el mensaje original, demostrando que ambas claves están relacionadas matemáticamente y cumplen funciones diferentes dentro del algoritmo RSA.
+
+    \item La verificación mediante el comando \texttt{diff} confirmó que el archivo desencriptado coincidió con el archivo original, por lo que el proceso de encriptación y desencriptación fue correcto.
+
+    \item La implementación básica de RSA en Python permitió analizar el papel de los números primos, el módulo \texttt{n}, la función $\phi(n)$, el exponente público \texttt{e} y el exponente privado \texttt{d}.
+
+    \item El uso de valores pequeños en el script de Python facilitó la comprensión matemática del algoritmo, pero también evidenció que RSA requiere claves grandes para ser seguro en aplicaciones reales.
+
+    \item RSA tiene aplicaciones importantes en cifrado, firmas digitales, certificados y autenticación; sin embargo, su seguridad depende de una correcta generación de claves, tamaños adecuados y buenas prácticas de implementación.
+\end{itemize}
+
+\section{Bibliografía}
+\printbibliography
+
+
+\end{document}
