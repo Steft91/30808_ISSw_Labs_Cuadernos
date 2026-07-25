@@ -1,0 +1,567 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{castanoSeguridadLinux}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f2965430d30fc388c77e03a3ff50b7b1}{%
+           family={Castaño},
+           familyi={C\bibinitperiod},
+           given={L.\bibnamedelimi D.\bibnamedelimi B.},
+           giveni={L\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{fullhash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{fullhashraw}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{bibnamehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authorbibnamehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authornamehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authorfullhash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authorfullhashraw}{f2965430d30fc388c77e03a3ff50b7b1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Implementación protocolos de seguridad GNU/Linux mediante Endian}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/77412
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/77412
+      \endverb
+    \endentry
+    \entry{castillaSeguridadLinux}{misc}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=9b2b364c870c4c7b0c1438f715444b39}{%
+           family={Castilla\bibnamedelima Landinez},
+           familyi={C\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={E.\bibnamedelimi A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ddc6f42c4b7fc28a7d78765b518bc804}{%
+           family={Barrios\bibnamedelima Portilla},
+           familyi={B\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Y.\bibnamedelimi P.},
+           giveni={Y\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c754113fabc294f6187177a5e98225f}{%
+           family={Rojas\bibnamedelima Uribe},
+           familyi={R\bibinitperiod\bibinitdelim U\bibinitperiod},
+           given={H.\bibnamedelimi C.},
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e9038aeecd45ee0875840e8f60bfaf9}{%
+           family={Pineda\bibnamedelima Torres},
+           familyi={P\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={V.\bibnamedelimi A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a9db8064ea50e0cd127619f782c6a97}{%
+           family={Lázaro\bibnamedelima Sepulveda},
+           familyi={L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={R.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8418e74aec27cec7c1043d5b92627da3}
+      \strng{fullhash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{fullhashraw}{f82da81d4100e501d7249631ab534bc5}
+      \strng{bibnamehash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{authorbibnamehash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{authornamehash}{8418e74aec27cec7c1043d5b92627da3}
+      \strng{authorfullhash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{authorfullhashraw}{f82da81d4100e501d7249631ab534bc5}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Implementando seguridad en GNU/Linux}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/77044
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/77044
+      \endverb
+    \endentry
+    \entry{mayer2006selinux}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=488c1328227a79876aed524df2b63a58}{%
+           family={Mayer},
+           familyi={M\bibinitperiod},
+           given={Frank},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d02bb6ff25883672ea8de9faaf33e7a6}{%
+           family={Caplan},
+           familyi={C\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=583c40ac802a4a8f17024cdbd7c2fa29}{%
+           family={MacMillan},
+           familyi={M\bibinitperiod},
+           given={Karl},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Education}%
+      }
+      \strng{namehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{fullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{fullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{bibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorbibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authornamehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{authorfullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorfullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SELinux} by Example: Using Security Enhanced Linux}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+    \endentry
+    \entry{pons2016linux}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=972ad55f207571e328538bc68e633653}{%
+           family={Pons},
+           familyi={P\bibinitperiod},
+           given={Nicolás},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Ediciones ENI}%
+      }
+      \strng{namehash}{972ad55f207571e328538bc68e633653}
+      \strng{fullhash}{972ad55f207571e328538bc68e633653}
+      \strng{fullhashraw}{972ad55f207571e328538bc68e633653}
+      \strng{bibnamehash}{972ad55f207571e328538bc68e633653}
+      \strng{authorbibnamehash}{972ad55f207571e328538bc68e633653}
+      \strng{authornamehash}{972ad55f207571e328538bc68e633653}
+      \strng{authorfullhash}{972ad55f207571e328538bc68e633653}
+      \strng{authorfullhashraw}{972ad55f207571e328538bc68e633653}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Linux: principios básicos de uso del sistema}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=U9e6CLWQEaoC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=U9e6CLWQEaoC
+      \endverb
+    \endentry
+    \entry{sanchez2007control}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=233baca8aad47ee7f3187f07cf177fbf}{%
+           family={Sánchez},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4761f3ef42f804b797e76a2f0b5c3168}{%
+           family={Jiménez},
+           familyi={J\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6cdf5cffc2fd7a6b17c9c0d9e57355e1}{%
+           family={Gutiérrez},
+           familyi={G\bibinitperiod},
+           given={F.\bibnamedelimi L.},
+           giveni={F\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1930af1400c743b977c4655950fcb890}
+      \strng{fullhash}{1ea083e0456459a01f19389647c8e533}
+      \strng{fullhashraw}{1ea083e0456459a01f19389647c8e533}
+      \strng{bibnamehash}{1ea083e0456459a01f19389647c8e533}
+      \strng{authorbibnamehash}{1ea083e0456459a01f19389647c8e533}
+      \strng{authornamehash}{1930af1400c743b977c4655950fcb890}
+      \strng{authorfullhash}{1ea083e0456459a01f19389647c8e533}
+      \strng{authorfullhashraw}{1ea083e0456459a01f19389647c8e533}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Taller en Sistemas Hipermedia Colaborativos y Adaptativos}
+      \field{title}{Estudio del control de acceso en sistemas colaborativos}
+      \field{year}{2007}
+      \field{pages}{55\bibrangedash 62}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://www.sistedes.es/files/actas-talleres-JISBD/Vol-1/No-1/SHCA07.pdf#page=61
+      \endverb
+      \verb{url}
+      \verb https://www.sistedes.es/files/actas-talleres-JISBD/Vol-1/No-1/SHCA07.pdf#page=61
+      \endverb
+    \endentry
+    \entry{sandhu1998dacroles}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8b394aa6b9c019f6acb8ef107c588d70}{%
+           family={Sandhu},
+           familyi={S\bibinitperiod},
+           given={Ravi},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a9e365a71a065c567cf0e1b86596c4c6}{%
+           family={Munawer},
+           familyi={M\bibinitperiod},
+           given={Qamar},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{fullhash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{fullhashraw}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{bibnamehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authorbibnamehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authornamehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authorfullhash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authorfullhashraw}{d4d3555b235aa89d56385f375d7ffa14}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the Third ACM Workshop on Role-Based Access Control}
+      \field{title}{How to Do Discretionary Access Control Using Roles}
+      \field{year}{1998}
+      \field{pages}{47\bibrangedash 54}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1145/286884.286893
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/10.1145/286884.286893
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/10.1145/286884.286893
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{castanoSeguridadLinux}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f2965430d30fc388c77e03a3ff50b7b1}{%
+           family={Castaño},
+           familyi={C\bibinitperiod},
+           given={L.\bibnamedelimi D.\bibnamedelimi B.},
+           giveni={L\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{fullhash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{fullhashraw}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{bibnamehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authorbibnamehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authornamehash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authorfullhash}{f2965430d30fc388c77e03a3ff50b7b1}
+      \strng{authorfullhashraw}{f2965430d30fc388c77e03a3ff50b7b1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Implementación protocolos de seguridad GNU/Linux mediante Endian}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/77412
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/77412
+      \endverb
+    \endentry
+    \entry{castillaSeguridadLinux}{misc}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=9b2b364c870c4c7b0c1438f715444b39}{%
+           family={Castilla\bibnamedelima Landinez},
+           familyi={C\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={E.\bibnamedelimi A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ddc6f42c4b7fc28a7d78765b518bc804}{%
+           family={Barrios\bibnamedelima Portilla},
+           familyi={B\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Y.\bibnamedelimi P.},
+           giveni={Y\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c754113fabc294f6187177a5e98225f}{%
+           family={Rojas\bibnamedelima Uribe},
+           familyi={R\bibinitperiod\bibinitdelim U\bibinitperiod},
+           given={H.\bibnamedelimi C.},
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e9038aeecd45ee0875840e8f60bfaf9}{%
+           family={Pineda\bibnamedelima Torres},
+           familyi={P\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={V.\bibnamedelimi A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a9db8064ea50e0cd127619f782c6a97}{%
+           family={Lázaro\bibnamedelima Sepulveda},
+           familyi={L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={R.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8418e74aec27cec7c1043d5b92627da3}
+      \strng{fullhash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{fullhashraw}{f82da81d4100e501d7249631ab534bc5}
+      \strng{bibnamehash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{authorbibnamehash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{authornamehash}{8418e74aec27cec7c1043d5b92627da3}
+      \strng{authorfullhash}{f82da81d4100e501d7249631ab534bc5}
+      \strng{authorfullhashraw}{f82da81d4100e501d7249631ab534bc5}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Implementando seguridad en GNU/Linux}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/77044
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/77044
+      \endverb
+    \endentry
+    \entry{mayer2006selinux}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=488c1328227a79876aed524df2b63a58}{%
+           family={Mayer},
+           familyi={M\bibinitperiod},
+           given={Frank},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d02bb6ff25883672ea8de9faaf33e7a6}{%
+           family={Caplan},
+           familyi={C\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=583c40ac802a4a8f17024cdbd7c2fa29}{%
+           family={MacMillan},
+           familyi={M\bibinitperiod},
+           given={Karl},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Education}%
+      }
+      \strng{namehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{fullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{fullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{bibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorbibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authornamehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{authorfullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorfullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SELinux} by Example: Using Security Enhanced Linux}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+    \endentry
+    \entry{pons2016linux}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=972ad55f207571e328538bc68e633653}{%
+           family={Pons},
+           familyi={P\bibinitperiod},
+           given={Nicolás},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Ediciones ENI}%
+      }
+      \strng{namehash}{972ad55f207571e328538bc68e633653}
+      \strng{fullhash}{972ad55f207571e328538bc68e633653}
+      \strng{fullhashraw}{972ad55f207571e328538bc68e633653}
+      \strng{bibnamehash}{972ad55f207571e328538bc68e633653}
+      \strng{authorbibnamehash}{972ad55f207571e328538bc68e633653}
+      \strng{authornamehash}{972ad55f207571e328538bc68e633653}
+      \strng{authorfullhash}{972ad55f207571e328538bc68e633653}
+      \strng{authorfullhashraw}{972ad55f207571e328538bc68e633653}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Linux: principios básicos de uso del sistema}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=U9e6CLWQEaoC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=U9e6CLWQEaoC
+      \endverb
+    \endentry
+    \entry{sanchez2007control}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=233baca8aad47ee7f3187f07cf177fbf}{%
+           family={Sánchez},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4761f3ef42f804b797e76a2f0b5c3168}{%
+           family={Jiménez},
+           familyi={J\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6cdf5cffc2fd7a6b17c9c0d9e57355e1}{%
+           family={Gutiérrez},
+           familyi={G\bibinitperiod},
+           given={F.\bibnamedelimi L.},
+           giveni={F\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1930af1400c743b977c4655950fcb890}
+      \strng{fullhash}{1ea083e0456459a01f19389647c8e533}
+      \strng{fullhashraw}{1ea083e0456459a01f19389647c8e533}
+      \strng{bibnamehash}{1ea083e0456459a01f19389647c8e533}
+      \strng{authorbibnamehash}{1ea083e0456459a01f19389647c8e533}
+      \strng{authornamehash}{1930af1400c743b977c4655950fcb890}
+      \strng{authorfullhash}{1ea083e0456459a01f19389647c8e533}
+      \strng{authorfullhashraw}{1ea083e0456459a01f19389647c8e533}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Taller en Sistemas Hipermedia Colaborativos y Adaptativos}
+      \field{title}{Estudio del control de acceso en sistemas colaborativos}
+      \field{year}{2007}
+      \field{pages}{55\bibrangedash 62}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://www.sistedes.es/files/actas-talleres-JISBD/Vol-1/No-1/SHCA07.pdf#page=61
+      \endverb
+      \verb{url}
+      \verb https://www.sistedes.es/files/actas-talleres-JISBD/Vol-1/No-1/SHCA07.pdf#page=61
+      \endverb
+    \endentry
+    \entry{sandhu1998dacroles}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8b394aa6b9c019f6acb8ef107c588d70}{%
+           family={Sandhu},
+           familyi={S\bibinitperiod},
+           given={Ravi},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a9e365a71a065c567cf0e1b86596c4c6}{%
+           family={Munawer},
+           familyi={M\bibinitperiod},
+           given={Qamar},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{fullhash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{fullhashraw}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{bibnamehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authorbibnamehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authornamehash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authorfullhash}{d4d3555b235aa89d56385f375d7ffa14}
+      \strng{authorfullhashraw}{d4d3555b235aa89d56385f375d7ffa14}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the Third ACM Workshop on Role-Based Access Control}
+      \field{title}{How to Do Discretionary Access Control Using Roles}
+      \field{year}{1998}
+      \field{pages}{47\bibrangedash 54}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1145/286884.286893
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/10.1145/286884.286893
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/10.1145/286884.286893
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

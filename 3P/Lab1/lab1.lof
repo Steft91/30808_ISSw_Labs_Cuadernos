@@ -1,0 +1,13 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Elementos principales de la gestión de usuarios en Linux.}}{1}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Estructura de permisos básicos en el modelo DAC de Linux.}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Funcionamiento general de las listas de control de acceso en Linux.}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Funcionamiento general de SELinux como modelo de control obligatorio.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Comparación visual entre los modelos DAC, MAC y RBAC.}}{4}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Creación del usuario user1 y verificación de grupos en Metasploitable 2.}}{4}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Creación del usuario user2 mediante la interfaz gráfica de Ubuntu Desktop.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Creación del usuario user3 y verificación de grupos en Kali Linux.}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Configuración de permisos y propietario del directorio /data.}}{5}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Intento de acceso al directorio /data con un usuario sin permisos autorizados.}}{5}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Intento fallido de instalación de selinux-utils en Metasploitable 2.}}{5}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Intento fallido de instalación de auditd en Metasploitable 2.}}{6}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Intento fallido de instalación y verificación de herramientas ACL en Metasploitable 2.}}{6}{figure.13}%

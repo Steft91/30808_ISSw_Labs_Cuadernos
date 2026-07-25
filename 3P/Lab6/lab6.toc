@@ -1,0 +1,32 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {section}{\numberline {II}Objetivos}{1}{section.2}%
+\contentsline {subsection}{\numberline {\mbox {II-A}}Objetivo General}{1}{subsection.2.1}%
+\contentsline {subsection}{\numberline {\mbox {II-B}}Objetivos Específicos}{1}{subsection.2.2}%
+\contentsline {section}{\numberline {III}Topología de Prueba}{1}{section.3}%
+\contentsline {section}{\numberline {IV}Marco Teórico}{1}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Seguridad en aplicaciones web}{1}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}OWASP y aplicaciones vulnerables}{2}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}OWASP ZAP}{2}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}SQL Injection}{2}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Cross-Site Scripting}{3}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Inyección de JavaScript y robo de cookies}{3}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Proxy local y análisis de tráfico web}{3}{subsection.4.7}%
+\contentsline {subsection}{\numberline {\mbox {IV-H}}Reporte de hallazgos}{4}{subsection.4.8}%
+\contentsline {section}{\numberline {V}Desarrollo}{4}{section.5}%
+\contentsline {subsection}{\numberline {\mbox {V-A}}Configuración del entorno de prueba}{4}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}1}Verificación de direcciones IP}{4}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}2}Comprobación de conectividad}{5}{subsubsection.5.1.2}%
+\contentsline {subsection}{\numberline {\mbox {V-B}}Ejecución de la aplicación vulnerable}{5}{subsection.5.2}%
+\contentsline {subsection}{\numberline {\mbox {V-C}}Configuración de OWASP ZAP en Kali Linux}{5}{subsection.5.3}%
+\contentsline {subsubsection}{\numberline {\mbox {V-C}1}Configuración del navegador como proxy}{5}{subsubsection.5.3.1}%
+\contentsline {subsection}{\numberline {\mbox {V-D}}Exploración de la aplicación con OWASP ZAP}{6}{subsection.5.4}%
+\contentsline {subsection}{\numberline {\mbox {V-E}}Detección y análisis de vulnerabilidades}{6}{subsection.5.5}%
+\contentsline {subsubsection}{\numberline {\mbox {V-E}1}Prueba de SQL Injection}{6}{subsubsection.5.5.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-E}2}Prueba de Cross-Site Scripting}{6}{subsubsection.5.5.2}%
+\contentsline {subsubsection}{\numberline {\mbox {V-E}3}Análisis conceptual de robo de cookies}{7}{subsubsection.5.5.3}%
+\contentsline {subsection}{\numberline {\mbox {V-F}}Generación del reporte de hallazgos}{7}{subsection.5.6}%
+\contentsline {section}{\numberline {VI}Análisis de resultados}{7}{section.6}%
+\contentsline {section}{\numberline {VII}Actividad para investigación en casa}{7}{section.7}%
+\contentsline {subsection}{\numberline {\mbox {VII-A}}Comparación de herramientas de análisis de seguridad web}{7}{subsection.7.1}%
+\contentsline {section}{\numberline {VIII}Conclusiones}{8}{section.8}%
+\contentsline {section}{\numberline {IX}Recomendaciones}{8}{section.9}%

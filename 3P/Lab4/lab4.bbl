@@ -1,0 +1,531 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{caswell2003snort}{book}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=99dbcaca5a2585df5b9cd64e56b4a885}{%
+           family={Caswell},
+           familyi={C\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28be08fb7a6c656eb3cd77298799411c}{%
+           family={Foster},
+           familyi={F\bibinitperiod},
+           given={James\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1550352598fdb9298d0b727fb942e611}{%
+           family={Russell},
+           familyi={R\bibinitperiod},
+           given={Ryan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a385131acd64014546a6c3df38d2d2f}{%
+           family={Beale},
+           familyi={B\bibinitperiod},
+           given={Jay},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=921ecbd573b748fcd8e34be6c5f5f149}{%
+           family={Posluns},
+           familyi={P\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Syngress Publishing}%
+      }
+      \strng{namehash}{233be33c6519ac5478f364b3e032855a}
+      \strng{fullhash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{fullhashraw}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{bibnamehash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{authorbibnamehash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{authornamehash}{233be33c6519ac5478f364b3e032855a}
+      \strng{authorfullhash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{authorfullhashraw}{5d9361b4f7673040528ab9aaf1a72a30}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Snort 2.0 Intrusion Detection}
+      \field{year}{2003}
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.5555/861976
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.5555/861976
+      \endverb
+    \endentry
+    \entry{gonzalez2016idsips}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e16a4ca4e7c3d5cf8f15bd43cf2592db}{%
+           family={González\bibnamedelima Castro},
+           familyi={G\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{fullhash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{fullhashraw}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{bibnamehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authorbibnamehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authornamehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authorfullhash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authorfullhashraw}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Análisis comparativo de desempeño en sistemas {IDS/IPS} de código abierto}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb http://repobiblio.cuc.uqroo.mx/handle/20.500.12249/1185
+      \endverb
+      \verb{url}
+      \verb http://repobiblio.cuc.uqroo.mx/handle/20.500.12249/1185
+      \endverb
+    \endentry
+    \entry{lamping2004wireshark}{manual}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=7186855f724543ed11f5b34ebc7f3a7a}{%
+           family={Lamping},
+           familyi={L\bibinitperiod},
+           given={Ulf},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a899952d18b1df1fde23e583d6dc7f78}{%
+           family={Warnicke},
+           familyi={W\bibinitperiod},
+           given={Ed},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{fullhash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{fullhashraw}{06b8a517684038bafd86f1f98a164c00}
+      \strng{bibnamehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authorbibnamehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authornamehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authorfullhash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authorfullhashraw}{06b8a517684038bafd86f1f98a164c00}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Wireshark User's Guide}
+      \field{year}{2004}
+      \verb{urlraw}
+      \verb http://cet4663c.pbworks.com/w/file/fetch/62450910/4663_Wireshark_manual.pdf
+      \endverb
+      \verb{url}
+      \verb http://cet4663c.pbworks.com/w/file/fetch/62450910/4663_Wireshark_manual.pdf
+      \endverb
+    \endentry
+    \entry{raj2020metasploit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f7cc948a9970d35f1825e313d1f913e0}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={Sudhanshu},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c8ab0e82d5f4a29ece6080e72c03bbb}{%
+           family={Walia},
+           familyi={W\bibinitperiod},
+           given={Navpreet\bibnamedelima Kaur},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{bibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorbibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authornamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2020 International Conference on Computational Performance Evaluation}
+      \field{title}{A Study on {Metasploit} Framework: A Pen-Testing Tool}
+      \field{year}{2020}
+      \field{pages}{296\bibrangedash 302}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/ComPE49325.2020.9200028
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+    \endentry
+    \entry{sosaRoaSeguridad}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2ca44b738e02faf8c463974cd9ae2562}{%
+           family={Sosa},
+           familyi={S\bibinitperiod},
+           given={G.\bibnamedelimi I.\bibnamedelimi C.},
+           giveni={G\bibinitperiod\bibinitdelim I\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6345f318b56b0ecea83b5250c2982155}{%
+           family={Roa},
+           familyi={R\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{fullhash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{fullhashraw}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{bibnamehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authorbibnamehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authornamehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authorfullhash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authorfullhashraw}{030d3f7e313206447fb6779d8d48f48c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Carrera de Ingeniería en Tecnologías de la Información}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repositorio.puce.edu.ec/bitstreams/7d9f6ba7-322f-417c-bd4d-0efc146b37e9/download
+      \endverb
+      \verb{url}
+      \verb https://repositorio.puce.edu.ec/bitstreams/7d9f6ba7-322f-417c-bd4d-0efc146b37e9/download
+      \endverb
+    \endentry
+    \entry{uvidia2017trafico}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1f1ac100a4fad26c2f7e42fb84bfa0ac}{%
+           family={Uvidia\bibnamedelima Armijo},
+           familyi={U\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={L.\bibnamedelimi A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{fullhash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{fullhashraw}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{bibnamehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authorbibnamehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authornamehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authorfullhash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authorfullhashraw}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Evaluación de herramientas de generación de tráfico malicioso aplicadas a una red {IP} virtualizada}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://riunet.upv.es/server/api/core/bitstreams/851fd358-2466-413c-99b3-d2feded75977/content
+      \endverb
+      \verb{url}
+      \verb https://riunet.upv.es/server/api/core/bitstreams/851fd358-2466-413c-99b3-d2feded75977/content
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{caswell2003snort}{book}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=99dbcaca5a2585df5b9cd64e56b4a885}{%
+           family={Caswell},
+           familyi={C\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28be08fb7a6c656eb3cd77298799411c}{%
+           family={Foster},
+           familyi={F\bibinitperiod},
+           given={James\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1550352598fdb9298d0b727fb942e611}{%
+           family={Russell},
+           familyi={R\bibinitperiod},
+           given={Ryan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a385131acd64014546a6c3df38d2d2f}{%
+           family={Beale},
+           familyi={B\bibinitperiod},
+           given={Jay},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=921ecbd573b748fcd8e34be6c5f5f149}{%
+           family={Posluns},
+           familyi={P\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Syngress Publishing}%
+      }
+      \strng{namehash}{233be33c6519ac5478f364b3e032855a}
+      \strng{fullhash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{fullhashraw}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{bibnamehash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{authorbibnamehash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{authornamehash}{233be33c6519ac5478f364b3e032855a}
+      \strng{authorfullhash}{5d9361b4f7673040528ab9aaf1a72a30}
+      \strng{authorfullhashraw}{5d9361b4f7673040528ab9aaf1a72a30}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Snort 2.0 Intrusion Detection}
+      \field{year}{2003}
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.5555/861976
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.5555/861976
+      \endverb
+    \endentry
+    \entry{gonzalez2016idsips}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e16a4ca4e7c3d5cf8f15bd43cf2592db}{%
+           family={González\bibnamedelima Castro},
+           familyi={G\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{fullhash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{fullhashraw}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{bibnamehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authorbibnamehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authornamehash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authorfullhash}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \strng{authorfullhashraw}{e16a4ca4e7c3d5cf8f15bd43cf2592db}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Análisis comparativo de desempeño en sistemas {IDS/IPS} de código abierto}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb http://repobiblio.cuc.uqroo.mx/handle/20.500.12249/1185
+      \endverb
+      \verb{url}
+      \verb http://repobiblio.cuc.uqroo.mx/handle/20.500.12249/1185
+      \endverb
+    \endentry
+    \entry{lamping2004wireshark}{manual}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=7186855f724543ed11f5b34ebc7f3a7a}{%
+           family={Lamping},
+           familyi={L\bibinitperiod},
+           given={Ulf},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a899952d18b1df1fde23e583d6dc7f78}{%
+           family={Warnicke},
+           familyi={W\bibinitperiod},
+           given={Ed},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{fullhash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{fullhashraw}{06b8a517684038bafd86f1f98a164c00}
+      \strng{bibnamehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authorbibnamehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authornamehash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authorfullhash}{06b8a517684038bafd86f1f98a164c00}
+      \strng{authorfullhashraw}{06b8a517684038bafd86f1f98a164c00}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Wireshark User's Guide}
+      \field{year}{2004}
+      \verb{urlraw}
+      \verb http://cet4663c.pbworks.com/w/file/fetch/62450910/4663_Wireshark_manual.pdf
+      \endverb
+      \verb{url}
+      \verb http://cet4663c.pbworks.com/w/file/fetch/62450910/4663_Wireshark_manual.pdf
+      \endverb
+    \endentry
+    \entry{raj2020metasploit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f7cc948a9970d35f1825e313d1f913e0}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={Sudhanshu},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c8ab0e82d5f4a29ece6080e72c03bbb}{%
+           family={Walia},
+           familyi={W\bibinitperiod},
+           given={Navpreet\bibnamedelima Kaur},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{bibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorbibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authornamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2020 International Conference on Computational Performance Evaluation}
+      \field{title}{A Study on {Metasploit} Framework: A Pen-Testing Tool}
+      \field{year}{2020}
+      \field{pages}{296\bibrangedash 302}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/ComPE49325.2020.9200028
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+    \endentry
+    \entry{sosaRoaSeguridad}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2ca44b738e02faf8c463974cd9ae2562}{%
+           family={Sosa},
+           familyi={S\bibinitperiod},
+           given={G.\bibnamedelimi I.\bibnamedelimi C.},
+           giveni={G\bibinitperiod\bibinitdelim I\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6345f318b56b0ecea83b5250c2982155}{%
+           family={Roa},
+           familyi={R\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{fullhash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{fullhashraw}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{bibnamehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authorbibnamehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authornamehash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authorfullhash}{030d3f7e313206447fb6779d8d48f48c}
+      \strng{authorfullhashraw}{030d3f7e313206447fb6779d8d48f48c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Carrera de Ingeniería en Tecnologías de la Información}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repositorio.puce.edu.ec/bitstreams/7d9f6ba7-322f-417c-bd4d-0efc146b37e9/download
+      \endverb
+      \verb{url}
+      \verb https://repositorio.puce.edu.ec/bitstreams/7d9f6ba7-322f-417c-bd4d-0efc146b37e9/download
+      \endverb
+    \endentry
+    \entry{uvidia2017trafico}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1f1ac100a4fad26c2f7e42fb84bfa0ac}{%
+           family={Uvidia\bibnamedelima Armijo},
+           familyi={U\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={L.\bibnamedelimi A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{fullhash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{fullhashraw}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{bibnamehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authorbibnamehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authornamehash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authorfullhash}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \strng{authorfullhashraw}{1f1ac100a4fad26c2f7e42fb84bfa0ac}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Evaluación de herramientas de generación de tráfico malicioso aplicadas a una red {IP} virtualizada}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://riunet.upv.es/server/api/core/bitstreams/851fd358-2466-413c-99b3-d2feded75977/content
+      \endverb
+      \verb{url}
+      \verb https://riunet.upv.es/server/api/core/bitstreams/851fd358-2466-413c-99b3-d2feded75977/content
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

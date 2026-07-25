@@ -1,0 +1,567 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{boettner2022proxy}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f76cf86900df1ea42e56ef65ed96af1e}{%
+           family={Boettner},
+           familyi={B\bibinitperiod},
+           given={F.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad Nacional de La Plata}%
+      }
+      \strng{namehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{fullhash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{fullhashraw}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{bibnamehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authorbibnamehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authornamehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authorfullhash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authorfullhashraw}{f76cf86900df1ea42e56ef65ed96af1e}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Mejoras en la seguridad web del usuario mediante el uso de un proxy local}
+      \field{type}{phdthesis}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://sedici.unlp.edu.ar/handle/10915/147622
+      \endverb
+      \verb{url}
+      \verb https://sedici.unlp.edu.ar/handle/10915/147622
+      \endverb
+    \endentry
+    \entry{juliadi2025webpentest}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=ef0a0e144cb40d5788ed316edc2e212b}{%
+           family={Juliadi},
+           familyi={J\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c46653af6ca80bb1b4030faf9be88dba}{%
+           family={Sukarno},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c80b39b2de07ba4a3bef1e9522508c4}{%
+           family={Wardana},
+           familyi={W\bibinitperiod},
+           given={A.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{30610d99200bc934e1958b71c370ddc6}
+      \strng{fullhash}{654134010967d84d49bc6d66df07269e}
+      \strng{fullhashraw}{654134010967d84d49bc6d66df07269e}
+      \strng{bibnamehash}{654134010967d84d49bc6d66df07269e}
+      \strng{authorbibnamehash}{654134010967d84d49bc6d66df07269e}
+      \strng{authornamehash}{30610d99200bc934e1958b71c370ddc6}
+      \strng{authorfullhash}{654134010967d84d49bc6d66df07269e}
+      \strng{authorfullhashraw}{654134010967d84d49bc6d66df07269e}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2025 International Conference on Advancement in Data Science, E-learning and Information System}
+      \field{title}{Web Penetration Testing Using Collaborative Multi-Agents and Integrated Reporting}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 6}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/ICADEIS.2025.10933244
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/10933244/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/10933244/
+      \endverb
+    \endentry
+    \entry{maniraj2024owaspzap}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c6dabbf56210dfb6fa4d677ba54a65ba}{%
+           family={Maniraj},
+           familyi={M\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a66ff3182664b7afa028b7bade258e4b}{%
+           family={Ranganathan},
+           familyi={R\bibinitperiod},
+           given={C.\bibnamedelimi S.},
+           giveni={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=312055a258b5618dbca6955796612fc1}{%
+           family={Sekar},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bea64a978da05d3a9c2b13449805626a}
+      \strng{fullhash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{fullhashraw}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{bibnamehash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{authorbibnamehash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{authornamehash}{bea64a978da05d3a9c2b13449805626a}
+      \strng{authorfullhash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{authorfullhashraw}{2dca79efb9ff751352ec08e8b37a1123}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Advances in Signal and Image Sciences}
+      \field{number}{2}
+      \field{title}{Securing Web Applications with {OWASP ZAP} for Comprehensive Security Testing}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{12\bibrangedash 23}
+      \range{pages}{12}
+      \verb{urlraw}
+      \verb http://www.xlescience.org/index.php/IJASIS/article/view/175
+      \endverb
+      \verb{url}
+      \verb http://www.xlescience.org/index.php/IJASIS/article/view/175
+      \endverb
+    \endentry
+    \entry{saucedo2015aplicacionesweb}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=19479efa5cfb219df3780076fbc23f64}{%
+           family={Saucedo},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi L.\bibnamedelimi H.},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fc24fcb54033c858c2b7cd726c804e4}{%
+           family={Miranda},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{fullhash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{fullhashraw}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{bibnamehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authorbibnamehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authornamehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authorfullhash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authorfullhashraw}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ReCIBE. Revista Electrónica de Computación, Informática, Biomédica y Electrónica}
+      \field{number}{1}
+      \field{title}{Guía de ataques, vulnerabilidades, técnicas y herramientas para aplicaciones web}
+      \field{year}{2015}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/5122/512251501005.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/5122/512251501005.pdf
+      \endverb
+    \endentry
+    \entry{shar2012sqlinjection}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=19ad284d0607bfc8d74e8c2134627229}{%
+           family={Shar},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi K.},
+           giveni={L\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4eec7c4fa29b4fb5fb61a06d1600ebba}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={H.\bibnamedelimi B.\bibnamedelimi K.},
+           giveni={H\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{fullhash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{fullhashraw}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{bibnamehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authorbibnamehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authornamehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authorfullhash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authorfullhashraw}{67e259c6ca86cb0f72d2d093c82654fa}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer}
+      \field{number}{3}
+      \field{title}{Defeating {SQL} Injection}
+      \field{volume}{46}
+      \field{year}{2012}
+      \field{pages}{69\bibrangedash 77}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/MC.2012.283
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/6265060/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/6265060/
+      \endverb
+    \endentry
+    \entry{spett2005xss}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a2441d923bca5d59f79c7bcf0c6be8ee}{%
+           family={Spett},
+           familyi={S\bibinitperiod},
+           given={Kevin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{fullhash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{fullhashraw}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{bibnamehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authorbibnamehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authornamehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authorfullhash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authorfullhashraw}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SPI Labs}
+      \field{number}{1}
+      \field{title}{Cross-Site Scripting}
+      \field{volume}{1}
+      \field{year}{2005}
+      \field{pages}{20}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/32169282/Cross-Site_Scripting.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/32169282/Cross-Site_Scripting.pdf
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{boettner2022proxy}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f76cf86900df1ea42e56ef65ed96af1e}{%
+           family={Boettner},
+           familyi={B\bibinitperiod},
+           given={F.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universidad Nacional de La Plata}%
+      }
+      \strng{namehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{fullhash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{fullhashraw}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{bibnamehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authorbibnamehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authornamehash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authorfullhash}{f76cf86900df1ea42e56ef65ed96af1e}
+      \strng{authorfullhashraw}{f76cf86900df1ea42e56ef65ed96af1e}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Mejoras en la seguridad web del usuario mediante el uso de un proxy local}
+      \field{type}{phdthesis}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://sedici.unlp.edu.ar/handle/10915/147622
+      \endverb
+      \verb{url}
+      \verb https://sedici.unlp.edu.ar/handle/10915/147622
+      \endverb
+    \endentry
+    \entry{juliadi2025webpentest}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=ef0a0e144cb40d5788ed316edc2e212b}{%
+           family={Juliadi},
+           familyi={J\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c46653af6ca80bb1b4030faf9be88dba}{%
+           family={Sukarno},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c80b39b2de07ba4a3bef1e9522508c4}{%
+           family={Wardana},
+           familyi={W\bibinitperiod},
+           given={A.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{30610d99200bc934e1958b71c370ddc6}
+      \strng{fullhash}{654134010967d84d49bc6d66df07269e}
+      \strng{fullhashraw}{654134010967d84d49bc6d66df07269e}
+      \strng{bibnamehash}{654134010967d84d49bc6d66df07269e}
+      \strng{authorbibnamehash}{654134010967d84d49bc6d66df07269e}
+      \strng{authornamehash}{30610d99200bc934e1958b71c370ddc6}
+      \strng{authorfullhash}{654134010967d84d49bc6d66df07269e}
+      \strng{authorfullhashraw}{654134010967d84d49bc6d66df07269e}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2025 International Conference on Advancement in Data Science, E-learning and Information System}
+      \field{title}{Web Penetration Testing Using Collaborative Multi-Agents and Integrated Reporting}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 6}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/ICADEIS.2025.10933244
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/10933244/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/10933244/
+      \endverb
+    \endentry
+    \entry{maniraj2024owaspzap}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c6dabbf56210dfb6fa4d677ba54a65ba}{%
+           family={Maniraj},
+           familyi={M\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a66ff3182664b7afa028b7bade258e4b}{%
+           family={Ranganathan},
+           familyi={R\bibinitperiod},
+           given={C.\bibnamedelimi S.},
+           giveni={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=312055a258b5618dbca6955796612fc1}{%
+           family={Sekar},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bea64a978da05d3a9c2b13449805626a}
+      \strng{fullhash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{fullhashraw}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{bibnamehash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{authorbibnamehash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{authornamehash}{bea64a978da05d3a9c2b13449805626a}
+      \strng{authorfullhash}{2dca79efb9ff751352ec08e8b37a1123}
+      \strng{authorfullhashraw}{2dca79efb9ff751352ec08e8b37a1123}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Advances in Signal and Image Sciences}
+      \field{number}{2}
+      \field{title}{Securing Web Applications with {OWASP ZAP} for Comprehensive Security Testing}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{12\bibrangedash 23}
+      \range{pages}{12}
+      \verb{urlraw}
+      \verb http://www.xlescience.org/index.php/IJASIS/article/view/175
+      \endverb
+      \verb{url}
+      \verb http://www.xlescience.org/index.php/IJASIS/article/view/175
+      \endverb
+    \endentry
+    \entry{saucedo2015aplicacionesweb}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=19479efa5cfb219df3780076fbc23f64}{%
+           family={Saucedo},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi L.\bibnamedelimi H.},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fc24fcb54033c858c2b7cd726c804e4}{%
+           family={Miranda},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{fullhash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{fullhashraw}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{bibnamehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authorbibnamehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authornamehash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authorfullhash}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \strng{authorfullhashraw}{4cfd39d080818d9a23c6462ad5faaa5d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ReCIBE. Revista Electrónica de Computación, Informática, Biomédica y Electrónica}
+      \field{number}{1}
+      \field{title}{Guía de ataques, vulnerabilidades, técnicas y herramientas para aplicaciones web}
+      \field{year}{2015}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/5122/512251501005.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/5122/512251501005.pdf
+      \endverb
+    \endentry
+    \entry{shar2012sqlinjection}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=19ad284d0607bfc8d74e8c2134627229}{%
+           family={Shar},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi K.},
+           giveni={L\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4eec7c4fa29b4fb5fb61a06d1600ebba}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={H.\bibnamedelimi B.\bibnamedelimi K.},
+           giveni={H\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{fullhash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{fullhashraw}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{bibnamehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authorbibnamehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authornamehash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authorfullhash}{67e259c6ca86cb0f72d2d093c82654fa}
+      \strng{authorfullhashraw}{67e259c6ca86cb0f72d2d093c82654fa}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer}
+      \field{number}{3}
+      \field{title}{Defeating {SQL} Injection}
+      \field{volume}{46}
+      \field{year}{2012}
+      \field{pages}{69\bibrangedash 77}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/MC.2012.283
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/6265060/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/6265060/
+      \endverb
+    \endentry
+    \entry{spett2005xss}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a2441d923bca5d59f79c7bcf0c6be8ee}{%
+           family={Spett},
+           familyi={S\bibinitperiod},
+           given={Kevin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{fullhash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{fullhashraw}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{bibnamehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authorbibnamehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authornamehash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authorfullhash}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \strng{authorfullhashraw}{a2441d923bca5d59f79c7bcf0c6be8ee}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SPI Labs}
+      \field{number}{1}
+      \field{title}{Cross-Site Scripting}
+      \field{volume}{1}
+      \field{year}{2005}
+      \field{pages}{20}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/32169282/Cross-Site_Scripting.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/32169282/Cross-Site_Scripting.pdf
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

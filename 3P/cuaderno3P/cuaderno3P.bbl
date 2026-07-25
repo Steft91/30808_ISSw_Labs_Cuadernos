@@ -1,0 +1,2607 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/apasortcite//global/global/global}
+    \entry{anchala2024incidentes}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=796608277821a3f312308c158a347b74}{%
+           family={Anchala\bibnamedelima Sanez},
+           familyi={A\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={M.\bibnamedelimi R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{796608277821a3f312308c158a347b74}
+      \strng{fullhash}{796608277821a3f312308c158a347b74}
+      \strng{fullhashraw}{796608277821a3f312308c158a347b74}
+      \strng{bibnamehash}{796608277821a3f312308c158a347b74}
+      \strng{authorbibnamehash}{796608277821a3f312308c158a347b74}
+      \strng{authornamehash}{796608277821a3f312308c158a347b74}
+      \strng{authorfullhash}{796608277821a3f312308c158a347b74}
+      \strng{authorfullhashraw}{796608277821a3f312308c158a347b74}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Propuesta de gestión de incidentes de seguridad, mediante la integración de inteligencia de amenazas para la contención de ataques informáticos}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://repositorio.uisrael.edu.ec/handle/47000/4184
+      \endverb
+      \verb{url}
+      \verb https://repositorio.uisrael.edu.ec/handle/47000/4184
+      \endverb
+    \endentry
+    \entry{aragones2022threathunting}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=82fb5cedd6a8f3db40ebf41545a90c17}{%
+           family={Aragonés\bibnamedelima Lozano},
+           familyi={A\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{fullhash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{fullhashraw}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{bibnamehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authorbibnamehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authornamehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authorfullhash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authorfullhashraw}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Aplicación de técnicas de Machine Learning al Threat Hunting}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://riunet.upv.es/entities/publication/1769345c-9bbf-4cc9-b6f3-1200e1690e49
+      \endverb
+      \verb{url}
+      \verb https://riunet.upv.es/entities/publication/1769345c-9bbf-4cc9-b6f3-1200e1690e49
+      \endverb
+    \endentry
+    \entry{arellano2005seguridadperimetral}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6f75e337173f5db162e19e9a264450ea}{%
+           family={Arellano},
+           familyi={A\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{fullhash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{fullhashraw}{6f75e337173f5db162e19e9a264450ea}
+      \strng{bibnamehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authorbibnamehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authornamehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authorfullhash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authorfullhashraw}{6f75e337173f5db162e19e9a264450ea}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Seguridad perimetral}
+      \field{year}{2005}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/32023621/Seguridad_Perimetral.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/32023621/Seguridad_Perimetral.pdf
+      \endverb
+    \endentry
+    \entry{bremler2014dpi}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=1281c85b3c063f76d2a6fc3153bf6b61}{%
+           family={Bremler-Barr},
+           familyi={B\bibinithyphendelim B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88d63635df9b307283fea319ebaab805}{%
+           family={Harchol},
+           familyi={H\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae56e5647e3be457cf8ca83c04e829b4}{%
+           family={Hay},
+           familyi={H\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f5bbaa61b67338f60e6c0bcff144840}{%
+           family={Koral},
+           familyi={K\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{3db4ae7c1644bec26860335e7a213705}
+      \strng{fullhash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{fullhashraw}{2a8caf7577185ac966cf4d585d275741}
+      \strng{bibnamehash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{authorbibnamehash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{authornamehash}{3db4ae7c1644bec26860335e7a213705}
+      \strng{authorfullhash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{authorfullhashraw}{2a8caf7577185ac966cf4d585d275741}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 10th ACM International Conference on Emerging Networking Experiments and Technologies}
+      \field{title}{Deep Packet Inspection as a Service}
+      \field{year}{2014}
+      \field{pages}{271\bibrangedash 282}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1145/2674005.2674984
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674984
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674984
+      \endverb
+    \endentry
+    \entry{chinchilla2020identificacion}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ce0a683424ce6e24fa6a7cb29451d6a1}{%
+           family={Chinchilla\bibnamedelima Morales},
+           familyi={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{fullhash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{fullhashraw}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{bibnamehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authorbibnamehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authornamehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authorfullhash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authorfullhashraw}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Identificación y autenticación}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2210
+      \endverb
+      \verb{url}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2210
+      \endverb
+    \endentry
+    \entry{devicente2019ssdlc}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=924851abcc24a6d3e4ab1c37bb81f79e}{%
+           family={Vicente\bibnamedelima Mohino},
+           familyi={V\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=ce34fcaf97e419d11f166953dacf6de4}{%
+           family={Bermejo\bibnamedelima Higuera},
+           familyi={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e940500b69c818d5c59ccdf2a89778b8}{%
+           family={Bermejo\bibnamedelima Higuera},
+           familyi={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=df7f00b5737e9acf6c9aabd5757e6a79}{%
+           family={Sicilia\bibnamedelima Montalvo},
+           familyi={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{94c7c9ebabeec7b73e55efd2262f9b5e}
+      \strng{fullhash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{fullhashraw}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{bibnamehash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{authorbibnamehash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{authornamehash}{94c7c9ebabeec7b73e55efd2262f9b5e}
+      \strng{authorfullhash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{authorfullhashraw}{d09faeb84a63e1989ac5bed7d53684b8}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Electronics}
+      \field{number}{11}
+      \field{title}{The Application of a New Secure Software Development Life Cycle ({S-SDLC}) with Agile Methodologies}
+      \field{volume}{8}
+      \field{year}{2019}
+      \field{pages}{1218}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/electronics8111218
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2079-9292/8/11/1218
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2079-9292/8/11/1218
+      \endverb
+    \endentry
+    \entry{diaz2025pythonvulnerabilidades}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6f096fd42958f712bc26c43e8af8d333}{%
+           family={Díaz\bibnamedelima López},
+           familyi={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{fullhash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{fullhashraw}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{bibnamehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authorbibnamehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authornamehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authorfullhash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authorfullhashraw}{6f096fd42958f712bc26c43e8af8d333}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Desarrollo de una herramienta automatizada para la detección y análisis de vulnerabilidades basada en Python}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://riunet.upv.es/bitstreams/8830fdee-7745-4ad2-99c6-088cfb83cba3/download
+      \endverb
+      \verb{url}
+      \verb https://riunet.upv.es/bitstreams/8830fdee-7745-4ad2-99c6-088cfb83cba3/download
+      \endverb
+    \endentry
+    \entry{disterer2013iso}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7aff1c03e4512d90fabc3fe2db7f4a5f}{%
+           family={Disterer},
+           familyi={D\bibinitperiod},
+           given={Georg},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{fullhash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{fullhashraw}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{bibnamehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authorbibnamehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authornamehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authorfullhash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authorfullhashraw}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Information Security}
+      \field{number}{2}
+      \field{title}{{ISO/IEC} 27000, 27001 and 27002 for Information Security Management}
+      \field{volume}{4}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://serwiss.bib.hs-hannover.de/files/938/ISOIEC_27000_27001_and_27002_for_Information_Security_Management.pdf
+      \endverb
+      \verb{url}
+      \verb https://serwiss.bib.hs-hannover.de/files/938/ISOIEC_27000_27001_and_27002_for_Information_Security_Management.pdf
+      \endverb
+    \endentry
+    \entry{flanigan2018zerotrust}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e4546d6baad41a903cd1e6e6abfc8cda}{%
+           family={Flanigan},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{fullhash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{fullhashraw}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{bibnamehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authorbibnamehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authornamehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authorfullhash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authorfullhashraw}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Zero Trust Network Model}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.cs.tufts.edu/comp/116/archive/fall2018/jflanigan.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.cs.tufts.edu/comp/116/archive/fall2018/jflanigan.pdf
+      \endverb
+    \endentry
+    \entry{fredj2020owasp}{inbook}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=c0cff463a5f41bc18aec5f305b9ea0a5}{%
+           family={Fredj},
+           familyi={F\bibinitperiod},
+           given={O.\bibnamedelimi B.},
+           giveni={O\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=317f45710f4b77001df628fdf11136f2}{%
+           family={Cheikhrouhou},
+           familyi={C\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4fcab3036f02820c953f07d5656cdb4c}{%
+           family={Krichen},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5090e103708afe6dec33276e183ea21}{%
+           family={Hamam},
+           familyi={H\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=563cc438602fa90a8b7f3694bd186dfd}{%
+           family={Derhab},
+           familyi={D\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{44f5d8c53e0c7d3d28fd5ed4fe87341b}
+      \strng{fullhash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{fullhashraw}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{bibnamehash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{authorbibnamehash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{authornamehash}{44f5d8c53e0c7d3d28fd5ed4fe87341b}
+      \strng{authorfullhash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{authorfullhashraw}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Risks and Security of Internet and Systems}
+      \field{title}{An {OWASP} Top Ten Driven Survey on Web Application Protection Methods}
+      \field{year}{2020}
+      \field{pages}{235\bibrangedash 252}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1007/978-3-030-68887-5_14
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-030-68887-5_14
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-030-68887-5_14
+      \endverb
+    \endentry
+    \entry{ghaleb2026cicd}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=45153a36b3cdf879da54e3eee2bacd0a}{%
+           family={Ghaleb},
+           familyi={G\bibinitperiod},
+           given={T.\bibnamedelimi A.},
+           giveni={T\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ae9835e24c4df5ff125f163451f3d4f}{%
+           family={Abduljalil},
+           familyi={A\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7edcb2b563b3b2625c26072252ed866}{%
+           family={Hassan},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b511a51dca3a5081e94a48bd48160f9e}
+      \strng{fullhash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{fullhashraw}{af86b2068a19c4d735abab3be198beb9}
+      \strng{bibnamehash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{authorbibnamehash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{authornamehash}{b511a51dca3a5081e94a48bd48160f9e}
+      \strng{authorfullhash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{authorfullhashraw}{af86b2068a19c4d735abab3be198beb9}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACM Transactions on Software Engineering and Methodology}
+      \field{number}{2}
+      \field{title}{{CI/CD} Configuration Practices in Open Source Android Apps: An Empirical Study}
+      \field{volume}{35}
+      \field{year}{2026}
+      \field{pages}{1\bibrangedash 40}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1145/3652159
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9609201/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9609201/
+      \endverb
+    \endentry
+    \entry{gutierrez2003protocolos}{book}{}{}
+      \name{editor}{2}{}{%
+        {{un=0,uniquepart=base,hash=64bd32848f95af03b91c64df43ab7687}{%
+           family={Gutiérrez},
+           familyi={G\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4d5e83bf4f581c23119944a7e6228318}{%
+           family={Ayuso},
+           familyi={A\bibinitperiod},
+           given={J.\bibnamedelimi G.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Universidad de Cantabria}%
+      }
+      \strng{namehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{fullhash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{fullhashraw}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{bibnamehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editorbibnamehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editornamehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editorfullhash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editorfullhashraw}{4574259a8f0209a7c27e5065f91dfc83}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{title}{Protocolos criptográficos y seguridad de redes}
+      \field{year}{2003}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=cQk_Ms6MUfEC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=cQk_Ms6MUfEC
+      \endverb
+    \endentry
+    \entry{jimenez2025endpoints}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a9f30e2d919b87db252287aa3544d47}{%
+           family={Jiménez\bibnamedelima Fernández},
+           familyi={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{fullhash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{fullhashraw}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{bibnamehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authorbibnamehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authornamehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authorfullhash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authorfullhashraw}{5a9f30e2d919b87db252287aa3544d47}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Comparación de soluciones de seguridad en endpoints}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://burjcdigital.urjc.es/items/5203d841-3096-465a-bf67-6d2af509c680
+      \endverb
+      \verb{url}
+      \verb https://burjcdigital.urjc.es/items/5203d841-3096-465a-bf67-6d2af509c680
+      \endverb
+    \endentry
+    \entry{jin2012abac}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=25d35f1e3db69ef117155be8b0774e3c}{%
+           family={Jin},
+           familyi={J\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7a849967567fdafe286eefdfb5550a0}{%
+           family={Krishnan},
+           familyi={K\bibinitperiod},
+           given={Ram},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8b394aa6b9c019f6acb8ef107c588d70}{%
+           family={Sandhu},
+           familyi={S\bibinitperiod},
+           given={Ravi},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{0305a21ab9388bd4d45ac20bc34e34c5}
+      \strng{fullhash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{fullhashraw}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{bibnamehash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{authorbibnamehash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{authornamehash}{0305a21ab9388bd4d45ac20bc34e34c5}
+      \strng{authorfullhash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{authorfullhashraw}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Data and Applications Security and Privacy XXVI}
+      \field{title}{A Unified Attribute-Based Access Control Model Covering {DAC}, {MAC} and {RBAC}}
+      \field{year}{2012}
+      \field{pages}{41\bibrangedash 55}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1007/978-3-642-31540-4_4
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-31540-4_4
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-31540-4_4
+      \endverb
+    \endentry
+    \entry{karanja2017ciso}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=49550eac627a5105ed51acb1e17918ca}{%
+           family={Karanja},
+           familyi={K\bibinitperiod},
+           given={Erastus},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{fullhash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{fullhashraw}{49550eac627a5105ed51acb1e17918ca}
+      \strng{bibnamehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authorbibnamehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authornamehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authorfullhash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authorfullhashraw}{49550eac627a5105ed51acb1e17918ca}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information \& Computer Security}
+      \field{number}{3}
+      \field{title}{The Role of the Chief Information Security Officer in the Management of {IT} Security}
+      \field{volume}{25}
+      \field{year}{2017}
+      \field{pages}{300\bibrangedash 329}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1108/ICS-02-2016-0013
+      \endverb
+      \verb{urlraw}
+      \verb https://www.emerald.com/insight/content/doi/10.1108/ICS-02-2016-0013/full/html
+      \endverb
+      \verb{url}
+      \verb https://www.emerald.com/insight/content/doi/10.1108/ICS-02-2016-0013/full/html
+      \endverb
+    \endentry
+    \entry{li2020owasp}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ef065b28c31984323fd6d3483d29aafd}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{fullhash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{fullhashraw}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{bibnamehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authorbibnamehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authornamehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authorfullhash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authorfullhashraw}{ef065b28c31984323fd6d3483d29aafd}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Vulnerabilities Mapping Based on {OWASP-SANS}: A Survey for Static Application Security Testing ({SAST})}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2004.03216
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2004.03216
+      \endverb
+    \endentry
+    \entry{liang2022firewalls}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2398dbe0b920a0780e2f8a962bac272a}{%
+           family={Liang},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03f38c879ca0bc9f1dcbada69ea0519a}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{fullhash}{4f3a50cde27107c296e853b17535121c}
+      \strng{fullhashraw}{4f3a50cde27107c296e853b17535121c}
+      \strng{bibnamehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authorbibnamehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authornamehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authorfullhash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authorfullhashraw}{4f3a50cde27107c296e853b17535121c}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2022 IEEE 12th Annual Computing and Communication Workshop and Conference}
+      \field{title}{Evolution of Firewalls: Toward Securer Network Using Next Generation Firewall}
+      \field{year}{2022}
+      \field{pages}{0752\bibrangedash 0759}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/CCWC54503.2022.9720435
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9720435/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9720435/
+      \endverb
+    \endentry
+    \entry{lopez2023siem}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=1512c83d19b8439735f472107b8491fa}{%
+           family={López\bibnamedelima Velásquez},
+           familyi={L\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e10d1a724afa5e08fa124953942b0824}{%
+           family={Martínez\bibnamedelima Monterrubio},
+           familyi={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a04a4652a3e4a1beb76cdcdca2a2cbf4}{%
+           family={Sánchez\bibnamedelima Crespo},
+           familyi={S\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={L.\bibnamedelimi E.},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75829e7cfd46f8ce7d6d825f34ad8cab}{%
+           family={Garcia\bibnamedelima Rosado},
+           familyi={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2593f72b0c5dd4815be7095161316db5}
+      \strng{fullhash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{fullhashraw}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{bibnamehash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{authorbibnamehash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{authornamehash}{2593f72b0c5dd4815be7095161316db5}
+      \strng{authorfullhash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{authorfullhashraw}{74c3d816bb4518cba60bdbe158786adb}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Information Security}
+      \field{number}{3}
+      \field{title}{Systematic Review of {SIEM} Technology: {SIEM-SC} Birth}
+      \field{volume}{22}
+      \field{year}{2023}
+      \field{pages}{691\bibrangedash 711}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1007/s10207-022-00657-9
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s10207-022-00657-9
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s10207-022-00657-9
+      \endverb
+    \endentry
+    \entry{martelo2015sgsi}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fa1258e9b32357b938965bcd2de3def4}{%
+           family={Martelo},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d701c401b9b99bab6c897be03d76c8f}{%
+           family={Madera},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e76d054953085095e9f040052690495}{%
+           family={Betín},
+           familyi={B\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a9b879e8e291bb5a26428798ee19d91c}
+      \strng{fullhash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{fullhashraw}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{bibnamehash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{authorbibnamehash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{authornamehash}{a9b879e8e291bb5a26428798ee19d91c}
+      \strng{authorfullhash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{authorfullhashraw}{e49f07b97ace2b30c248aaf3b0daf134}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Información Tecnológica}
+      \field{number}{2}
+      \field{title}{Software para gestión documental, un componente modular del Sistema de Gestión de Seguridad de la Información ({SGSI})}
+      \field{volume}{26}
+      \field{year}{2015}
+      \field{pages}{129\bibrangedash 134}
+      \range{pages}{6}
+      \verb{urlraw}
+      \verb https://www.scielo.cl/scielo.php?pid=S0718-07642015000200015&script=sci_arttext&tlng=pt
+      \endverb
+      \verb{url}
+      \verb https://www.scielo.cl/scielo.php?pid=S0718-07642015000200015&script=sci_arttext&tlng=pt
+      \endverb
+    \endentry
+    \entry{mayer2006selinux}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=488c1328227a79876aed524df2b63a58}{%
+           family={Mayer},
+           familyi={M\bibinitperiod},
+           given={Frank},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d02bb6ff25883672ea8de9faaf33e7a6}{%
+           family={Caplan},
+           familyi={C\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=583c40ac802a4a8f17024cdbd7c2fa29}{%
+           family={MacMillan},
+           familyi={M\bibinitperiod},
+           given={Karl},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Education}%
+      }
+      \strng{namehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{fullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{fullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{bibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorbibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authornamehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{authorfullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorfullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SELinux} by Example: Using Security Enhanced Linux}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+    \endentry
+    \entry{mell2002cve}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eac098e5805fbc204d757a7083c69ac6}{%
+           family={Mell},
+           familyi={M\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55a1eaf2530c3eda34c0063a885352e9}{%
+           family={Grance},
+           familyi={G\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{bibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorbibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authornamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{800-51}
+      \field{title}{Use of the Common Vulnerabilities and Exposures ({CVE}) Vulnerability Naming Scheme}
+      \field{type}{NIST Special Publication}
+      \field{year}{2002}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+    \endentry
+    \entry{molina2009firewall}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=55c23de1559a5efb756e5ffaecf68dba}{%
+           family={Molina},
+           familyi={M\bibinitperiod},
+           given={K.\bibnamedelimi J.\bibnamedelimi M.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=946ece4ae604eb3d7cb451bbd7694887}{%
+           family={Meneses},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=812367bc171b0f53b04425426bd1f843}{%
+           family={Silgado},
+           familyi={S\bibinitperiod},
+           given={I.\bibnamedelimi Z.},
+           giveni={I\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{fullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{fullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \strng{bibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorbibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authornamehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{authorfullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorfullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista UIS Ingenierías}
+      \field{number}{2}
+      \field{title}{Firewall--Linux: una solución de seguridad informática para pymes}
+      \field{volume}{8}
+      \field{year}{2009}
+      \field{pages}{155\bibrangedash 165}
+      \range{pages}{11}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+    \endentry
+    \entry{myrbakken2017devsecops}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=99d2fffd11e3f47b667ebf5c0f7ef7c4}{%
+           family={Myrbakken},
+           familyi={M\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=67c9b9e28ae2616ad54b6b90b6f4ba1a}{%
+           family={Colomo-Palacios},
+           familyi={C\bibinithyphendelim P\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{fullhash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{fullhashraw}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{bibnamehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authorbibnamehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authornamehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authorfullhash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authorfullhashraw}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Software Process Improvement and Capability Determination}
+      \field{title}{{DevSecOps}: A Multivocal Literature Review}
+      \field{year}{2017}
+      \field{pages}{17\bibrangedash 29}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1007/978-3-319-67383-7_2
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-319-67383-7_2
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-319-67383-7_2
+      \endverb
+    \endentry
+    \entry{oppliger2023ssl}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1510100b06a9344cccbe924758a87b1d}{%
+           family={Oppliger},
+           familyi={O\bibinitperiod},
+           given={Rolf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Artech House}%
+      }
+      \strng{namehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \strng{bibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorbibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authornamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SSL} and {TLS}: Theory and Practice}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+    \endentry
+    \entry{putra2024owaspzap}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=4b5b3387fa50d43ce794e8660a931dd6}{%
+           family={Putra},
+           familyi={P\bibinitperiod},
+           given={F.\bibnamedelimi P.\bibnamedelimi E.},
+           giveni={F\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1b96f37f8cffad3550a12899c603a3d4}{%
+           family={Ubaidi},
+           familyi={U\bibinitperiod},
+           given={U.},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=21770ea863bbad726a2e39b1e971a0fd}{%
+           family={Hamzah},
+           familyi={H\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5cddb032aa1f9706eeb43e6fb9d2db28}{%
+           family={Pramadi},
+           familyi={P\bibinitperiod},
+           given={W.\bibnamedelimi A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=be47fa23073e92b95b8dfb5c016036cf}{%
+           family={Nuraini},
+           familyi={N\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2edc498aa35de6e005daeb1f72a262fb}
+      \strng{fullhash}{5f27016147065d42236ae260039c65ec}
+      \strng{fullhashraw}{5f27016147065d42236ae260039c65ec}
+      \strng{bibnamehash}{5f27016147065d42236ae260039c65ec}
+      \strng{authorbibnamehash}{5f27016147065d42236ae260039c65ec}
+      \strng{authornamehash}{2edc498aa35de6e005daeb1f72a262fb}
+      \strng{authorfullhash}{5f27016147065d42236ae260039c65ec}
+      \strng{authorfullhashraw}{5f27016147065d42236ae260039c65ec}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Brilliance: Research of Artificial Intelligence}
+      \field{number}{1}
+      \field{title}{Systematic Literature Review: Security Gap Detection on Websites Using {OWASP ZAP}}
+      \field{volume}{4}
+      \field{year}{2024}
+      \field{pages}{348\bibrangedash 355}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://itscience-indexing.com/jurnal/index.php/brilliance/article/view/4227
+      \endverb
+      \verb{url}
+      \verb https://itscience-indexing.com/jurnal/index.php/brilliance/article/view/4227
+      \endverb
+    \endentry
+    \entry{radha2012sso}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2da1267b9ef6adb02b06ccb4214e70a5}{%
+           family={Radha},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c4ea2e3d968022260a7dbe126b377ad}{%
+           family={Reddy},
+           familyi={R\bibinitperiod},
+           given={D.\bibnamedelimi H.},
+           giveni={D\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{fullhash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{fullhashraw}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{bibnamehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authorbibnamehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authornamehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authorfullhash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authorfullhashraw}{c31fe77f5191c0c6abbe45dbdc443101}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Procedia Technology}
+      \field{title}{A Survey on Single Sign-On Techniques}
+      \field{volume}{4}
+      \field{year}{2012}
+      \field{pages}{134\bibrangedash 139}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.protcy.2012.05.018
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S2212017312002988
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S2212017312002988
+      \endverb
+    \endentry
+    \entry{shen2013nist}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=33bb4efa1081b1f17b4613c31c37e617}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{fullhash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{fullhashraw}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{bibnamehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authorbibnamehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authornamehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authorfullhash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authorfullhashraw}{33bb4efa1081b1f17b4613c31c37e617}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SciTech Lawyer}
+      \field{title}{{NIST} Cybersecurity Framework: Overview and Potential Impacts}
+      \field{volume}{10}
+      \field{year}{2013}
+      \field{pages}{16}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://access.heinonline.com/hol-cgi-bin/get_pdf.cgi?handle=hein.aba/scitla0010&section=40
+      \endverb
+      \verb{url}
+      \verb https://access.heinonline.com/hol-cgi-bin/get_pdf.cgi?handle=hein.aba/scitla0010&section=40
+      \endverb
+    \endentry
+    \entry{upadhyaya2025posture}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9e9e08ab4fe9fd909cd36602fa7abd8c}{%
+           family={Upadhyaya},
+           familyi={U\bibinitperiod},
+           given={S.\bibnamedelimi K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7b468739a4e7a5618b11a6b91f48c86}{%
+           family={Thangaraju},
+           familyi={T\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{fullhash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{fullhashraw}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{bibnamehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authorbibnamehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authornamehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authorfullhash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authorfullhashraw}{5e303741a8e66c6c738ed2c4da43c45c}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2025 IEEE International Conference on Recent Advances in Computing and Systems}
+      \field{title}{Posture Management in Zero Trust Container Framework}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 6}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/REACS.2025.11413594
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/11413594/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/11413594/
+      \endverb
+    \endentry
+    \entry{villacis2022ciberseguridad}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=56905c2582a2e8df21ac76ffcfba76e9}{%
+           family={Villacís},
+           familyi={V\bibinitperiod},
+           given={R.\bibnamedelimi P.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{fullhash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{fullhashraw}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{bibnamehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authorbibnamehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authornamehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authorfullhash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authorfullhashraw}{56905c2582a2e8df21ac76ffcfba76e9}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Tecnológica Ciencia y Educación Edwards Deming}
+      \field{number}{1}
+      \field{title}{Ciberseguridad y Ciberdefensa: Perspectiva de la situación actual en el Ecuador}
+      \field{volume}{6}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb http://revista-edwardsdeming.com/index.php/es/article/view/88
+      \endverb
+      \verb{url}
+      \verb http://revista-edwardsdeming.com/index.php/es/article/view/88
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{anchala2024incidentes}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=796608277821a3f312308c158a347b74}{%
+           family={Anchala\bibnamedelima Sanez},
+           familyi={A\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={M.\bibnamedelimi R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{796608277821a3f312308c158a347b74}
+      \strng{fullhash}{796608277821a3f312308c158a347b74}
+      \strng{fullhashraw}{796608277821a3f312308c158a347b74}
+      \strng{bibnamehash}{796608277821a3f312308c158a347b74}
+      \strng{authorbibnamehash}{796608277821a3f312308c158a347b74}
+      \strng{authornamehash}{796608277821a3f312308c158a347b74}
+      \strng{authorfullhash}{796608277821a3f312308c158a347b74}
+      \strng{authorfullhashraw}{796608277821a3f312308c158a347b74}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Propuesta de gestión de incidentes de seguridad, mediante la integración de inteligencia de amenazas para la contención de ataques informáticos}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://repositorio.uisrael.edu.ec/handle/47000/4184
+      \endverb
+      \verb{url}
+      \verb https://repositorio.uisrael.edu.ec/handle/47000/4184
+      \endverb
+    \endentry
+    \entry{aragones2022threathunting}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=82fb5cedd6a8f3db40ebf41545a90c17}{%
+           family={Aragonés\bibnamedelima Lozano},
+           familyi={A\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{fullhash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{fullhashraw}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{bibnamehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authorbibnamehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authornamehash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authorfullhash}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \strng{authorfullhashraw}{82fb5cedd6a8f3db40ebf41545a90c17}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Aplicación de técnicas de Machine Learning al Threat Hunting}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://riunet.upv.es/entities/publication/1769345c-9bbf-4cc9-b6f3-1200e1690e49
+      \endverb
+      \verb{url}
+      \verb https://riunet.upv.es/entities/publication/1769345c-9bbf-4cc9-b6f3-1200e1690e49
+      \endverb
+    \endentry
+    \entry{arellano2005seguridadperimetral}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6f75e337173f5db162e19e9a264450ea}{%
+           family={Arellano},
+           familyi={A\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{fullhash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{fullhashraw}{6f75e337173f5db162e19e9a264450ea}
+      \strng{bibnamehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authorbibnamehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authornamehash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authorfullhash}{6f75e337173f5db162e19e9a264450ea}
+      \strng{authorfullhashraw}{6f75e337173f5db162e19e9a264450ea}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Seguridad perimetral}
+      \field{year}{2005}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/32023621/Seguridad_Perimetral.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/32023621/Seguridad_Perimetral.pdf
+      \endverb
+    \endentry
+    \entry{bremler2014dpi}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=1281c85b3c063f76d2a6fc3153bf6b61}{%
+           family={Bremler-Barr},
+           familyi={B\bibinithyphendelim B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88d63635df9b307283fea319ebaab805}{%
+           family={Harchol},
+           familyi={H\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae56e5647e3be457cf8ca83c04e829b4}{%
+           family={Hay},
+           familyi={H\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f5bbaa61b67338f60e6c0bcff144840}{%
+           family={Koral},
+           familyi={K\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{3db4ae7c1644bec26860335e7a213705}
+      \strng{fullhash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{fullhashraw}{2a8caf7577185ac966cf4d585d275741}
+      \strng{bibnamehash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{authorbibnamehash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{authornamehash}{3db4ae7c1644bec26860335e7a213705}
+      \strng{authorfullhash}{2a8caf7577185ac966cf4d585d275741}
+      \strng{authorfullhashraw}{2a8caf7577185ac966cf4d585d275741}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 10th ACM International Conference on Emerging Networking Experiments and Technologies}
+      \field{title}{Deep Packet Inspection as a Service}
+      \field{year}{2014}
+      \field{pages}{271\bibrangedash 282}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1145/2674005.2674984
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674984
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674984
+      \endverb
+    \endentry
+    \entry{chinchilla2020identificacion}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ce0a683424ce6e24fa6a7cb29451d6a1}{%
+           family={Chinchilla\bibnamedelima Morales},
+           familyi={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{fullhash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{fullhashraw}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{bibnamehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authorbibnamehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authornamehash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authorfullhash}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \strng{authorfullhashraw}{ce0a683424ce6e24fa6a7cb29451d6a1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Identificación y autenticación}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2210
+      \endverb
+      \verb{url}
+      \verb http://repositorio.usam.ac.cr/xmlui/handle/11506/2210
+      \endverb
+    \endentry
+    \entry{devicente2019ssdlc}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=924851abcc24a6d3e4ab1c37bb81f79e}{%
+           family={Vicente\bibnamedelima Mohino},
+           familyi={V\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=ce34fcaf97e419d11f166953dacf6de4}{%
+           family={Bermejo\bibnamedelima Higuera},
+           familyi={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e940500b69c818d5c59ccdf2a89778b8}{%
+           family={Bermejo\bibnamedelima Higuera},
+           familyi={B\bibinitperiod\bibinitdelim H\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=df7f00b5737e9acf6c9aabd5757e6a79}{%
+           family={Sicilia\bibnamedelima Montalvo},
+           familyi={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{94c7c9ebabeec7b73e55efd2262f9b5e}
+      \strng{fullhash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{fullhashraw}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{bibnamehash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{authorbibnamehash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{authornamehash}{94c7c9ebabeec7b73e55efd2262f9b5e}
+      \strng{authorfullhash}{d09faeb84a63e1989ac5bed7d53684b8}
+      \strng{authorfullhashraw}{d09faeb84a63e1989ac5bed7d53684b8}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Electronics}
+      \field{number}{11}
+      \field{title}{The Application of a New Secure Software Development Life Cycle ({S-SDLC}) with Agile Methodologies}
+      \field{volume}{8}
+      \field{year}{2019}
+      \field{pages}{1218}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/electronics8111218
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2079-9292/8/11/1218
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2079-9292/8/11/1218
+      \endverb
+    \endentry
+    \entry{diaz2025pythonvulnerabilidades}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6f096fd42958f712bc26c43e8af8d333}{%
+           family={Díaz\bibnamedelima López},
+           familyi={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{fullhash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{fullhashraw}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{bibnamehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authorbibnamehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authornamehash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authorfullhash}{6f096fd42958f712bc26c43e8af8d333}
+      \strng{authorfullhashraw}{6f096fd42958f712bc26c43e8af8d333}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Desarrollo de una herramienta automatizada para la detección y análisis de vulnerabilidades basada en Python}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://riunet.upv.es/bitstreams/8830fdee-7745-4ad2-99c6-088cfb83cba3/download
+      \endverb
+      \verb{url}
+      \verb https://riunet.upv.es/bitstreams/8830fdee-7745-4ad2-99c6-088cfb83cba3/download
+      \endverb
+    \endentry
+    \entry{disterer2013iso}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7aff1c03e4512d90fabc3fe2db7f4a5f}{%
+           family={Disterer},
+           familyi={D\bibinitperiod},
+           given={Georg},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{fullhash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{fullhashraw}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{bibnamehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authorbibnamehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authornamehash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authorfullhash}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \strng{authorfullhashraw}{7aff1c03e4512d90fabc3fe2db7f4a5f}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Information Security}
+      \field{number}{2}
+      \field{title}{{ISO/IEC} 27000, 27001 and 27002 for Information Security Management}
+      \field{volume}{4}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://serwiss.bib.hs-hannover.de/files/938/ISOIEC_27000_27001_and_27002_for_Information_Security_Management.pdf
+      \endverb
+      \verb{url}
+      \verb https://serwiss.bib.hs-hannover.de/files/938/ISOIEC_27000_27001_and_27002_for_Information_Security_Management.pdf
+      \endverb
+    \endentry
+    \entry{flanigan2018zerotrust}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e4546d6baad41a903cd1e6e6abfc8cda}{%
+           family={Flanigan},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{fullhash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{fullhashraw}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{bibnamehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authorbibnamehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authornamehash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authorfullhash}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \strng{authorfullhashraw}{e4546d6baad41a903cd1e6e6abfc8cda}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Zero Trust Network Model}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.cs.tufts.edu/comp/116/archive/fall2018/jflanigan.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.cs.tufts.edu/comp/116/archive/fall2018/jflanigan.pdf
+      \endverb
+    \endentry
+    \entry{fredj2020owasp}{inbook}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=c0cff463a5f41bc18aec5f305b9ea0a5}{%
+           family={Fredj},
+           familyi={F\bibinitperiod},
+           given={O.\bibnamedelimi B.},
+           giveni={O\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=317f45710f4b77001df628fdf11136f2}{%
+           family={Cheikhrouhou},
+           familyi={C\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4fcab3036f02820c953f07d5656cdb4c}{%
+           family={Krichen},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5090e103708afe6dec33276e183ea21}{%
+           family={Hamam},
+           familyi={H\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=563cc438602fa90a8b7f3694bd186dfd}{%
+           family={Derhab},
+           familyi={D\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{44f5d8c53e0c7d3d28fd5ed4fe87341b}
+      \strng{fullhash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{fullhashraw}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{bibnamehash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{authorbibnamehash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{authornamehash}{44f5d8c53e0c7d3d28fd5ed4fe87341b}
+      \strng{authorfullhash}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \strng{authorfullhashraw}{3eb6b81d0b7cf0370f5fa48ff39f04f1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Risks and Security of Internet and Systems}
+      \field{title}{An {OWASP} Top Ten Driven Survey on Web Application Protection Methods}
+      \field{year}{2020}
+      \field{pages}{235\bibrangedash 252}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1007/978-3-030-68887-5_14
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-030-68887-5_14
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-030-68887-5_14
+      \endverb
+    \endentry
+    \entry{ghaleb2026cicd}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=45153a36b3cdf879da54e3eee2bacd0a}{%
+           family={Ghaleb},
+           familyi={G\bibinitperiod},
+           given={T.\bibnamedelimi A.},
+           giveni={T\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ae9835e24c4df5ff125f163451f3d4f}{%
+           family={Abduljalil},
+           familyi={A\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7edcb2b563b3b2625c26072252ed866}{%
+           family={Hassan},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b511a51dca3a5081e94a48bd48160f9e}
+      \strng{fullhash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{fullhashraw}{af86b2068a19c4d735abab3be198beb9}
+      \strng{bibnamehash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{authorbibnamehash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{authornamehash}{b511a51dca3a5081e94a48bd48160f9e}
+      \strng{authorfullhash}{af86b2068a19c4d735abab3be198beb9}
+      \strng{authorfullhashraw}{af86b2068a19c4d735abab3be198beb9}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACM Transactions on Software Engineering and Methodology}
+      \field{number}{2}
+      \field{title}{{CI/CD} Configuration Practices in Open Source Android Apps: An Empirical Study}
+      \field{volume}{35}
+      \field{year}{2026}
+      \field{pages}{1\bibrangedash 40}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1145/3652159
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9609201/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9609201/
+      \endverb
+    \endentry
+    \entry{gutierrez2003protocolos}{book}{}{}
+      \name{editor}{2}{}{%
+        {{un=0,uniquepart=base,hash=64bd32848f95af03b91c64df43ab7687}{%
+           family={Gutiérrez},
+           familyi={G\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4d5e83bf4f581c23119944a7e6228318}{%
+           family={Ayuso},
+           familyi={A\bibinitperiod},
+           given={J.\bibnamedelimi G.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Universidad de Cantabria}%
+      }
+      \strng{namehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{fullhash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{fullhashraw}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{bibnamehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editorbibnamehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editornamehash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editorfullhash}{4574259a8f0209a7c27e5065f91dfc83}
+      \strng{editorfullhashraw}{4574259a8f0209a7c27e5065f91dfc83}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{title}{Protocolos criptográficos y seguridad de redes}
+      \field{year}{2003}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=cQk_Ms6MUfEC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=cQk_Ms6MUfEC
+      \endverb
+    \endentry
+    \entry{jimenez2025endpoints}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a9f30e2d919b87db252287aa3544d47}{%
+           family={Jiménez\bibnamedelima Fernández},
+           familyi={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{fullhash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{fullhashraw}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{bibnamehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authorbibnamehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authornamehash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authorfullhash}{5a9f30e2d919b87db252287aa3544d47}
+      \strng{authorfullhashraw}{5a9f30e2d919b87db252287aa3544d47}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Comparación de soluciones de seguridad en endpoints}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://burjcdigital.urjc.es/items/5203d841-3096-465a-bf67-6d2af509c680
+      \endverb
+      \verb{url}
+      \verb https://burjcdigital.urjc.es/items/5203d841-3096-465a-bf67-6d2af509c680
+      \endverb
+    \endentry
+    \entry{jin2012abac}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=25d35f1e3db69ef117155be8b0774e3c}{%
+           family={Jin},
+           familyi={J\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7a849967567fdafe286eefdfb5550a0}{%
+           family={Krishnan},
+           familyi={K\bibinitperiod},
+           given={Ram},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8b394aa6b9c019f6acb8ef107c588d70}{%
+           family={Sandhu},
+           familyi={S\bibinitperiod},
+           given={Ravi},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{0305a21ab9388bd4d45ac20bc34e34c5}
+      \strng{fullhash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{fullhashraw}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{bibnamehash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{authorbibnamehash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{authornamehash}{0305a21ab9388bd4d45ac20bc34e34c5}
+      \strng{authorfullhash}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \strng{authorfullhashraw}{e97f1bd9770fc2a88171c8dc8cc0824e}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Data and Applications Security and Privacy XXVI}
+      \field{title}{A Unified Attribute-Based Access Control Model Covering {DAC}, {MAC} and {RBAC}}
+      \field{year}{2012}
+      \field{pages}{41\bibrangedash 55}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1007/978-3-642-31540-4_4
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-31540-4_4
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-31540-4_4
+      \endverb
+    \endentry
+    \entry{karanja2017ciso}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=49550eac627a5105ed51acb1e17918ca}{%
+           family={Karanja},
+           familyi={K\bibinitperiod},
+           given={Erastus},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{fullhash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{fullhashraw}{49550eac627a5105ed51acb1e17918ca}
+      \strng{bibnamehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authorbibnamehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authornamehash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authorfullhash}{49550eac627a5105ed51acb1e17918ca}
+      \strng{authorfullhashraw}{49550eac627a5105ed51acb1e17918ca}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information \& Computer Security}
+      \field{number}{3}
+      \field{title}{The Role of the Chief Information Security Officer in the Management of {IT} Security}
+      \field{volume}{25}
+      \field{year}{2017}
+      \field{pages}{300\bibrangedash 329}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1108/ICS-02-2016-0013
+      \endverb
+      \verb{urlraw}
+      \verb https://www.emerald.com/insight/content/doi/10.1108/ICS-02-2016-0013/full/html
+      \endverb
+      \verb{url}
+      \verb https://www.emerald.com/insight/content/doi/10.1108/ICS-02-2016-0013/full/html
+      \endverb
+    \endentry
+    \entry{li2020owasp}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ef065b28c31984323fd6d3483d29aafd}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{fullhash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{fullhashraw}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{bibnamehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authorbibnamehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authornamehash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authorfullhash}{ef065b28c31984323fd6d3483d29aafd}
+      \strng{authorfullhashraw}{ef065b28c31984323fd6d3483d29aafd}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Vulnerabilities Mapping Based on {OWASP-SANS}: A Survey for Static Application Security Testing ({SAST})}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2004.03216
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2004.03216
+      \endverb
+    \endentry
+    \entry{liang2022firewalls}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2398dbe0b920a0780e2f8a962bac272a}{%
+           family={Liang},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03f38c879ca0bc9f1dcbada69ea0519a}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{fullhash}{4f3a50cde27107c296e853b17535121c}
+      \strng{fullhashraw}{4f3a50cde27107c296e853b17535121c}
+      \strng{bibnamehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authorbibnamehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authornamehash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authorfullhash}{4f3a50cde27107c296e853b17535121c}
+      \strng{authorfullhashraw}{4f3a50cde27107c296e853b17535121c}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2022 IEEE 12th Annual Computing and Communication Workshop and Conference}
+      \field{title}{Evolution of Firewalls: Toward Securer Network Using Next Generation Firewall}
+      \field{year}{2022}
+      \field{pages}{0752\bibrangedash 0759}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/CCWC54503.2022.9720435
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9720435/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9720435/
+      \endverb
+    \endentry
+    \entry{lopez2023siem}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=1512c83d19b8439735f472107b8491fa}{%
+           family={López\bibnamedelima Velásquez},
+           familyi={L\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e10d1a724afa5e08fa124953942b0824}{%
+           family={Martínez\bibnamedelima Monterrubio},
+           familyi={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a04a4652a3e4a1beb76cdcdca2a2cbf4}{%
+           family={Sánchez\bibnamedelima Crespo},
+           familyi={S\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={L.\bibnamedelimi E.},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75829e7cfd46f8ce7d6d825f34ad8cab}{%
+           family={Garcia\bibnamedelima Rosado},
+           familyi={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2593f72b0c5dd4815be7095161316db5}
+      \strng{fullhash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{fullhashraw}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{bibnamehash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{authorbibnamehash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{authornamehash}{2593f72b0c5dd4815be7095161316db5}
+      \strng{authorfullhash}{74c3d816bb4518cba60bdbe158786adb}
+      \strng{authorfullhashraw}{74c3d816bb4518cba60bdbe158786adb}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Information Security}
+      \field{number}{3}
+      \field{title}{Systematic Review of {SIEM} Technology: {SIEM-SC} Birth}
+      \field{volume}{22}
+      \field{year}{2023}
+      \field{pages}{691\bibrangedash 711}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1007/s10207-022-00657-9
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s10207-022-00657-9
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s10207-022-00657-9
+      \endverb
+    \endentry
+    \entry{martelo2015sgsi}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fa1258e9b32357b938965bcd2de3def4}{%
+           family={Martelo},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d701c401b9b99bab6c897be03d76c8f}{%
+           family={Madera},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e76d054953085095e9f040052690495}{%
+           family={Betín},
+           familyi={B\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a9b879e8e291bb5a26428798ee19d91c}
+      \strng{fullhash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{fullhashraw}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{bibnamehash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{authorbibnamehash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{authornamehash}{a9b879e8e291bb5a26428798ee19d91c}
+      \strng{authorfullhash}{e49f07b97ace2b30c248aaf3b0daf134}
+      \strng{authorfullhashraw}{e49f07b97ace2b30c248aaf3b0daf134}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Información Tecnológica}
+      \field{number}{2}
+      \field{title}{Software para gestión documental, un componente modular del Sistema de Gestión de Seguridad de la Información ({SGSI})}
+      \field{volume}{26}
+      \field{year}{2015}
+      \field{pages}{129\bibrangedash 134}
+      \range{pages}{6}
+      \verb{urlraw}
+      \verb https://www.scielo.cl/scielo.php?pid=S0718-07642015000200015&script=sci_arttext&tlng=pt
+      \endverb
+      \verb{url}
+      \verb https://www.scielo.cl/scielo.php?pid=S0718-07642015000200015&script=sci_arttext&tlng=pt
+      \endverb
+    \endentry
+    \entry{mayer2006selinux}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=488c1328227a79876aed524df2b63a58}{%
+           family={Mayer},
+           familyi={M\bibinitperiod},
+           given={Frank},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d02bb6ff25883672ea8de9faaf33e7a6}{%
+           family={Caplan},
+           familyi={C\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=583c40ac802a4a8f17024cdbd7c2fa29}{%
+           family={MacMillan},
+           familyi={M\bibinitperiod},
+           given={Karl},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Education}%
+      }
+      \strng{namehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{fullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{fullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{bibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorbibnamehash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authornamehash}{dfa4739414deddf3284b1ee4f42050ca}
+      \strng{authorfullhash}{2b67f8ec304abecb424289f7f998aa3b}
+      \strng{authorfullhashraw}{2b67f8ec304abecb424289f7f998aa3b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SELinux} by Example: Using Security Enhanced Linux}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=VEPaTdSro5YC
+      \endverb
+    \endentry
+    \entry{mell2002cve}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eac098e5805fbc204d757a7083c69ac6}{%
+           family={Mell},
+           familyi={M\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55a1eaf2530c3eda34c0063a885352e9}{%
+           family={Grance},
+           familyi={G\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{bibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorbibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authornamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{800-51}
+      \field{title}{Use of the Common Vulnerabilities and Exposures ({CVE}) Vulnerability Naming Scheme}
+      \field{type}{NIST Special Publication}
+      \field{year}{2002}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+    \endentry
+    \entry{molina2009firewall}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=55c23de1559a5efb756e5ffaecf68dba}{%
+           family={Molina},
+           familyi={M\bibinitperiod},
+           given={K.\bibnamedelimi J.\bibnamedelimi M.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=946ece4ae604eb3d7cb451bbd7694887}{%
+           family={Meneses},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=812367bc171b0f53b04425426bd1f843}{%
+           family={Silgado},
+           familyi={S\bibinitperiod},
+           given={I.\bibnamedelimi Z.},
+           giveni={I\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{fullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{fullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \strng{bibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorbibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authornamehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{authorfullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorfullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista UIS Ingenierías}
+      \field{number}{2}
+      \field{title}{Firewall--Linux: una solución de seguridad informática para pymes}
+      \field{volume}{8}
+      \field{year}{2009}
+      \field{pages}{155\bibrangedash 165}
+      \range{pages}{11}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+    \endentry
+    \entry{myrbakken2017devsecops}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=99d2fffd11e3f47b667ebf5c0f7ef7c4}{%
+           family={Myrbakken},
+           familyi={M\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=67c9b9e28ae2616ad54b6b90b6f4ba1a}{%
+           family={Colomo-Palacios},
+           familyi={C\bibinithyphendelim P\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{fullhash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{fullhashraw}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{bibnamehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authorbibnamehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authornamehash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authorfullhash}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \strng{authorfullhashraw}{e9fd2cded3fea4b8ed56fd6efc0f558a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Software Process Improvement and Capability Determination}
+      \field{title}{{DevSecOps}: A Multivocal Literature Review}
+      \field{year}{2017}
+      \field{pages}{17\bibrangedash 29}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1007/978-3-319-67383-7_2
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-319-67383-7_2
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-319-67383-7_2
+      \endverb
+    \endentry
+    \entry{oppliger2023ssl}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1510100b06a9344cccbe924758a87b1d}{%
+           family={Oppliger},
+           familyi={O\bibinitperiod},
+           given={Rolf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Artech House}%
+      }
+      \strng{namehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \strng{bibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorbibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authornamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SSL} and {TLS}: Theory and Practice}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+    \endentry
+    \entry{putra2024owaspzap}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=4b5b3387fa50d43ce794e8660a931dd6}{%
+           family={Putra},
+           familyi={P\bibinitperiod},
+           given={F.\bibnamedelimi P.\bibnamedelimi E.},
+           giveni={F\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1b96f37f8cffad3550a12899c603a3d4}{%
+           family={Ubaidi},
+           familyi={U\bibinitperiod},
+           given={U.},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=21770ea863bbad726a2e39b1e971a0fd}{%
+           family={Hamzah},
+           familyi={H\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5cddb032aa1f9706eeb43e6fb9d2db28}{%
+           family={Pramadi},
+           familyi={P\bibinitperiod},
+           given={W.\bibnamedelimi A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=be47fa23073e92b95b8dfb5c016036cf}{%
+           family={Nuraini},
+           familyi={N\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2edc498aa35de6e005daeb1f72a262fb}
+      \strng{fullhash}{5f27016147065d42236ae260039c65ec}
+      \strng{fullhashraw}{5f27016147065d42236ae260039c65ec}
+      \strng{bibnamehash}{5f27016147065d42236ae260039c65ec}
+      \strng{authorbibnamehash}{5f27016147065d42236ae260039c65ec}
+      \strng{authornamehash}{2edc498aa35de6e005daeb1f72a262fb}
+      \strng{authorfullhash}{5f27016147065d42236ae260039c65ec}
+      \strng{authorfullhashraw}{5f27016147065d42236ae260039c65ec}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Brilliance: Research of Artificial Intelligence}
+      \field{number}{1}
+      \field{title}{Systematic Literature Review: Security Gap Detection on Websites Using {OWASP ZAP}}
+      \field{volume}{4}
+      \field{year}{2024}
+      \field{pages}{348\bibrangedash 355}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://itscience-indexing.com/jurnal/index.php/brilliance/article/view/4227
+      \endverb
+      \verb{url}
+      \verb https://itscience-indexing.com/jurnal/index.php/brilliance/article/view/4227
+      \endverb
+    \endentry
+    \entry{radha2012sso}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2da1267b9ef6adb02b06ccb4214e70a5}{%
+           family={Radha},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c4ea2e3d968022260a7dbe126b377ad}{%
+           family={Reddy},
+           familyi={R\bibinitperiod},
+           given={D.\bibnamedelimi H.},
+           giveni={D\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{fullhash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{fullhashraw}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{bibnamehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authorbibnamehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authornamehash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authorfullhash}{c31fe77f5191c0c6abbe45dbdc443101}
+      \strng{authorfullhashraw}{c31fe77f5191c0c6abbe45dbdc443101}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Procedia Technology}
+      \field{title}{A Survey on Single Sign-On Techniques}
+      \field{volume}{4}
+      \field{year}{2012}
+      \field{pages}{134\bibrangedash 139}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.protcy.2012.05.018
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S2212017312002988
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S2212017312002988
+      \endverb
+    \endentry
+    \entry{shen2013nist}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=33bb4efa1081b1f17b4613c31c37e617}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{fullhash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{fullhashraw}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{bibnamehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authorbibnamehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authornamehash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authorfullhash}{33bb4efa1081b1f17b4613c31c37e617}
+      \strng{authorfullhashraw}{33bb4efa1081b1f17b4613c31c37e617}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SciTech Lawyer}
+      \field{title}{{NIST} Cybersecurity Framework: Overview and Potential Impacts}
+      \field{volume}{10}
+      \field{year}{2013}
+      \field{pages}{16}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://access.heinonline.com/hol-cgi-bin/get_pdf.cgi?handle=hein.aba/scitla0010&section=40
+      \endverb
+      \verb{url}
+      \verb https://access.heinonline.com/hol-cgi-bin/get_pdf.cgi?handle=hein.aba/scitla0010&section=40
+      \endverb
+    \endentry
+    \entry{upadhyaya2025posture}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9e9e08ab4fe9fd909cd36602fa7abd8c}{%
+           family={Upadhyaya},
+           familyi={U\bibinitperiod},
+           given={S.\bibnamedelimi K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7b468739a4e7a5618b11a6b91f48c86}{%
+           family={Thangaraju},
+           familyi={T\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{fullhash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{fullhashraw}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{bibnamehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authorbibnamehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authornamehash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authorfullhash}{5e303741a8e66c6c738ed2c4da43c45c}
+      \strng{authorfullhashraw}{5e303741a8e66c6c738ed2c4da43c45c}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2025 IEEE International Conference on Recent Advances in Computing and Systems}
+      \field{title}{Posture Management in Zero Trust Container Framework}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 6}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/REACS.2025.11413594
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/11413594/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/11413594/
+      \endverb
+    \endentry
+    \entry{villacis2022ciberseguridad}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=56905c2582a2e8df21ac76ffcfba76e9}{%
+           family={Villacís},
+           familyi={V\bibinitperiod},
+           given={R.\bibnamedelimi P.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{fullhash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{fullhashraw}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{bibnamehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authorbibnamehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authornamehash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authorfullhash}{56905c2582a2e8df21ac76ffcfba76e9}
+      \strng{authorfullhashraw}{56905c2582a2e8df21ac76ffcfba76e9}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Tecnológica Ciencia y Educación Edwards Deming}
+      \field{number}{1}
+      \field{title}{Ciberseguridad y Ciberdefensa: Perspectiva de la situación actual en el Ecuador}
+      \field{volume}{6}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb http://revista-edwardsdeming.com/index.php/es/article/view/88
+      \endverb
+      \verb{url}
+      \verb http://revista-edwardsdeming.com/index.php/es/article/view/88
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

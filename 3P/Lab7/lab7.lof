@@ -1,0 +1,17 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Relación entre vulnerabilidad, amenaza, exploit y riesgo.}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Funcionamiento general de un exploit sobre un servicio vulnerable.}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Uso de identificadores CVE para clasificar vulnerabilidades públicas.}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Flujo general de uso de Metasploit Framework en una prueba controlada.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Uso de Metasploitable 2 como máquina vulnerable en un entorno controlado.}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Uso de módulos auxiliares para reconocimiento previo en Metasploit.}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Principios básicos de ética en pruebas de seguridad ofensiva.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Comparación general de plataformas de entrenamiento en ciberseguridad ofensiva.}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Verificación de dirección IP en Kali Linux.}}{5}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Verificación de dirección IP en Metasploitable 2.}}{5}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Prueba de conectividad entre Kali Linux y Metasploitable 2.}}{5}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Inicio de Metasploit Framework desde Kali Linux.}}{5}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Búsqueda de exploits por servicio y por CVE en Metasploit.}}{5}{figure.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Información técnica del exploit vsftpd 2.3.4 en Metasploit.}}{6}{figure.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Resultado de la ejecución del exploit vsftpd en el entorno controlado.}}{6}{figure.15}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Escaneo del puerto FTP en Metasploitable 2 mediante Nmap.}}{6}{figure.16}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Uso de módulo auxiliar para verificar acceso anónimo al servicio FTP.}}{6}{figure.17}%

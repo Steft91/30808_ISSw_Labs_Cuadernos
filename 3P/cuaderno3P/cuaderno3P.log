@@ -1,0 +1,2013 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.5.6)  24 JUL 2026 23:11
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/home/effy/7moSemestre/ISSW/3P/cuaderno3P/cuaderno3P.tex
+(/home/effy/7moSemestre/ISSW/3P/cuaderno3P/cuaderno3P.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (/usr/share/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+) (/usr/share/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/02/14 v26.3 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count283
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2078.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2080.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2082.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2083.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2084.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2086.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2111.
+\U@D=\dimen149
+\l@unhyphenated=\language6
+ (/usr/share/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count284
+ (/usr/share/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex)
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 4330.
+ (/usr/share/texmf-dist/tex/generic/babel-spanish/spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks19
+\es@quotdepth=\count285
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making . an active character on input line 675.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+))
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 4.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 4.
+ (/usr/share/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+) (/usr/share/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (/usr/share/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (/usr/share/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen150
+\Gin@req@width=\dimen151
+) (/usr/share/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (/usr/share/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (/usr/share/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count286
+\Gm@cntv=\count287
+\c@Gm@tempcnt=\count288
+\Gm@bindingoffset=\dimen152
+\Gm@wd@mp=\dimen153
+\Gm@odd@mp=\dimen154
+\Gm@even@mp=\dimen155
+\Gm@layoutwidth=\dimen156
+\Gm@layoutheight=\dimen157
+\Gm@layouthoffset=\dimen158
+\Gm@layoutvoffset=\dimen159
+\Gm@dimlist=\toks21
+) (/usr/share/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+) (/usr/share/texmf-dist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box53
+\beforetitleunit=\skip51
+\aftertitleunit=\skip52
+\ttl@plus=\dimen160
+\ttl@minus=\dimen161
+\ttl@toksa=\toks22
+\titlewidth=\dimen162
+\titlewidthlast=\dimen163
+\titlewidthfirst=\dimen164
+) (/usr/share/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+\f@nch@headwidth=\skip53
+\f@nch@offset@elh=\skip54
+\f@nch@offset@erh=\skip55
+\f@nch@offset@olh=\skip56
+\f@nch@offset@orh=\skip57
+\f@nch@offset@elf=\skip58
+\f@nch@offset@erf=\skip59
+\f@nch@offset@olf=\skip60
+\f@nch@offset@orf=\skip61
+\f@nch@height=\skip62
+\f@nch@footalignment=\skip63
+\f@nch@widthL=\skip64
+\f@nch@widthC=\skip65
+\f@nch@widthR=\skip66
+\@temptokenb=\toks23
+) (/usr/share/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
+ (/usr/share/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+) (/usr/share/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (/usr/share/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+ (/usr/share/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (/usr/share/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (/usr/share/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (/usr/share/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (/usr/share/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+ (/usr/share/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (/usr/share/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+ (/usr/share/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count289
+) (/usr/share/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count290
+) (/usr/share/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen165
+\Hy@linkcounter=\count291
+\Hy@pagecounter=\count292
+ (/usr/share/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (/usr/share/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count293
+ (/usr/share/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4201.
+Package hyperref Info: Link nesting OFF on input line 4206.
+Package hyperref Info: Hyper index ON on input line 4209.
+Package hyperref Info: Plain pages OFF on input line 4216.
+Package hyperref Info: Backreferencing OFF on input line 4221.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4468.
+\c@Hy@tempcnt=\count294
+ (/usr/share/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4807.
+\XeTeXLinkMargin=\dimen166
+ (/usr/share/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (/usr/share/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count295
+\Field@Width=\dimen167
+\Fld@charsize=\dimen168
+Package hyperref Info: Hyper figures OFF on input line 6084.
+Package hyperref Info: Link nesting OFF on input line 6089.
+Package hyperref Info: Hyper index ON on input line 6092.
+Package hyperref Info: backreferencing OFF on input line 6099.
+Package hyperref Info: Link coloring OFF on input line 6104.
+Package hyperref Info: Link coloring with OCG OFF on input line 6109.
+Package hyperref Info: PDF/A mode OFF on input line 6114.
+\Hy@abspage=\count296
+\c@Item=\count297
+\c@Hfootnote=\count298
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (/usr/share/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2026-01-29 v7.01p Hyperref driver for pdfTeX
+\Fld@listcount=\count299
+\c@bookmark@seq@number=\count300
+ (/usr/share/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (/usr/share/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip67
+) (/usr/share/texmf-dist/tex/latex/csquotes/csquotes.sty
+Package: csquotes 2024-04-04 v5.2o context-sensitive quotations (JAW)
+\csq@reset=\count301
+\csq@gtype=\count302
+\csq@glevel=\count303
+\csq@qlevel=\count304
+\csq@maxlvl=\count305
+\csq@tshold=\count306
+\csq@ltx@everypar=\toks24
+ (/usr/share/texmf-dist/tex/latex/csquotes/csquotes.def
+File: csquotes.def 2024-04-04 v5.2o csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+ (/usr/share/texmf-dist/tex/latex/csquotes/csquotes.cfg
+File: csquotes.cfg 
+)) (/usr/share/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (/usr/share/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen169
+\captionmargin=\dimen170
+\caption@leftmargin=\dimen171
+\caption@rightmargin=\dimen172
+\caption@width=\dimen173
+\caption@indent=\dimen174
+\caption@parindent=\dimen175
+\caption@hangindent=\dimen176
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count307
+\c@continuedfloat=\count308
+Package caption Info: hyperref package is loaded.
+) (/usr/share/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count309
+\float@exts=\toks25
+\float@box=\box54
+\@float@everytoks=\toks26
+\@floatcapt=\box55
+) (/usr/share/texmf-dist/tex/latex/biblatex/biblatex.sty
+Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
+ (/usr/share/texmf-dist/tex/latex/logreq/logreq.sty
+Package: logreq 2010/08/04 v1.0 xml request logger
+\lrq@indent=\count310
+ (/usr/share/texmf-dist/tex/latex/logreq/logreq.def
+File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
+)) (/usr/share/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+\c@tabx@nest=\count311
+\c@listtotal=\count312
+\c@listcount=\count313
+\c@liststart=\count314
+\c@liststop=\count315
+\c@citecount=\count316
+\c@citetotal=\count317
+\c@multicitecount=\count318
+\c@multicitetotal=\count319
+\c@instcount=\count320
+\c@maxnames=\count321
+\c@minnames=\count322
+\c@maxitems=\count323
+\c@minitems=\count324
+\c@citecounter=\count325
+\c@maxcitecounter=\count326
+\c@savedcitecounter=\count327
+\c@uniquelist=\count328
+\c@uniquename=\count329
+\c@refsection=\count330
+\c@refsegment=\count331
+\c@maxextratitle=\count332
+\c@maxextratitleyear=\count333
+\c@maxextraname=\count334
+\c@maxextradate=\count335
+\c@maxextraalpha=\count336
+\c@abbrvpenalty=\count337
+\c@highnamepenalty=\count338
+\c@lownamepenalty=\count339
+\c@maxparens=\count340
+\c@parenlevel=\count341
+\blx@tempcnta=\count342
+\blx@tempcntb=\count343
+\blx@tempcntc=\count344
+\c@blx@maxsection=\count345
+\blx@maxsegment@0=\count346
+\blx@notetype=\count347
+\blx@parenlevel@text=\count348
+\blx@parenlevel@foot=\count349
+\blx@sectionciteorder@0=\count350
+\blx@sectionciteorderinternal@0=\count351
+\blx@entrysetcounter=\count352
+\blx@biblioinstance=\count353
+\labelnumberwidth=\skip68
+\labelalphawidth=\skip69
+\biblabelsep=\skip70
+\bibitemsep=\skip71
+\bibnamesep=\skip72
+\bibinitsep=\skip73
+\bibparsep=\skip74
+\bibhang=\skip75
+\blx@bcfin=\read3
+\blx@bcfout=\write3
+\blx@langwohyphens=\language7
+\c@mincomprange=\count354
+\c@maxcomprange=\count355
+\c@mincompwidth=\count356
+Package biblatex Info: Trying to load biblatex default data model...
+Package biblatex Info: ... file 'blx-dm.def' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex/blx-dm.def
+File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
+)
+Package biblatex Info: Trying to load biblatex style data model...
+Package biblatex Info: ... file 'apa.dbx' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex-apa/apa.dbx
+File: apa.dbx 2025/08/27 v9.20 APA biblatex style data model
+)
+Package biblatex Info: Trying to load biblatex custom data model...
+Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
+\c@afterword=\count357
+\c@savedafterword=\count358
+\c@annotator=\count359
+\c@savedannotator=\count360
+\c@author=\count361
+\c@savedauthor=\count362
+\c@bookauthor=\count363
+\c@savedbookauthor=\count364
+\c@commentator=\count365
+\c@savedcommentator=\count366
+\c@editor=\count367
+\c@savededitor=\count368
+\c@editora=\count369
+\c@savededitora=\count370
+\c@editorb=\count371
+\c@savededitorb=\count372
+\c@editorc=\count373
+\c@savededitorc=\count374
+\c@foreword=\count375
+\c@savedforeword=\count376
+\c@holder=\count377
+\c@savedholder=\count378
+\c@introduction=\count379
+\c@savedintroduction=\count380
+\c@namea=\count381
+\c@savednamea=\count382
+\c@nameb=\count383
+\c@savednameb=\count384
+\c@namec=\count385
+\c@savednamec=\count386
+\c@translator=\count387
+\c@savedtranslator=\count388
+\c@shortauthor=\count389
+\c@savedshortauthor=\count390
+\c@shorteditor=\count391
+\c@savedshorteditor=\count392
+\c@narrator=\count393
+\c@savednarrator=\count394
+\c@execproducer=\count395
+\c@savedexecproducer=\count396
+\c@execdirector=\count397
+\c@savedexecdirector=\count398
+\c@with=\count399
+\c@savedwith=\count400
+\c@labelname=\count401
+\c@savedlabelname=\count402
+\c@institution=\count403
+\c@savedinstitution=\count404
+\c@lista=\count405
+\c@savedlista=\count406
+\c@listb=\count407
+\c@savedlistb=\count408
+\c@listc=\count409
+\c@savedlistc=\count410
+\c@listd=\count411
+\c@savedlistd=\count412
+\c@liste=\count413
+\c@savedliste=\count414
+\c@listf=\count415
+\c@savedlistf=\count416
+\c@location=\count417
+\c@savedlocation=\count418
+\c@organization=\count419
+\c@savedorganization=\count420
+\c@origlocation=\count421
+\c@savedoriglocation=\count422
+\c@origpublisher=\count423
+\c@savedorigpublisher=\count424
+\c@publisher=\count425
+\c@savedpublisher=\count426
+\c@language=\count427
+\c@savedlanguage=\count428
+\c@origlanguage=\count429
+\c@savedoriglanguage=\count430
+\c@citation=\count431
+\c@savedcitation=\count432
+\c@pageref=\count433
+\c@savedpageref=\count434
+\shorthandwidth=\skip76
+\shortjournalwidth=\skip77
+\shortserieswidth=\skip78
+\shorttitlewidth=\skip79
+\shortauthorwidth=\skip80
+\shorteditorwidth=\skip81
+\locallabelnumberwidth=\skip82
+\locallabelalphawidth=\skip83
+\localshorthandwidth=\skip84
+\localshortjournalwidth=\skip85
+\localshortserieswidth=\skip86
+\localshorttitlewidth=\skip87
+\localshortauthorwidth=\skip88
+\localshorteditorwidth=\skip89
+Package biblatex Info: Trying to load compatibility code...
+Package biblatex Info: ... file 'blx-compat.def' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex/blx-compat.def
+File: blx-compat.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+)
+Package biblatex Info: Trying to load generic definitions...
+Package biblatex Info: ... file 'biblatex.def' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex/biblatex.def
+File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+\c@textcitecount=\count435
+\c@textcitetotal=\count436
+\c@textcitemaxnames=\count437
+\c@biburlbigbreakpenalty=\count438
+\c@biburlbreakpenalty=\count439
+\c@biburlnumpenalty=\count440
+\c@biburlucpenalty=\count441
+\c@biburllcpenalty=\count442
+\biburlbigskip=\muskip18
+\biburlnumskip=\muskip19
+\biburlucskip=\muskip20
+\biburllcskip=\muskip21
+\c@smartand=\count443
+)
+Package biblatex Info: Trying to load bibliography style 'apa'...
+Package biblatex Info: ... file 'apa.bbx' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex-apa/apa.bbx
+File: apa.bbx 2025/08/27 v9.20 APA biblatex references style
+Package biblatex Info: Trying to load bibliography style 'standard'...
+Package biblatex Info: ... file 'standard.bbx' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
+File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count444
+\c@bbx:relatedtotal=\count445
+)
+Package biblatex Info: Delimiter 'nameyeardelim' in context 'bib' already defined, overwriting.
+Package biblatex Info: Delimiter 'nameyeardelim' in context 'biblist' already defined, overwriting.
+Package biblatex Info: Delimiter 'nonameyeardelim' in context 'bib' already defined, overwriting.
+Package biblatex Info: Delimiter 'nonameyeardelim' in context 'biblist' already defined, overwriting.
+)
+Package biblatex Info: Trying to load citation style 'apa'...
+Package biblatex Info: ... file 'apa.cbx' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex-apa/apa.cbx
+File: apa.cbx 2025/08/27 v9.20 APA biblatex citation style
+Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined, overwriting.
+Package biblatex Info: Delimiter 'andothersdelim' in context '' already defined, overwriting.
+Package biblatex Info: Redefining '\fullcite'.
+Package biblatex Info: Redefining '\citeauthor'.
+Package biblatex Info: Redefining '\citeyear'.
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\cites'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\parencites'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcites'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\footcitetexts'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\smartcites'.
+Package biblatex Info: Redefining '\textcite'.
+Package biblatex Info: Redefining '\textcites'.
+)
+Package biblatex Info: Trying to load configuration file...
+Package biblatex Info: ... file 'biblatex.cfg' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex/biblatex.cfg
+File: biblatex.cfg 
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Document encoding is UTF8 ....
+ (/usr/share/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-01-19 L3 programming layer (loader) 
+ (/usr/share/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count446
+))
+Package biblatex Info: ... and expl3
+(biblatex)             2026-01-19 L3 programming layer (loader) 
+(biblatex)             is new enough (at least 2020/04/06),
+(biblatex)             setting 'casechanger=expl3'.
+ (/usr/share/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty (/usr/share/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
+))
+Package hyperref Info: Option `colorlinks' set `true' on input line 27.
+Package csquotes Info: Checking for multilingual support...
+Package csquotes Info: ... found 'babel' package.
+Package csquotes Info: Adjusting default style.
+Package csquotes Info: Redefining alias 'default' -> 'spanish'.
+ (./cuaderno3P.aux
+LaTeX Info: Redefining \. on input line 14.
+LaTeX Info: Redefining \% on input line 14.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 14.
+)
+\openout1 = `cuaderno3P.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Info: Redefining \. on input line 41.
+LaTeX Info: Redefining \% on input line 41.
+ (/usr/share/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count447
+\scratchdimen=\dimen177
+\scratchbox=\box56
+\nofMPsegments=\count448
+\nofMParguments=\count449
+\everyMPshowfont=\toks27
+\MPscratchCnt=\count450
+\MPscratchDim=\dimen178
+\MPnumerator=\count451
+\makeMPintoPDFobject=\count452
+\everyMPtoPDFconversion=\toks28
+) (/usr/share/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/share/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: letterpaper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(72.26999pt, 469.75502pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 650.43001pt, 72.26999pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=469.75502pt
+* \textheight=650.43001pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-37.0pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=44.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(/usr/share/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2025/01/14 v1.3e Standard LaTeX Color (DPC)
+ (/usr/share/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+ (/usr/share/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+Package hyperref Info: Link coloring ON on input line 41.
+ (./cuaderno3P.out) (./cuaderno3P.out)
+\@outlinefile=\write4
+\openout4 = `cuaderno3P.out'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package biblatex Info: Trying to load language 'spanish' -> 'spanish-apa'...
+Package biblatex Info: ... file 'spanish-apa.lbx' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex-apa/spanish-apa.lbx
+File: spanish-apa.lbx 2025/08/27 v9.20 APA biblatex localisation
+Package biblatex Info: Trying to load language 'spanish'...
+Package biblatex Info: ... file 'spanish.lbx' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex/lbx/spanish.lbx
+File: spanish.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
+)
+Package biblatex Info: Trying to load language 'spanish'...
+Package biblatex Info: ... file 'spanish.lbx' found.
+ (/usr/share/texmf-dist/tex/latex/biblatex/lbx/spanish.lbx
+File: spanish.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
+))
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Automatic encoding selection.
+(biblatex)             Assuming data encoding 'utf8'.
+\openout3 = `cuaderno3P.bcf'.
+
+Package biblatex Info: Trying to load bibliographic data...
+Package biblatex Info: ... file 'cuaderno3P.bbl' found.
+ (./cuaderno3P.bbl)
+Package biblatex Info: Reference section=0 on input line 41.
+Package biblatex Info: Reference segment=0 on input line 41.
+<img/espe.png, id=506, 471.7625pt x 426.59375pt>
+File: img/espe.png Graphic file (type png)
+<use img/espe.png>
+Package pdftex.def Info: img/espe.png  used on input line 50.
+(pdftex.def)             Requested size: 234.8775pt x 212.39156pt.
+ [1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map} <./img/espe.png>] (./cuaderno3P.toc
+LaTeX Info: Redefining \sptext on input line 1.
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 3.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.36 ...ridad perimetral}{27}{subsubsection.3.3.8}
+                                                  % [1{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[2]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[3])
+\tf@toc=\write5
+\openout5 = `cuaderno3P.toc'.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[4]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[5]
+Underfull \hbox (badness 1596) in paragraph at lines 117--117
+[]\OT1/cmr/m/n/12 Contrase~na, to-ken o
+ []
+
+<img/identificacion_autenticacion.png, id=666, 513.41812pt x 237.13594pt>
+File: img/identificacion_autenticacion.png Graphic file (type png)
+<use img/identificacion_autenticacion.png>
+Package pdftex.def Info: img/identificacion_autenticacion.png  used on input line 126.
+(pdftex.def)             Requested size: 234.8775pt x 108.48318pt.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[6]
+<img/control_acceso_usuarios.png, id=677, 505.89pt x 237.13594pt>
+File: img/control_acceso_usuarios.png Graphic file (type png)
+<use img/control_acceso_usuarios.png>
+Package pdftex.def Info: img/control_acceso_usuarios.png  used on input line 158.
+(pdftex.def)             Requested size: 234.8775pt x 110.10062pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[7 <./img/identificacion_autenticacion.png>]
+<img/modelos_dac_mac_rbac.png, id=687, 515.67656pt x 258.9675pt>
+File: img/modelos_dac_mac_rbac.png Graphic file (type png)
+<use img/modelos_dac_mac_rbac.png>
+Package pdftex.def Info: img/modelos_dac_mac_rbac.png  used on input line 192.
+(pdftex.def)             Requested size: 234.8775pt x 117.95288pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[8 <./img/control_acceso_usuarios.png>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[9 <./img/modelos_dac_mac_rbac.png>]
+<img/ciso_funciones.png, id=706, 503.63156pt x 255.95625pt>
+File: img/ciso_funciones.png Graphic file (type png)
+<use img/ciso_funciones.png>
+Package pdftex.def Info: img/ciso_funciones.png  used on input line 234.
+(pdftex.def)             Requested size: 234.8775pt x 119.36992pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[10 <./img/ciso_funciones.png>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[11]
+<img/reflexion_sabiduria_salomon.png, id=719, 423.08063pt x 236.38312pt>
+File: img/reflexion_sabiduria_salomon.png Graphic file (type png)
+<use img/reflexion_sabiduria_salomon.png>
+Package pdftex.def Info: img/reflexion_sabiduria_salomon.png  used on input line 307.
+(pdftex.def)             Requested size: 305.33789pt x 170.60329pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[12]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[13 <./img/reflexion_sabiduria_salomon.png>]
+<img/protocolos_criptograficos.png, id=735, 308.65312pt x 235.63031pt>
+File: img/protocolos_criptograficos.png Graphic file (type png)
+<use img/protocolos_criptograficos.png>
+Package pdftex.def Info: img/protocolos_criptograficos.png  used on input line 357.
+(pdftex.def)             Requested size: 234.8775pt x 179.31459pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[14 <./img/protocolos_criptograficos.png>]
+<img/autenticacion_usuarios.png, id=743, 517.935pt x 255.20343pt>
+File: img/autenticacion_usuarios.png Graphic file (type png)
+<use img/autenticacion_usuarios.png>
+Package pdftex.def Info: img/autenticacion_usuarios.png  used on input line 385.
+(pdftex.def)             Requested size: 234.8775pt x 115.73222pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[15 <./img/autenticacion_usuarios.png>]
+<img/tls_ssl_funcionamiento.png, id=755, 292.84406pt x 235.63031pt>
+File: img/tls_ssl_funcionamiento.png Graphic file (type png)
+<use img/tls_ssl_funcionamiento.png>
+Package pdftex.def Info: img/tls_ssl_funcionamiento.png  used on input line 438.
+(pdftex.def)             Requested size: 234.8775pt x 188.99707pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[16]
+<img/selinux_control_acceso.png, id=766, 499.8675pt x 255.20343pt>
+File: img/selinux_control_acceso.png Graphic file (type png)
+<use img/selinux_control_acceso.png>
+Package pdftex.def Info: img/selinux_control_acceso.png  used on input line 469.
+(pdftex.def)             Requested size: 234.8775pt x 119.91447pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[17 <./img/tls_ssl_funcionamiento.png>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[18 <./img/selinux_control_acceso.png>]
+<img/reflexion_decisiones_integridad.png, id=780, 268.75406pt x 416.30531pt>
+File: img/reflexion_decisiones_integridad.png Graphic file (type png)
+<use img/reflexion_decisiones_integridad.png>
+Package pdftex.def Info: img/reflexion_decisiones_integridad.png  used on input line 521.
+(pdftex.def)             Requested size: 187.89914pt x 291.06235pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[19]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[20 <./img/reflexion_decisiones_integridad.png (PNG copy)>]
+<img/evolucion_ssl_tls.png, id=793, 280.04625pt x 416.30531pt>
+File: img/evolucion_ssl_tls.png Graphic file (type png)
+<use img/evolucion_ssl_tls.png>
+Package pdftex.def Info: img/evolucion_ssl_tls.png  used on input line 554.
+(pdftex.def)             Requested size: 187.89914pt x 279.336pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[21 <./img/evolucion_ssl_tls.png (PNG copy)>]
+Underfull \hbox (badness 2134) in paragraph at lines 575--575
+[]\OT1/cmr/m/n/12 Puede ad-mi-tir op-cio-nes
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[22]
+<img/kerberos_sso.png, id=808, 289.08pt x 416.30531pt>
+File: img/kerberos_sso.png Graphic file (type png)
+<use img/kerberos_sso.png>
+Package pdftex.def Info: img/kerberos_sso.png  used on input line 615.
+(pdftex.def)             Requested size: 187.89914pt x 270.59525pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[23 <./img/kerberos_sso.png (PNG copy)>]
+<img/seguridad_redes.png, id=815, 236.38312pt x 416.30531pt>
+File: img/seguridad_redes.png Graphic file (type png)
+<use img/seguridad_redes.png>
+Package pdftex.def Info: img/seguridad_redes.png  used on input line 638.
+(pdftex.def)             Requested size: 187.89914pt x 330.92303pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[24 <./img/seguridad_redes.png (PNG copy)>]
+<img/ciberseguridad_ciberdefensa.png, id=824, 319.1925pt x 394.47375pt>
+File: img/ciberseguridad_ciberdefensa.png Graphic file (type png)
+<use img/ciberseguridad_ciberdefensa.png>
+Package pdftex.def Info: img/ciberseguridad_ciberdefensa.png  used on input line 668.
+(pdftex.def)             Requested size: 187.89914pt x 232.21382pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[25 <./img/ciberseguridad_ciberdefensa.png (PNG copy)>]
+<img/modelos_nube.png, id=833, 319.1925pt x 394.47375pt>
+File: img/modelos_nube.png Graphic file (type png)
+<use img/modelos_nube.png>
+Package pdftex.def Info: img/modelos_nube.png  used on input line 694.
+(pdftex.def)             Requested size: 187.89914pt x 232.21382pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[26 <./img/modelos_nube.png (PNG copy)>]
+<img/capas_seguridad_perimetral.png, id=842, 435.12563pt x 383.93437pt>
+File: img/capas_seguridad_perimetral.png Graphic file (type png)
+<use img/capas_seguridad_perimetral.png>
+Package pdftex.def Info: img/capas_seguridad_perimetral.png  used on input line 725.
+(pdftex.def)             Requested size: 234.8775pt x 207.25116pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[27 <./img/capas_seguridad_perimetral.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[28]
+<img/reflexion_bill_gates_innovacion.png, id=854, 327.47343pt x 388.45125pt>
+File: img/reflexion_bill_gates_innovacion.png Graphic file (type png)
+<use img/reflexion_bill_gates_innovacion.png>
+Package pdftex.def Info: img/reflexion_bill_gates_innovacion.png  used on input line 768.
+(pdftex.def)             Requested size: 234.8775pt x 278.61183pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[29 <./img/reflexion_bill_gates_innovacion.png (PNG copy)>]
+<img/seguridad_perimetral.png, id=861, 383.93437pt x 388.45125pt>
+File: img/seguridad_perimetral.png Graphic file (type png)
+<use img/seguridad_perimetral.png>
+Package pdftex.def Info: img/seguridad_perimetral.png  used on input line 796.
+(pdftex.def)             Requested size: 234.8775pt x 237.64247pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[30 <./img/seguridad_perimetral.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[31]
+<img/evolucion_firewall_ngfw.png, id=878, 361.35pt x 395.97937pt>
+File: img/evolucion_firewall_ngfw.png Graphic file (type png)
+<use img/evolucion_firewall_ngfw.png>
+Package pdftex.def Info: img/evolucion_firewall_ngfw.png  used on input line 852.
+(pdftex.def)             Requested size: 234.8775pt x 257.38959pt.
+
+Underfull \hbox (badness 4156) in paragraph at lines 872--872
+[]\OT1/cmr/m/n/12 Nunca con-fiar au-tom^^Sati-ca-
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[32 <./img/evolucion_firewall_ngfw.png (PNG copy)>]
+<img/modelo_zero_trust.png, id=888, 331.2375pt x 395.97937pt>
+File: img/modelo_zero_trust.png Graphic file (type png)
+<use img/modelo_zero_trust.png>
+Package pdftex.def Info: img/modelo_zero_trust.png  used on input line 884.
+(pdftex.def)             Requested size: 234.8775pt x 280.78479pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[33 <./img/modelo_zero_trust.png (PNG copy)>]
+<img/zero_trust_google.png, id=895, 358.33875pt x 388.45125pt>
+File: img/zero_trust_google.png Graphic file (type png)
+<use img/zero_trust_google.png>
+Package pdftex.def Info: img/zero_trust_google.png  used on input line 911.
+(pdftex.def)             Requested size: 234.8775pt x 254.6182pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[34 <./img/zero_trust_google.png (PNG copy)>]
+<img/tendencias_ciberseguridad.png, id=903, 381.67593pt x 395.97937pt>
+File: img/tendencias_ciberseguridad.png Graphic file (type png)
+<use img/tendencias_ciberseguridad.png>
+Package pdftex.def Info: img/tendencias_ciberseguridad.png  used on input line 951.
+(pdftex.def)             Requested size: 281.85587pt x 292.42802pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[35]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[36 <./img/tendencias_ciberseguridad.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[37]
+<img/reflexion_dones_responsabilidad.png, id=921, 331.2375pt x 294.34969pt>
+File: img/reflexion_dones_responsabilidad.png Graphic file (type png)
+<use img/reflexion_dones_responsabilidad.png>
+Package pdftex.def Info: img/reflexion_dones_responsabilidad.png  used on input line 1031.
+(pdftex.def)             Requested size: 234.8775pt x 208.72025pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[38]
+<img/defensa_en_profundidad.png, id=928, 379.4175pt x 294.34969pt>
+File: img/defensa_en_profundidad.png Graphic file (type png)
+<use img/defensa_en_profundidad.png>
+Package pdftex.def Info: img/defensa_en_profundidad.png  used on input line 1064.
+(pdftex.def)             Requested size: 234.8775pt x 182.22093pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[39 <./img/reflexion_dones_responsabilidad.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[40 <./img/defensa_en_profundidad.png (PNG copy)>]
+<img/ids_ips_funcionamiento.png, id=941, 356.0803pt x 294.34969pt>
+File: img/ids_ips_funcionamiento.png Graphic file (type png)
+<use img/ids_ips_funcionamiento.png>
+Package pdftex.def Info: img/ids_ips_funcionamiento.png  used on input line 1095.
+(pdftex.def)             Requested size: 234.8775pt x 194.15909pt.
+<img/snort_arquitectura.png, id=942, 340.27126pt x 234.1247pt>
+File: img/snort_arquitectura.png Graphic file (type png)
+<use img/snort_arquitectura.png>
+Package pdftex.def Info: img/snort_arquitectura.png  used on input line 1125.
+(pdftex.def)             Requested size: 281.85587pt x 193.94118pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[41 <./img/ids_ips_funcionamiento.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[42 <./img/snort_arquitectura.png (PNG copy)>]
+<img/firewall_ngfw_waf.png, id=958, 376.40625pt x 234.1247pt>
+File: img/firewall_ngfw_waf.png Graphic file (type png)
+<use img/firewall_ngfw_waf.png>
+Package pdftex.def Info: img/firewall_ngfw_waf.png  used on input line 1157.
+(pdftex.def)             Requested size: 234.8775pt x 146.09892pt.
+<img/siem_funcionamiento.png, id=960, 356.83313pt x 234.1247pt>
+File: img/siem_funcionamiento.png Graphic file (type png)
+<use img/siem_funcionamiento.png>
+Package pdftex.def Info: img/siem_funcionamiento.png  used on input line 1187.
+(pdftex.def)             Requested size: 281.85587pt x 184.93861pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[43 <./img/firewall_ngfw_waf.png (PNG copy)>]
+<img/dpi_paquetes.png, id=970, 368.87813pt x 279.29344pt>
+File: img/dpi_paquetes.png Graphic file (type png)
+<use img/dpi_paquetes.png>
+Package pdftex.def Info: img/dpi_paquetes.png  used on input line 1219.
+(pdftex.def)             Requested size: 328.82707pt x 248.9667pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[44 <./img/siem_funcionamiento.png (PNG copy)>]
+<img/utm_seguridad.png, id=979, 336.50719pt x 279.29344pt>
+File: img/utm_seguridad.png Graphic file (type png)
+<use img/utm_seguridad.png>
+Package pdftex.def Info: img/utm_seguridad.png  used on input line 1226.
+(pdftex.def)             Requested size: 328.82707pt x 272.92155pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[45 <./img/dpi_paquetes.png (PNG copy)> <./img/utm_seguridad.png (PNG copy)>]
+<img/seguridad_endpoint.png, id=986, 368.87813pt x 277.78781pt>
+File: img/seguridad_endpoint.png Graphic file (type png)
+<use img/seguridad_endpoint.png>
+Package pdftex.def Info: img/seguridad_endpoint.png  used on input line 1256.
+(pdftex.def)             Requested size: 281.85587pt x 212.25264pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[46 <./img/seguridad_endpoint.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[47]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[48]
+<img/reflexion_mejor_version.png, id=1005, 361.35pt x 271.76532pt>
+File: img/reflexion_mejor_version.png Graphic file (type png)
+<use img/reflexion_mejor_version.png>
+Package pdftex.def Info: img/reflexion_mejor_version.png  used on input line 1338.
+(pdftex.def)             Requested size: 338.22418pt x 254.37297pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[49 <./img/reflexion_mejor_version.png (PNG copy)>]
+<img/seguridad_aplicaciones_web.png, id=1012, 367.3725pt x 271.76532pt>
+File: img/seguridad_aplicaciones_web.png Graphic file (type png)
+<use img/seguridad_aplicaciones_web.png>
+Package pdftex.def Info: img/seguridad_aplicaciones_web.png  used on input line 1370.
+(pdftex.def)             Requested size: 352.31625pt x 260.64706pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[50 <./img/seguridad_aplicaciones_web.png (PNG copy)>]
+Underfull \hbox (badness 1325) in paragraph at lines 1398--1398
+[]\OT1/cmr/m/n/12 Security Log-ging and Aler-ting
+ []
+
+<img/owasp_top10.png, id=1022, 353.06906pt x 271.76532pt>
+File: img/owasp_top10.png Graphic file (type png)
+<use img/owasp_top10.png>
+Package pdftex.def Info: img/owasp_top10.png  used on input line 1407.
+(pdftex.def)             Requested size: 413.3867pt x 318.19635pt.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[51]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[52 <./img/owasp_top10.png (PNG copy)>]
+<img/waf_funcionamiento.png, id=1036, 359.09157pt x 263.48438pt>
+File: img/waf_funcionamiento.png Graphic file (type png)
+<use img/waf_funcionamiento.png>
+Package pdftex.def Info: img/waf_funcionamiento.png  used on input line 1436.
+(pdftex.def)             Requested size: 403.9896pt x 296.45134pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[53 <./img/waf_funcionamiento.png (PNG copy)>]
+<img/nist_ssdf.png, id=1045, 365.11406pt x 263.48438pt>
+File: img/nist_ssdf.png Graphic file (type png)
+<use img/nist_ssdf.png>
+Package pdftex.def Info: img/nist_ssdf.png  used on input line 1468.
+(pdftex.def)             Requested size: 403.9896pt x 291.55042pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[54 <./img/nist_ssdf.png (PNG copy)>]
+<img/ssdlc_ciclo.png, id=1055, 352.31625pt x 263.48438pt>
+File: img/ssdlc_ciclo.png Graphic file (type png)
+<use img/ssdlc_ciclo.png>
+Package pdftex.def Info: img/ssdlc_ciclo.png  used on input line 1499.
+(pdftex.def)             Requested size: 281.85587pt x 210.78777pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[55 <./img/ssdlc_ciclo.png (PNG copy)>]
+<img/pipeline_cicd_seguro.png, id=1064, 362.85562pt x 272.51813pt>
+File: img/pipeline_cicd_seguro.png Graphic file (type png)
+<use img/pipeline_cicd_seguro.png>
+Package pdftex.def Info: img/pipeline_cicd_seguro.png  used on input line 1531.
+(pdftex.def)             Requested size: 413.3867pt x 310.47429pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[56 <./img/pipeline_cicd_seguro.png (PNG copy)>]
+<img/devsecops.png, id=1073, 368.87813pt x 272.51813pt>
+File: img/devsecops.png Graphic file (type png)
+<use img/devsecops.png>
+Package pdftex.def Info: img/devsecops.png  used on input line 1560.
+(pdftex.def)             Requested size: 328.82707pt x 242.92708pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[57 <./img/devsecops.png (PNG copy)>]
+<img/sql_injection.png, id=1081, 351.56343pt x 272.51813pt>
+File: img/sql_injection.png Graphic file (type png)
+<use img/sql_injection.png>
+Package pdftex.def Info: img/sql_injection.png  used on input line 1589.
+(pdftex.def)             Requested size: 328.82707pt x 254.89047pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[58 <./img/sql_injection.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[59]
+<img/reflexion_where_the_hell_is_matt.png, id=1092, 633.11531pt x 439.6425pt>
+File: img/reflexion_where_the_hell_is_matt.png Graphic file (type png)
+<use img/reflexion_where_the_hell_is_matt.png>
+Package pdftex.def Info: img/reflexion_where_the_hell_is_matt.png  used on input line 1640.
+(pdftex.def)             Requested size: 281.85587pt x 195.72415pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[60 <./img/reflexion_where_the_hell_is_matt.png>]
+<img/sgsi_componentes.png, id=1104, 402.00188pt x 317.68687pt>
+File: img/sgsi_componentes.png Graphic file (type png)
+<use img/sgsi_componentes.png>
+Package pdftex.def Info: img/sgsi_componentes.png  used on input line 1675.
+(pdftex.def)             Requested size: 328.82707pt x 259.85535pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[61 <./img/sgsi_componentes.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[62]
+<img/niveles_seguridad_sgsi.png, id=1117, 307.90031pt x 317.68687pt>
+File: img/niveles_seguridad_sgsi.png Graphic file (type png)
+<use img/niveles_seguridad_sgsi.png>
+Package pdftex.def Info: img/niveles_seguridad_sgsi.png  used on input line 1724.
+(pdftex.def)             Requested size: 281.85587pt x 290.83574pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[63 <./img/niveles_seguridad_sgsi.png (PNG copy)>]
+<img/iso27000_familia.png, id=1126, 362.85562pt x 317.68687pt>
+File: img/iso27000_familia.png Graphic file (type png)
+<use img/iso27000_familia.png>
+Package pdftex.def Info: img/iso27000_familia.png  used on input line 1755.
+(pdftex.def)             Requested size: 328.82707pt x 287.89816pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[64 <./img/iso27000_familia.png (PNG copy)>]
+<img/nist_csf_funciones.png, id=1135, 395.22656pt x 246.1697pt>
+File: img/nist_csf_funciones.png Graphic file (type png)
+<use img/nist_csf_funciones.png>
+Package pdftex.def Info: img/nist_csf_funciones.png  used on input line 1785.
+(pdftex.def)             Requested size: 403.9896pt x 251.63065pt.
+
+Underfull \hbox (badness 1924) in paragraph at lines 1804--1804
+[]\OT1/cmr/m/n/12 Apoyar la im-ple-men-ta-ci^^Son
+ []
+
+
+Underfull \hbox (badness 1436) in paragraph at lines 1804--1804
+\OT1/cmr/m/n/12 ber-se-gu-ri-dad y ges-ti^^Son de
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[65 <./img/nist_csf_funciones.png (PNG copy)>]
+<img/comparacion_iso27002_nist.png, id=1143, 295.1025pt x 246.1697pt>
+File: img/comparacion_iso27002_nist.png Graphic file (type png)
+<use img/comparacion_iso27002_nist.png>
+Package pdftex.def Info: img/comparacion_iso27002_nist.png  used on input line 1815.
+(pdftex.def)             Requested size: 281.85587pt x 235.12572pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[66 <./img/comparacion_iso27002_nist.png (PNG copy)>]
+<img/magerit_riesgos.png, id=1151, 387.69844pt x 246.1697pt>
+File: img/magerit_riesgos.png Graphic file (type png)
+<use img/magerit_riesgos.png>
+Package pdftex.def Info: img/magerit_riesgos.png  used on input line 1846.
+(pdftex.def)             Requested size: 403.9896pt x 256.51752pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[67 <./img/magerit_riesgos.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[68]
+<img/reflexion_hijo_prodigo.png, id=1162, 347.04657pt x 258.9675pt>
+File: img/reflexion_hijo_prodigo.png Graphic file (type png)
+<use img/reflexion_hijo_prodigo.png>
+Package pdftex.def Info: img/reflexion_hijo_prodigo.png  used on input line 1895.
+(pdftex.def)             Requested size: 338.22418pt x 252.39151pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[69 <./img/reflexion_hijo_prodigo.png (PNG copy)>]
+<img/cis_controls.png, id=1170, 359.84438pt x 258.9675pt>
+File: img/cis_controls.png Graphic file (type png)
+<use img/cis_controls.png>
+Package pdftex.def Info: img/cis_controls.png  used on input line 1928.
+(pdftex.def)             Requested size: 403.9896pt x 290.76077pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[70 <./img/cis_controls.png (PNG copy)>]
+<img/informatica_forense.png, id=1177, 373.395pt x 258.9675pt>
+File: img/informatica_forense.png Graphic file (type png)
+<use img/informatica_forense.png>
+Package pdftex.def Info: img/informatica_forense.png  used on input line 1956.
+(pdftex.def)             Requested size: 281.85587pt x 195.48961pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[71 <./img/informatica_forense.png (PNG copy)>]
+<img/mitigacion_ataques_redes.png, id=1185, 340.27126pt x 267.24844pt>
+File: img/mitigacion_ataques_redes.png Graphic file (type png)
+<use img/mitigacion_ataques_redes.png>
+Package pdftex.def Info: img/mitigacion_ataques_redes.png  used on input line 1986.
+(pdftex.def)             Requested size: 281.85587pt x 221.3798pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[72 <./img/mitigacion_ataques_redes.png (PNG copy)>]
+<img/metasploit_modulos.png, id=1194, 356.0803pt x 267.24844pt>
+File: img/metasploit_modulos.png Graphic file (type png)
+<use img/metasploit_modulos.png>
+Package pdftex.def Info: img/metasploit_modulos.png  used on input line 2015.
+(pdftex.def)             Requested size: 281.85587pt x 211.54805pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[73 <./img/metasploit_modulos.png (PNG copy)>]
+<img/cve_identificacion.png, id=1202, 379.4175pt x 267.24844pt>
+File: img/cve_identificacion.png Graphic file (type png)
+<use img/cve_identificacion.png>
+Package pdftex.def Info: img/cve_identificacion.png  used on input line 2045.
+(pdftex.def)             Requested size: 328.82707pt x 231.61937pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[74 <./img/cve_identificacion.png (PNG copy)>]
+<img/dvwa_entorno.png, id=1210, 338.01282pt x 267.24844pt>
+File: img/dvwa_entorno.png Graphic file (type png)
+<use img/dvwa_entorno.png>
+Package pdftex.def Info: img/dvwa_entorno.png  used on input line 2074.
+(pdftex.def)             Requested size: 328.82707pt x 259.99324pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[75 <./img/dvwa_entorno.png (PNG copy)>]
+<img/owasp_zap_proxy.png, id=1218, 368.1253pt x 267.24844pt>
+File: img/owasp_zap_proxy.png Graphic file (type png)
+<use img/owasp_zap_proxy.png>
+Package pdftex.def Info: img/owasp_zap_proxy.png  used on input line 2126.
+(pdftex.def)             Requested size: 328.82707pt x 238.73526pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[76]
+Underfull \hbox (badness 10000) in paragraph at lines 2143--2143
+[]\OT1/cmr/bx/n/12 Herramienta o en-
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[77 <./img/owasp_zap_proxy.png (PNG copy)>]
+<img/juice_shop_entorno.png, id=1233, 371.13657pt x 267.24844pt>
+File: img/juice_shop_entorno.png Graphic file (type png)
+<use img/juice_shop_entorno.png>
+Package pdftex.def Info: img/juice_shop_entorno.png  used on input line 2156.
+(pdftex.def)             Requested size: 328.82707pt x 236.78604pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[78 <./img/juice_shop_entorno.png (PNG copy)>]
+<img/reflexion_confianza_fortaleza.png, id=1240, 350.81062pt x 400.49625pt>
+File: img/reflexion_confianza_fortaleza.png Graphic file (type png)
+<use img/reflexion_confianza_fortaleza.png>
+Package pdftex.def Info: img/reflexion_confianza_fortaleza.png  used on input line 2205.
+(pdftex.def)             Requested size: 281.85587pt x 321.79686pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[79]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[80 <./img/reflexion_confianza_fortaleza.png (PNG copy)>]
+<img/inteligencia_amenazas.png, id=1255, 366.61969pt x 400.49625pt>
+File: img/inteligencia_amenazas.png Graphic file (type png)
+<use img/inteligencia_amenazas.png>
+Package pdftex.def Info: img/inteligencia_amenazas.png  used on input line 2246.
+(pdftex.def)             Requested size: 281.85587pt x 307.91862pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[81 <./img/inteligencia_amenazas.png (PNG copy)>]
+<img/flujo_threat_intelligence.png, id=1262, 368.87813pt x 400.49625pt>
+File: img/flujo_threat_intelligence.png Graphic file (type png)
+<use img/flujo_threat_intelligence.png>
+Package pdftex.def Info: img/flujo_threat_intelligence.png  used on input line 2274.
+(pdftex.def)             Requested size: 281.85587pt x 306.01196pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[82 <./img/flujo_threat_intelligence.png (PNG copy)>]
+<img/threat_hunting_automatizado.png, id=1271, 353.82187pt x 400.49625pt>
+File: img/threat_hunting_automatizado.png Graphic file (type png)
+<use img/threat_hunting_automatizado.png>
+Package pdftex.def Info: img/threat_hunting_automatizado.png  used on input line 2293.
+(pdftex.def)             Requested size: 281.85587pt x 319.04077pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[83 <./img/threat_hunting_automatizado.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[84]
+<img/identity_posture_security.png, id=1287, 353.82187pt x 400.49625pt>
+File: img/identity_posture_security.png Graphic file (type png)
+<use img/identity_posture_security.png>
+Package pdftex.def Info: img/identity_posture_security.png  used on input line 2349.
+(pdftex.def)             Requested size: 281.85587pt x 319.04077pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[85 <./img/identity_posture_security.png (PNG copy)>]
+<img/gestion_identidades.png, id=1294, 356.83313pt x 400.49625pt>
+File: img/gestion_identidades.png Graphic file (type png)
+<use img/gestion_identidades.png>
+Package pdftex.def Info: img/gestion_identidades.png  used on input line 2374.
+(pdftex.def)             Requested size: 281.85587pt x 316.35802pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[86 <./img/gestion_identidades.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[87]
+<img/reflexion_estudio_constancia.png, id=1305, 265.74281pt x 392.96812pt>
+File: img/reflexion_estudio_constancia.png Graphic file (type png)
+<use img/reflexion_estudio_constancia.png>
+Package pdftex.def Info: img/reflexion_estudio_constancia.png  used on input line 2411.
+(pdftex.def)             Requested size: 234.8775pt x 347.33604pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[88 <./img/reflexion_estudio_constancia.png (PNG copy)>]
+<img/exposiciones_ciberseguridad.png, id=1311, 265.74281pt x 396.7322pt>
+File: img/exposiciones_ciberseguridad.png Graphic file (type png)
+<use img/exposiciones_ciberseguridad.png>
+Package pdftex.def Info: img/exposiciones_ciberseguridad.png  used on input line 2440.
+(pdftex.def)             Requested size: 281.85587pt x 420.82469pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[89 <./img/exposiciones_ciberseguridad.png (PNG copy)>]
+<img/ciberespacio_ciberdefensa.png, id=1320, 265.74281pt x 392.96812pt>
+File: img/ciberespacio_ciberdefensa.png Graphic file (type png)
+<use img/ciberespacio_ciberdefensa.png>
+Package pdftex.def Info: img/ciberespacio_ciberdefensa.png  used on input line 2473.
+(pdftex.def)             Requested size: 281.85587pt x 416.83203pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[90]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[91 <./img/ciberespacio_ciberdefensa.png (PNG copy)>]
+<img/file_integrity_monitoring.png, id=1333, 265.74281pt x 396.7322pt>
+File: img/file_integrity_monitoring.png Graphic file (type png)
+<use img/file_integrity_monitoring.png>
+Package pdftex.def Info: img/file_integrity_monitoring.png  used on input line 2528.
+(pdftex.def)             Requested size: 281.85587pt x 420.82469pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[92]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[93 <./img/file_integrity_monitoring.png (PNG copy)>]
+<img/seguridad_nube_devsecops.png, id=1347, 265.74281pt x 396.7322pt>
+File: img/seguridad_nube_devsecops.png Graphic file (type png)
+<use img/seguridad_nube_devsecops.png>
+Package pdftex.def Info: img/seguridad_nube_devsecops.png  used on input line 2558.
+(pdftex.def)             Requested size: 234.8775pt x 350.66302pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[94 <./img/seguridad_nube_devsecops.png (PNG copy)>]
+<img/riesgo_dependencias_python.png, id=1355, 265.74281pt x 396.7322pt>
+File: img/riesgo_dependencias_python.png Graphic file (type png)
+<use img/riesgo_dependencias_python.png>
+Package pdftex.def Info: img/riesgo_dependencias_python.png  used on input line 2590.
+(pdftex.def)             Requested size: 234.8775pt x 350.66302pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[95]
+Underfull \hbox (badness 2020) in paragraph at lines 2610--2610
+[]\OT1/cmr/m/n/12 Necesita al-ta dis-po-ni-bi-li-dad y con-fian-za
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[96 <./img/riesgo_dependencias_python.png (PNG copy)>]
+<img/blockchain_votaciones.png, id=1367, 265.74281pt x 396.7322pt>
+File: img/blockchain_votaciones.png Graphic file (type png)
+<use img/blockchain_votaciones.png>
+Package pdftex.def Info: img/blockchain_votaciones.png  used on input line 2619.
+(pdftex.def)             Requested size: 234.8775pt x 350.66302pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[97 <./img/blockchain_votaciones.png (PNG copy)>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[98] (./cuaderno3P.aux
+LaTeX Info: Redefining \sptext on input line 14.
+LaTeX Info: Redefining \. on input line 14.
+LaTeX Info: Redefining \% on input line 14.
+)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+Package rerunfilecheck Info: File `cuaderno3P.out' has not changed.
+(rerunfilecheck)             Checksum: 0F79242BA4A458DC59CD90E120767E66;24329.
+Package logreq Info: Writing requests to 'cuaderno3P.run.xml'.
+\openout1 = `cuaderno3P.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 22213 strings out of 469453
+ 403268 string characters out of 5469038
+ 1331692 words of memory out of 5000000
+ 50286 multiletter control sequences out of 15000+600000
+ 632871 words of font info for 57 fonts, out of 8000000 for 9000
+ 40 hyphenation exceptions out of 8191
+ 75i,13n,79p,892b,2811s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{cite.0@upadhyaya2025posture} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@aragones2022threathunting} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@anchala2024incidentes} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@putra2024owaspzap} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@mell2002cve} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@diaz2025pythonvulnerabilidades} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@disterer2013iso} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@martelo2015sgsi} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@myrbakken2017devsecops} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@ghaleb2026cicd} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@devicente2019ssdlc} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@shen2013nist} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@li2020owasp} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@fredj2020owasp} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@jimenez2025endpoints} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@bremler2014dpi} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@lopez2023siem} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@flanigan2018zerotrust} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@liang2022firewalls} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@molina2009firewall} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@arellano2005seguridadperimetral} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@villacis2022ciberseguridad} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@oppliger2023ssl} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@radha2012sso} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@gutierrez2003protocolos} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@karanja2017ciso} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@mayer2006selinux} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@jin2012abac} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.0@chinchilla2020identificacion} has been referenced but does not exist, replaced by a fixed one
+
+</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
+Output written on cuaderno3P.pdf (99 pages, 16773256 bytes).
+PDF statistics:
+ 1495 PDF objects out of 1728 (max. 8388607)
+ 1288 compressed objects within 13 object streams
+ 395 named destinations out of 1000 (max. 500000)
+ 1351 words of extra memory for PDF output out of 10000 (max. 10000000)
+

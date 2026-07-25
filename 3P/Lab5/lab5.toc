@@ -1,0 +1,30 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {section}{\numberline {II}Objetivos}{1}{section.2}%
+\contentsline {subsection}{\numberline {\mbox {II-A}}Objetivo General}{1}{subsection.2.1}%
+\contentsline {subsection}{\numberline {\mbox {II-B}}Objetivos Específicos}{1}{subsection.2.2}%
+\contentsline {section}{\numberline {III}Topología de Prueba}{1}{section.3}%
+\contentsline {section}{\numberline {IV}Marco Teórico}{1}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Firewall en Linux}{1}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Filtrado de tráfico y puertos}{2}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}UFW}{2}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}iptables}{3}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Pruebas de seguridad con Kali Linux}{3}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Nmap, Nikto y hping3}{4}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Buenas prácticas en configuración de firewall}{4}{subsection.4.7}%
+\contentsline {section}{\numberline {V}Desarrollo}{4}{section.5}%
+\contentsline {subsection}{\numberline {\mbox {V-A}}Preparación del entorno virtual}{4}{subsection.5.1}%
+\contentsline {subsection}{\numberline {\mbox {V-B}}Configuración del firewall con UFW en Ubuntu Desktop}{4}{subsection.5.2}%
+\contentsline {subsubsection}{\numberline {\mbox {V-B}1}Instalación de UFW}{4}{subsubsection.5.2.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-B}2}Configuración de reglas básicas en UFW}{4}{subsubsection.5.2.2}%
+\contentsline {subsection}{\numberline {\mbox {V-C}}Configuración del firewall con iptables en Ubuntu Server}{5}{subsection.5.3}%
+\contentsline {subsubsection}{\numberline {\mbox {V-C}1}Instalación de iptables}{5}{subsubsection.5.3.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-C}2}Configuración de reglas básicas de filtrado}{5}{subsubsection.5.3.2}%
+\contentsline {subsubsection}{\numberline {\mbox {V-C}3}Persistencia de reglas}{5}{subsubsection.5.3.3}%
+\contentsline {subsection}{\numberline {\mbox {V-D}}Simulación de pruebas desde Kali Linux}{5}{subsection.5.4}%
+\contentsline {subsubsection}{\numberline {\mbox {V-D}1}Escaneo de puertos con Nmap}{5}{subsubsection.5.4.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-D}2}Análisis del servidor web con Nikto}{6}{subsubsection.5.4.2}%
+\contentsline {subsubsection}{\numberline {\mbox {V-D}3}Generación de tráfico con hping3}{6}{subsubsection.5.4.3}%
+\contentsline {subsection}{\numberline {\mbox {V-E}}Configuración adicional de reglas en iptables}{6}{subsection.5.5}%
+\contentsline {section}{\numberline {VI}Análisis de resultados}{6}{section.6}%
+\contentsline {section}{\numberline {VII}Conclusiones}{7}{section.7}%
+\contentsline {section}{\numberline {VIII}Recomendaciones}{7}{section.8}%

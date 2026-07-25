@@ -1,0 +1,545 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{brilhante2023vulnerabilities}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=093b3b5117deab23fa7f5d42736f0ca4}{%
+           family={Brilhante},
+           familyi={B\bibinitperiod},
+           given={M.\bibnamedelimi D.\bibnamedelimi F.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=969f084152b4c160e7156a6d9a0c36ce}{%
+           family={Pestana},
+           familyi={P\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da961fd094dc0c8b145636081c144c02}{%
+           family={Pestana},
+           familyi={P\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=35774cafd4c740ca155342f48b909b1d}{%
+           family={Rocha},
+           familyi={R\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c3d36f61527b21d52dbe6f043d9adf12}
+      \strng{fullhash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{fullhashraw}{57c9f10607195dfd27572893944a5d1b}
+      \strng{bibnamehash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{authorbibnamehash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{authornamehash}{c3d36f61527b21d52dbe6f043d9adf12}
+      \strng{authorfullhash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{authorfullhashraw}{57c9f10607195dfd27572893944a5d1b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{AppliedMath}
+      \field{number}{1}
+      \field{title}{Measuring the Risk of Vulnerabilities Exploitation}
+      \field{volume}{4}
+      \field{year}{2023}
+      \field{pages}{20\bibrangedash 54}
+      \range{pages}{35}
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2673-9909/4/1/2
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2673-9909/4/1/2
+      \endverb
+    \endentry
+    \entry{garcia2006hackeoetico}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6d25dcc4243eb5be8e9b0009d4a46cfc}{%
+           family={García},
+           familyi={G\bibinitperiod},
+           given={B.\bibnamedelimi C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{fullhash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{fullhashraw}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{bibnamehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authorbibnamehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authornamehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authorfullhash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authorfullhashraw}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Contaduría Pública}
+      \field{number}{9}
+      \field{title}{Hackeo ético}
+      \field{volume}{1}
+      \field{year}{2006}
+      \field{pages}{64\bibrangedash 65}
+      \range{pages}{2}
+      \verb{urlraw}
+      \verb https://go.gale.com/ps/i.do?id=GALE%7CA239463687&sid=googleScholar&v=2.1&it=r&linkaccess=abs&issn=01864262&p=AONE&sw=w
+      \endverb
+      \verb{url}
+      \verb https://go.gale.com/ps/i.do?id=GALE%7CA239463687&sid=googleScholar&v=2.1&it=r&linkaccess=abs&issn=01864262&p=AONE&sw=w
+      \endverb
+    \endentry
+    \entry{mell2002cve}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eac098e5805fbc204d757a7083c69ac6}{%
+           family={Mell},
+           familyi={M\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55a1eaf2530c3eda34c0063a885352e9}{%
+           family={Grance},
+           familyi={G\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{bibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorbibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authornamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{800-51}
+      \field{title}{Use of the Common Vulnerabilities and Exposures ({CVE}) Vulnerability Naming Scheme}
+      \field{type}{NIST Special Publication}
+      \field{year}{2002}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+    \endentry
+    \entry{moore2017metasploit}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=6d2de545bc6245f3473359a615e5ab91}{%
+           family={Moore},
+           familyi={M\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=e67f66906ec58d3960a5a15a1d99660e}{%
+           family={Moore},
+           familyi={M\bibinitperiod},
+           given={M.\bibnamedelimi D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{fullhash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{fullhashraw}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{bibnamehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authorbibnamehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authornamehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authorfullhash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authorfullhashraw}{b35db98c7c17f8da1dd60c6698e88f75}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Penetration Testing and Metasploit}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/profile/Michael-Moore-22/publication/318710609_Penetration_Testing_and_Metasploit/links/5978fddda6fdcc30bdc32be2/Penetration-Testing-and-Metasploit.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/profile/Michael-Moore-22/publication/318710609_Penetration_Testing_and_Metasploit/links/5978fddda6fdcc30bdc32be2/Penetration-Testing-and-Metasploit.pdf
+      \endverb
+    \endentry
+    \entry{raj2020metasploit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f7cc948a9970d35f1825e313d1f913e0}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={Sudhanshu},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c8ab0e82d5f4a29ece6080e72c03bbb}{%
+           family={Walia},
+           familyi={W\bibinitperiod},
+           given={Navpreet\bibnamedelima Kaur},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{bibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorbibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authornamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2020 International Conference on Computational Performance Evaluation}
+      \field{title}{A Study on {Metasploit} Framework: A Pen-Testing Tool}
+      \field{year}{2020}
+      \field{pages}{296\bibrangedash 302}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/ComPE49325.2020.9200028
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+    \endentry
+    \entry{ramirezSimulacionCiberseguridad}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8de1387cfdc1ba8c49ebbd8c408f49e3}{%
+           family={Ramírez\bibnamedelima Vite},
+           familyi={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={K.\bibnamedelimi G.},
+           giveni={K\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{fullhash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{fullhashraw}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{bibnamehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authorbibnamehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authornamehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authorfullhash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authorfullhashraw}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Plataforma de simulación en ciberseguridad para la capacitación de estudiantes universitarios}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb http://ri.uaemex.mx/handle/20.500.11799/143797
+      \endverb
+      \verb{url}
+      \verb http://ri.uaemex.mx/handle/20.500.11799/143797
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{brilhante2023vulnerabilities}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=093b3b5117deab23fa7f5d42736f0ca4}{%
+           family={Brilhante},
+           familyi={B\bibinitperiod},
+           given={M.\bibnamedelimi D.\bibnamedelimi F.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=969f084152b4c160e7156a6d9a0c36ce}{%
+           family={Pestana},
+           familyi={P\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da961fd094dc0c8b145636081c144c02}{%
+           family={Pestana},
+           familyi={P\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=35774cafd4c740ca155342f48b909b1d}{%
+           family={Rocha},
+           familyi={R\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c3d36f61527b21d52dbe6f043d9adf12}
+      \strng{fullhash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{fullhashraw}{57c9f10607195dfd27572893944a5d1b}
+      \strng{bibnamehash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{authorbibnamehash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{authornamehash}{c3d36f61527b21d52dbe6f043d9adf12}
+      \strng{authorfullhash}{57c9f10607195dfd27572893944a5d1b}
+      \strng{authorfullhashraw}{57c9f10607195dfd27572893944a5d1b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{AppliedMath}
+      \field{number}{1}
+      \field{title}{Measuring the Risk of Vulnerabilities Exploitation}
+      \field{volume}{4}
+      \field{year}{2023}
+      \field{pages}{20\bibrangedash 54}
+      \range{pages}{35}
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2673-9909/4/1/2
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2673-9909/4/1/2
+      \endverb
+    \endentry
+    \entry{garcia2006hackeoetico}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6d25dcc4243eb5be8e9b0009d4a46cfc}{%
+           family={García},
+           familyi={G\bibinitperiod},
+           given={B.\bibnamedelimi C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{fullhash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{fullhashraw}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{bibnamehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authorbibnamehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authornamehash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authorfullhash}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \strng{authorfullhashraw}{6d25dcc4243eb5be8e9b0009d4a46cfc}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Contaduría Pública}
+      \field{number}{9}
+      \field{title}{Hackeo ético}
+      \field{volume}{1}
+      \field{year}{2006}
+      \field{pages}{64\bibrangedash 65}
+      \range{pages}{2}
+      \verb{urlraw}
+      \verb https://go.gale.com/ps/i.do?id=GALE%7CA239463687&sid=googleScholar&v=2.1&it=r&linkaccess=abs&issn=01864262&p=AONE&sw=w
+      \endverb
+      \verb{url}
+      \verb https://go.gale.com/ps/i.do?id=GALE%7CA239463687&sid=googleScholar&v=2.1&it=r&linkaccess=abs&issn=01864262&p=AONE&sw=w
+      \endverb
+    \endentry
+    \entry{mell2002cve}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eac098e5805fbc204d757a7083c69ac6}{%
+           family={Mell},
+           familyi={M\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55a1eaf2530c3eda34c0063a885352e9}{%
+           family={Grance},
+           familyi={G\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{fullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{bibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorbibnamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authornamehash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhash}{ed8b44940993a12c604e0c659cdfd2b6}
+      \strng{authorfullhashraw}{ed8b44940993a12c604e0c659cdfd2b6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{800-51}
+      \field{title}{Use of the Common Vulnerabilities and Exposures ({CVE}) Vulnerability Naming Scheme}
+      \field{type}{NIST Special Publication}
+      \field{year}{2002}
+      \verb{urlraw}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.academia.edu/download/81293868/nistspecialpublication800-51.pdf
+      \endverb
+    \endentry
+    \entry{moore2017metasploit}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=6d2de545bc6245f3473359a615e5ab91}{%
+           family={Moore},
+           familyi={M\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=e67f66906ec58d3960a5a15a1d99660e}{%
+           family={Moore},
+           familyi={M\bibinitperiod},
+           given={M.\bibnamedelimi D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{fullhash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{fullhashraw}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{bibnamehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authorbibnamehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authornamehash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authorfullhash}{b35db98c7c17f8da1dd60c6698e88f75}
+      \strng{authorfullhashraw}{b35db98c7c17f8da1dd60c6698e88f75}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Penetration Testing and Metasploit}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/profile/Michael-Moore-22/publication/318710609_Penetration_Testing_and_Metasploit/links/5978fddda6fdcc30bdc32be2/Penetration-Testing-and-Metasploit.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/profile/Michael-Moore-22/publication/318710609_Penetration_Testing_and_Metasploit/links/5978fddda6fdcc30bdc32be2/Penetration-Testing-and-Metasploit.pdf
+      \endverb
+    \endentry
+    \entry{raj2020metasploit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f7cc948a9970d35f1825e313d1f913e0}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={Sudhanshu},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c8ab0e82d5f4a29ece6080e72c03bbb}{%
+           family={Walia},
+           familyi={W\bibinitperiod},
+           given={Navpreet\bibnamedelima Kaur},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{fullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{bibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorbibnamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authornamehash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhash}{5c6479b373357611dba0ea9c29d8c9c2}
+      \strng{authorfullhashraw}{5c6479b373357611dba0ea9c29d8c9c2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2020 International Conference on Computational Performance Evaluation}
+      \field{title}{A Study on {Metasploit} Framework: A Pen-Testing Tool}
+      \field{year}{2020}
+      \field{pages}{296\bibrangedash 302}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/ComPE49325.2020.9200028
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/abstract/document/9200028/
+      \endverb
+    \endentry
+    \entry{ramirezSimulacionCiberseguridad}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8de1387cfdc1ba8c49ebbd8c408f49e3}{%
+           family={Ramírez\bibnamedelima Vite},
+           familyi={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={K.\bibnamedelimi G.},
+           giveni={K\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{fullhash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{fullhashraw}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{bibnamehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authorbibnamehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authornamehash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authorfullhash}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \strng{authorfullhashraw}{8de1387cfdc1ba8c49ebbd8c408f49e3}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Plataforma de simulación en ciberseguridad para la capacitación de estudiantes universitarios}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb http://ri.uaemex.mx/handle/20.500.11799/143797
+      \endverb
+      \verb{url}
+      \verb http://ri.uaemex.mx/handle/20.500.11799/143797
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

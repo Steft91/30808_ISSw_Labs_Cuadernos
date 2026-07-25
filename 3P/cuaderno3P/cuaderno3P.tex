@@ -1,0 +1,2657 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{csquotes}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[
+backend=biber,
+style=apa,
+sorting=nyt
+]{biblatex}
+
+\addbibresource{ref.bib}
+
+\geometry{letterpaper, margin=1in}
+\setstretch{1.2}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue
+}
+
+% ----- Encabezado y pie de página -----
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Ingeniería de la Seguridad del Software - Tercer Parcial}
+\lhead{Stefany Díaz}
+\rfoot{\thepage}
+% ----- Formato de secciones -----
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\itshape}{\thesubsection}{1em}{}
+
+% ----- Documento -----
+\begin{document}
+
+\begin{titlepage}
+
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.5cm}
+\begin{center}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/espe.png}
+    \label{fig:placeholder}
+\end{figure}
+
+
+
+\textbf{\Large Universidad de las Fuerzas Armadas ESPE}\\[0.4cm]
+\textbf{Departamento de Ciencias de la Computación}\\[0.3cm]
+\textbf{Carrera de Ingeniería de Software}\\[1cm]
+
+{\LARGE \textbf{Cuaderno Parcial 3}}\\[1cm]
+
+\textbf{Estudiante:} Stefany Díaz\\[0.5cm]
+\textbf{NRC:} 30808\\[0.5cm]
+\textbf{Fecha de entrega:}  \today\\[1cm]
+\end{center}
+
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.5cm}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{Semana 1 – Clase 1 (23/06/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender la diferencia entre identificación, autenticación y autorización de usuarios.
+    \item Reconocer la importancia del control de acceso en la protección de sistemas informáticos.
+    \item Identificar modelos de control de acceso como DAC, MAC y RBAC.
+    \item Relacionar el uso de usuarios, permisos y políticas de seguridad con la administración de sistemas Linux.
+    \item Comprender el rol general del CISO dentro de la gestión de seguridad de la información.
+    \item Relacionar los conceptos revisados con la Práctica de Laboratorio N.° 1 sobre identificación, autenticación y control de usuarios.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se realizó una reflexión relacionada con el Día del Padre. Se destacó que los padres, o las figuras que cumplen ese rol, representan acompañamiento, esfuerzo, corrección y amor dentro de la formación personal. Esta reflexión permitió reconocer que muchas veces el apoyo recibido no se expresa únicamente mediante palabras, sino también mediante acciones, sacrificios y enseñanzas.
+
+También se analizó la importancia de valorar a quienes han acompañado nuestro crecimiento, incluso cuando no siempre se pueda compartir una celebración de forma directa. En este sentido, se resaltó que la gratitud no debe limitarse a una fecha específica, sino que debe reflejarse en la forma en que se reconocen los esfuerzos de la familia y de las personas que han contribuido a nuestra formación.
+
+Esta reflexión se relaciona con la formación profesional porque el aprendizaje también requiere guía, corrección y responsabilidad. Así como en la vida personal se necesita orientación para tomar mejores decisiones, en la seguridad del software se requieren controles, reglas y políticas que orienten el comportamiento de los usuarios dentro de un sistema.
+
+\subsection{Desarrollo}
+
+\subsubsection{Identificación, autenticación y autorización}
+
+La identificación, autenticación y autorización son procesos fundamentales para controlar el acceso de los usuarios a un sistema. Aunque están relacionados, no significan lo mismo y cumplen funciones diferentes dentro de la seguridad informática.
+
+La identificación consiste en indicar quién es el usuario. Por ejemplo, cuando una persona ingresa un nombre de usuario, correo institucional o número de identificación, el sistema recibe una identidad declarada.
+
+La autenticación permite comprobar si esa identidad realmente corresponde al usuario. Para ello, se pueden utilizar contraseñas, códigos temporales, tarjetas, biometría o autenticación multifactor. Según \textcite{chinchilla2020identificacion}, ``la autenticación permite comprobar la identidad del usuario''. Esto significa que no basta con decir quién se es, sino que el sistema debe verificarlo.
+
+La autorización ocurre después de la autenticación. Su función es determinar qué acciones puede realizar el usuario dentro del sistema. Por ejemplo, un usuario común puede consultar información, mientras que un administrador puede crear cuentas, modificar permisos o gestionar configuraciones.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre identificación, autenticación y autorización}
+\label{tab:identificacion_autenticacion_autorizacion}
+\begin{tabular}{|p{0.28\linewidth}|p{0.38\linewidth}|p{0.24\linewidth}|}
+\hline
+\textbf{Proceso} & \textbf{Función} & \textbf{Ejemplo} \\ \hline
+Identificación & El usuario indica quién es. & Nombre de usuario o correo. \\ \hline
+Autenticación & El sistema verifica la identidad. & Contraseña, token o huella. \\ \hline
+Autorización & El sistema define qué puede hacer. & Permisos de lectura o administración. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:identificacion_autenticacion}, el acceso a un sistema requiere primero identificar al usuario, luego autenticarlo y finalmente autorizar sus acciones.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/identificacion_autenticacion.png}
+    \caption{Relación entre identificación, autenticación y autorización de usuarios.}
+    \label{fig:identificacion_autenticacion}
+\end{figure}
+
+\subsubsection{Control de acceso de usuarios}
+
+El control de acceso permite definir qué usuarios pueden ingresar a un sistema y qué recursos pueden utilizar. Este control es importante porque evita que personas no autorizadas accedan a información sensible, modifiquen archivos o ejecuten acciones que no les corresponden.
+
+En sistemas Linux, el control de acceso se relaciona con usuarios, grupos, permisos, archivos y directorios. Cada recurso puede tener permisos de lectura, escritura y ejecución, los cuales se asignan al propietario, al grupo y a otros usuarios.
+
+Además, el control de acceso debe aplicar el principio de mínimo privilegio. Este principio indica que cada usuario debe tener únicamente los permisos necesarios para cumplir sus funciones, sin privilegios adicionales que puedan generar riesgos.
+
+\begin{table}[H]
+\centering
+\caption{Elementos básicos del control de acceso en Linux}
+\label{tab:control_acceso_linux}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Descripción} \\ \hline
+Usuario & Cuenta individual que representa a una persona o proceso. \\ \hline
+Grupo & Conjunto de usuarios que comparten permisos. \\ \hline
+Permisos & Reglas que indican si se puede leer, escribir o ejecutar un recurso. \\ \hline
+Propietario & Usuario que posee el archivo o directorio. \\ \hline
+Política de acceso & Criterio utilizado para permitir o restringir acciones. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:control_acceso_usuarios}, el control de acceso permite relacionar usuarios, permisos y recursos dentro de un sistema.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/control_acceso_usuarios.png}
+    \caption{Elementos principales del control de acceso de usuarios.}
+    \label{fig:control_acceso_usuarios}
+\end{figure}
+
+\subsubsection{Modelos DAC, MAC y RBAC}
+
+Durante la clase se relacionó el control de acceso con distintos modelos utilizados para administrar permisos. Entre los más importantes se encuentran DAC, MAC y RBAC.
+
+DAC significa \textit{Discretionary Access Control}, en español, Control de Acceso Discrecional. En este modelo, el propietario del recurso puede decidir qué permisos asignar a otros usuarios.
+
+MAC significa \textit{Mandatory Access Control}, en español, Control de Acceso Obligatorio. En este modelo, los permisos se aplican mediante políticas definidas por el sistema y no dependen únicamente del propietario del archivo.
+
+RBAC significa \textit{Role-Based Access Control}, en español, Control de Acceso Basado en Roles. En este modelo, los permisos se asignan según el rol o función del usuario dentro de una organización.
+
+Según \textcite{jin2012abac}, ``DAC, MAC y RBAC representan modelos de control de acceso''. Esto significa que cada modelo ofrece una forma distinta de organizar permisos y proteger recursos.
+
+\begin{table}[H]
+\centering
+\caption{Comparación entre modelos de control de acceso}
+\label{tab:dac_mac_rbac_clase1}
+\begin{tabular}{|p{0.18\linewidth}|p{0.36\linewidth}|p{0.36\linewidth}|}
+\hline
+\textbf{Modelo} & \textbf{Descripción} & \textbf{Ejemplo de uso} \\ \hline
+DAC & El propietario decide los permisos del recurso. & Permisos tradicionales en archivos Linux. \\ \hline
+MAC & El sistema aplica políticas obligatorias. & SELinux en servidores Linux. \\ \hline
+RBAC & Los permisos dependen del rol del usuario. & Roles de administrador, auditor o usuario común. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:modelos_dac_mac_rbac}, los modelos de control de acceso permiten administrar permisos desde distintos enfoques: propietario, política del sistema o rol organizacional.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/modelos_dac_mac_rbac.png}
+    \caption{Comparación general entre los modelos DAC, MAC y RBAC.}
+    \label{fig:modelos_dac_mac_rbac}
+\end{figure}
+
+\subsubsection{SELinux}
+
+SELinux significa \textit{Security-Enhanced Linux}, en español, Linux con Seguridad Mejorada. Es un mecanismo de seguridad que permite aplicar políticas de control de acceso obligatorio en sistemas Linux.
+
+A diferencia de los permisos tradicionales, SELinux no se basa únicamente en propietario, grupo y otros usuarios. En su lugar, utiliza contextos y políticas que definen qué procesos pueden acceder a determinados archivos, puertos o recursos.
+
+Según \textcite{mayer2006selinux}, ``SELinux aplica controles mediante políticas de seguridad''. Esto significa que puede limitar acciones incluso si los permisos tradicionales parecen permitirlas.
+
+En el contexto de la clase, SELinux se relaciona con el control de usuarios porque permite fortalecer la seguridad del sistema más allá de los permisos básicos. Esto resulta útil en servidores o entornos donde se requiere mayor protección frente a accesos indebidos.
+
+\subsubsection{CISO: Chief Information Security Officer}
+
+CISO significa \textit{Chief Information Security Officer}, en español, Director de Seguridad de la Información. Es la persona responsable de liderar la estrategia de seguridad de una organización.
+
+El CISO no se encarga únicamente de herramientas técnicas. También participa en la gestión de riesgos, definición de políticas, respuesta ante incidentes, cumplimiento normativo, capacitación del personal y protección de la información institucional.
+
+Según \textcite{karanja2017ciso}, ``el CISO cumple un rol clave en la gestión de seguridad''. Esto significa que la seguridad no depende solo de configuraciones técnicas, sino también de liderazgo, planificación y toma de decisiones.
+
+\begin{table}[H]
+\centering
+\caption{Funciones principales de un CISO}
+\label{tab:ciso_funciones}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Gestión de riesgos & Identifica amenazas y define medidas para reducirlas. \\ \hline
+Políticas de seguridad & Establece reglas para proteger la información. \\ \hline
+Respuesta ante incidentes & Coordina acciones frente a eventos de seguridad. \\ \hline
+Cumplimiento & Verifica el cumplimiento de normas y buenas prácticas. \\ \hline
+Capacitación & Promueve una cultura de seguridad en la organización. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:ciso_funciones}, el CISO conecta la parte técnica de la seguridad con la gestión organizacional y la toma de decisiones.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/ciso_funciones.png}
+    \caption{Funciones generales del CISO dentro de la gestión de seguridad.}
+    \label{fig:ciso_funciones}
+\end{figure}
+
+\subsubsection{Práctica de Laboratorio N.° 1}
+
+La Práctica de Laboratorio N.° 1 se relacionó con la identificación, autenticación y control de usuarios en Linux. En esta actividad se trabajó con la creación de usuarios, asignación de permisos, configuración de grupos y revisión de mecanismos de control de acceso.
+
+Esta práctica permitió comprender que la administración de usuarios no es solo una tarea operativa, sino una medida de seguridad. Si los permisos se asignan de forma incorrecta, un usuario podría acceder a recursos que no le corresponden o modificar información sensible.
+
+Además, la práctica permitió relacionar los conceptos de DAC, MAC y RBAC con escenarios reales en Linux. Esto ayudó a comprender que el control de acceso es una base importante para proteger sistemas, servidores y aplicaciones.
+
+\subsection{Conclusión}
+
+En esta clase se comprendió la importancia de la identificación, autenticación y autorización como procesos fundamentales para controlar el acceso a sistemas informáticos. También se analizaron modelos como DAC, MAC y RBAC, los cuales permiten organizar permisos según distintos criterios de seguridad. Finalmente, el estudio de SELinux, el rol del CISO y la Práctica de Laboratorio N.° 1 permitió relacionar la teoría con la administración real de usuarios, permisos y políticas de acceso en entornos Linux.
+
+
+\section{Semana 1 – Clase 2 (25/06/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Analizar la retroalimentación recibida en la evaluación del segundo parcial.
+    \item Comprender la importancia de los protocolos criptográficos dentro de la seguridad de redes.
+    \item Identificar mecanismos de autenticación utilizados para validar usuarios y servicios.
+    \item Relacionar los sistemas de autenticación con el control de acceso en entornos informáticos.
+    \item Reconocer el propósito de SELinux como mecanismo de seguridad en sistemas Linux.
+    \item Relacionar los conceptos revisados con el Taller N.° 1 sobre métodos de control de acceso y la Práctica de Laboratorio N.° 2 sobre SSL/TLS.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se reflexionó sobre la historia del rey Salomón, hijo del rey David. Según la historia bíblica, Dios le ofreció concederle cualquier deseo, pero Salomón no pidió riquezas, larga vida ni la muerte de sus enemigos. En lugar de eso, pidió sabiduría y entendimiento para gobernar con justicia y poder distinguir entre el bien y el mal.
+
+Esta decisión permitió analizar que la sabiduría tiene más valor que la riqueza o el poder, porque una persona sabia puede tomar mejores decisiones, actuar con justicia y orientar correctamente a los demás. También se mencionó que Salomón llegó a ser un rey muy rico, pero su petición inicial mostró que su prioridad era gobernar con discernimiento.
+
+Durante la reflexión se revisaron varios proverbios relacionados con la sabiduría, la integridad, la disciplina y la obediencia:
+
+\begin{itemize}
+    \item Proverbios 4:7 recuerda la importancia de adquirir sabiduría.
+    \item Proverbios 10:9 enseña que quien camina con integridad anda confiado, mientras que quien actúa mal termina siendo descubierto.
+    \item Proverbios 21:5 muestra que los planes bien pensados llevan a buenos resultados, mientras que actuar con prisa puede traer problemas.
+    \item Proverbios 24:5 destaca que una persona sabia puede ser más fuerte que una persona que solo confía en su fuerza física.
+    \item Proverbios 10:4 se relaciona con la diligencia y la importancia de no actuar con pereza.
+    \item Proverbios 6:20-22 resalta el valor de escuchar las enseñanzas del padre y de la madre.
+\end{itemize}
+
+También se reflexionó sobre cómo, a pesar de su sabiduría, Salomón tomó decisiones que lo alejaron de lo correcto. Se mencionó que tuvo muchas esposas y concubinas, incluyendo mujeres de otros pueblos, algo que Dios había prohibido porque podían desviar el corazón de los israelitas hacia otros dioses. Esto permitió comprender que tener conocimiento no siempre significa actuar bien; por eso, la sabiduría debe ir acompañada de obediencia, integridad y dominio personal.
+
+Además, se relacionó la reflexión con Santiago 1:5, donde se indica que quien necesita sabiduría puede pedirla a Dios, y con Filipenses 4:13, que recuerda que la fortaleza también viene de confiar y perseverar.
+
+\begin{table}[H]
+\centering
+\caption{Ideas principales de la reflexión sobre sabiduría}
+\label{tab:reflexion_sabiduria}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Idea} & \textbf{Aprendizaje} \\ \hline
+Sabiduría & Permite tomar mejores decisiones y actuar con discernimiento. \\ \hline
+Integridad & Ayuda a mantener una conducta correcta incluso cuando nadie observa. \\ \hline
+Disciplina & Evita actuar con pereza o improvisación. \\ \hline
+Planificación & Permite alcanzar objetivos de forma más ordenada. \\ \hline
+Consejo & Escuchar a personas con experiencia ayuda a evitar errores. \\ \hline
+\end{tabular}
+\end{table}
+
+En el contexto de la seguridad del software, esta reflexión se relaciona con la toma de decisiones responsables. Un profesional de seguridad no solo necesita conocimientos técnicos, sino también criterio para aplicar controles, proteger información y actuar éticamente frente a los riesgos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\linewidth]{img/reflexion_sabiduria_salomon.png}
+    \caption{Reflexión sobre la sabiduría, la integridad y la toma de decisiones.}
+    \label{fig:reflexion_sabiduria_salomon}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{Análisis de la evaluación del segundo parcial}
+
+La clase inició con una revisión general de la evaluación correspondiente al segundo parcial. Esta retroalimentación permitió identificar aspectos que debían mejorarse, especialmente en la organización de ideas, la justificación de respuestas y la relación entre conceptos teóricos y prácticos.
+
+El análisis de una evaluación no debe entenderse únicamente como revisión de errores, sino como una oportunidad para fortalecer el aprendizaje. En seguridad del software, los conceptos se conectan entre sí; por ejemplo, la criptografía, la autenticación, el control de acceso y los protocolos seguros forman parte de una misma estrategia de protección.
+
+Por esta razón, la retroalimentación permitió reconocer la importancia de estudiar los temas de forma integrada y no como conceptos aislados.
+
+\subsubsection{Protocolos criptográficos}
+
+Los protocolos criptográficos son conjuntos de reglas que utilizan mecanismos de cifrado, autenticación e intercambio de claves para proteger la comunicación entre usuarios, sistemas o servicios. Su propósito es permitir que la información viaje de forma segura, reduciendo riesgos como espionaje, manipulación de datos o suplantación.
+
+Según \textcite{gutierrez2003protocolos}, los protocolos criptográficos se relacionan con la seguridad de redes y el intercambio protegido de información. Esto significa que no basta con tener algoritmos de cifrado; también se necesita una forma ordenada de aplicarlos durante la comunicación.
+
+Entre los objetivos principales de los protocolos criptográficos se encuentran:
+
+\begin{itemize}
+    \item Proteger la confidencialidad de los datos transmitidos.
+    \item Verificar la identidad de las partes que se comunican.
+    \item Comprobar que la información no haya sido modificada.
+    \item Facilitar el intercambio seguro de claves.
+    \item Reducir el riesgo de ataques de intermediario.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Funciones principales de los protocolos criptográficos}
+\label{tab:protocolos_criptograficos}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Cifrado & Protege el contenido de la información transmitida. \\ \hline
+Autenticación & Permite comprobar la identidad de usuarios o servidores. \\ \hline
+Integridad & Verifica que los datos no hayan sido alterados. \\ \hline
+Intercambio de claves & Permite acordar claves de forma segura. \\ \hline
+Confianza & Ayuda a validar que la comunicación ocurre con la entidad correcta. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:protocolos_criptograficos}, un protocolo criptográfico combina varios mecanismos para proteger una comunicación.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/protocolos_criptograficos.png}
+    \caption{Elementos generales de un protocolo criptográfico.}
+    \label{fig:protocolos_criptograficos}
+\end{figure}
+
+\subsubsection{Sistemas de autenticación}
+
+Los sistemas de autenticación permiten comprobar la identidad de un usuario, dispositivo o servicio antes de conceder acceso a un recurso. La autenticación puede realizarse mediante algo que el usuario sabe, algo que posee o algo que es.
+
+Por ejemplo, una contraseña representa algo que el usuario sabe; un token o código temporal representa algo que el usuario posee; y una huella digital representa algo que el usuario es. Cuando se combinan dos o más factores, se habla de autenticación multifactor.
+
+\begin{table}[H]
+\centering
+\caption{Factores comunes de autenticación}
+\label{tab:factores_autenticacion}
+\begin{tabular}{|p{0.28\linewidth}|p{0.32\linewidth}|p{0.30\linewidth}|}
+\hline
+\textbf{Factor} & \textbf{Descripción} & \textbf{Ejemplo} \\ \hline
+Conocimiento & Algo que el usuario sabe. & Contraseña o PIN. \\ \hline
+Posesión & Algo que el usuario tiene. & Token, celular o tarjeta. \\ \hline
+Inherencia & Algo propio del usuario. & Huella, rostro o iris. \\ \hline
+\end{tabular}
+\end{table}
+
+La autenticación es importante porque evita que cualquier persona pueda acceder a sistemas o datos sensibles. Sin embargo, debe complementarse con autorización, ya que verificar la identidad no significa que el usuario pueda realizar cualquier acción.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/autenticacion_usuarios.png}
+    \caption{Factores utilizados en los sistemas de autenticación.}
+    \label{fig:autenticacion_usuarios}
+\end{figure}
+
+\subsubsection{Single Sign-On}
+
+SSO significa \textit{Single Sign-On}, en español, Inicio de Sesión Único. Es un mecanismo que permite al usuario autenticarse una sola vez para acceder a varios servicios relacionados.
+
+Según \textcite{radha2012sso}, las técnicas de SSO buscan facilitar el acceso a múltiples aplicaciones mediante una autenticación centralizada. Esto significa que el usuario no necesita ingresar credenciales repetidamente en cada sistema.
+
+El SSO mejora la experiencia del usuario y puede facilitar la administración de identidades. Sin embargo, también requiere controles fuertes, porque si una cuenta central se compromete, varios servicios podrían quedar expuestos.
+
+\begin{table}[H]
+\centering
+\caption{Ventajas y riesgos del inicio de sesión único}
+\label{tab:sso_ventajas_riesgos}
+\begin{tabular}{|p{0.42\linewidth}|p{0.48\linewidth}|}
+\hline
+\textbf{Ventajas} & \textbf{Riesgos} \\ \hline
+Reduce el número de contraseñas que debe recordar el usuario. & Si la cuenta principal se compromete, varios servicios pueden quedar afectados. \\ \hline
+Facilita la administración centralizada de accesos. & Requiere buena configuración y monitoreo. \\ \hline
+Mejora la experiencia del usuario. & Puede generar dependencia de un proveedor de identidad. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{TLS/SSL}
+
+SSL significa \textit{Secure Sockets Layer}, en español, Capa de Conexión Segura. TLS significa \textit{Transport Layer Security}, en español, Seguridad de la Capa de Transporte. Ambos se relacionan con la protección de comunicaciones en red, aunque TLS es el estándar moderno que reemplazó a SSL.
+
+Según \textcite{oppliger2023ssl}, SSL y TLS permiten proteger comunicaciones mediante autenticación, cifrado e integridad. Esto significa que estos protocolos ayudan a que una conexión sea más segura frente a lectura o modificación no autorizada.
+
+TLS es utilizado en servicios como HTTPS, donde permite que el navegador y el servidor establezcan una comunicación cifrada. Para ello, se utilizan certificados digitales, algoritmos de intercambio de claves y cifrado simétrico durante la transmisión de datos.
+
+\begin{table}[H]
+\centering
+\caption{Elementos principales de TLS/SSL}
+\label{tab:tls_ssl_elementos}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Función} \\ \hline
+Certificado digital & Permite validar la identidad del servidor. \\ \hline
+Intercambio de claves & Ayuda a establecer claves seguras para la comunicación. \\ \hline
+Cifrado & Protege el contenido transmitido. \\ \hline
+Integridad & Permite detectar modificaciones en los datos. \\ \hline
+Autenticación & Ayuda a comprobar que la conexión se realiza con la entidad correcta. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:tls_ssl_funcionamiento}, TLS/SSL permite establecer una comunicación protegida entre cliente y servidor.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/tls_ssl_funcionamiento.png}
+    \caption{Funcionamiento general de una comunicación protegida con TLS/SSL.}
+    \label{fig:tls_ssl_funcionamiento}
+\end{figure}
+
+\subsubsection{SELinux y control de acceso}
+
+SELinux significa \textit{Security-Enhanced Linux}, en español, Linux con Seguridad Mejorada. Es un mecanismo de seguridad que permite aplicar políticas obligatorias sobre procesos, archivos y recursos del sistema.
+
+Según \textcite{mayer2006selinux}, SELinux permite aplicar políticas de seguridad para limitar acciones dentro de Linux. Esto significa que un proceso puede ser restringido aunque los permisos tradicionales del sistema parezcan permitir una acción.
+
+En la clase, SELinux se relacionó con los sistemas de autenticación y control de acceso porque permite fortalecer la seguridad del sistema operativo. Mientras la autenticación verifica la identidad del usuario, SELinux controla qué acciones pueden realizar procesos y servicios bajo reglas más estrictas.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre autenticación, autorización y SELinux}
+\label{tab:autenticacion_selinux}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Función} \\ \hline
+Autenticación & Verifica la identidad del usuario o servicio. \\ \hline
+Autorización & Define qué acciones puede realizar. \\ \hline
+Permisos Linux & Controlan acceso mediante propietario, grupo y otros usuarios. \\ \hline
+SELinux & Aplica políticas obligatorias adicionales sobre procesos y recursos. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:selinux_control_acceso}, SELinux añade una capa adicional de protección en sistemas Linux.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/selinux_control_acceso.png}
+    \caption{SELinux como mecanismo adicional de control de acceso en Linux.}
+    \label{fig:selinux_control_acceso}
+\end{figure}
+
+\subsubsection{Taller N.° 1 y Práctica de Laboratorio N.° 2}
+
+El Taller N.° 1 se relacionó con los métodos de control de acceso, permitiendo reforzar conceptos como autenticación, autorización, DAC, MAC y RBAC. Esta actividad permitió comprender que los permisos deben asignarse de acuerdo con las funciones de cada usuario y con el nivel de riesgo de los recursos protegidos.
+
+Por otro lado, la Práctica de Laboratorio N.° 2 se enfocó en SSL/TLS. Esta práctica permitió aplicar los conceptos de protocolos criptográficos en un entorno controlado, observando la importancia de los certificados, el cifrado y la validación de comunicaciones seguras.
+
+Ambas actividades se complementan, ya que el control de acceso protege quién puede ingresar y qué puede hacer dentro de un sistema, mientras que TLS/SSL protege la comunicación entre cliente y servidor.
+
+\subsection{Conclusión}
+
+En esta clase se analizaron temas relacionados con protocolos criptográficos, sistemas de autenticación, control de acceso, SELinux y TLS/SSL. Se comprendió que la seguridad no depende de un solo mecanismo, sino de la combinación de controles que verifican identidades, protegen comunicaciones y limitan acciones dentro del sistema. Además, el Taller N.° 1 y la Práctica de Laboratorio N.° 2 permitieron relacionar la teoría con actividades prácticas orientadas a fortalecer la seguridad en entornos Linux y redes.
+
+
+
+\section{Semana 2 – Clase 3 (30/06/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender la evolución de los protocolos criptográficos desde SSL hasta TLS.
+    \item Diferenciar el uso de TLS 1.2 y TLS 1.3 dentro de comunicaciones seguras.
+    \item Reconocer la relación entre SSL/TLS y la Práctica de Laboratorio N.° 2.
+    \item Identificar el funcionamiento general de Kerberos y SSO como mecanismos de autenticación.
+    \item Comprender el alcance de la seguridad en redes dentro de infraestructuras digitales.
+    \item Relacionar ciberseguridad, ciberdefensa y soberanía del Estado.
+    \item Identificar capas básicas de seguridad perimetral.
+    \item Reconocer modelos de servicios en la nube como SaaS, PaaS, IaaS y CaaS.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se compartió una anécdota sobre la importancia de actuar con prudencia, cuidar la información personal y mantener la integridad. En la historia, antes de que una persona viajara, su esposa le pidió que le prometiera tres cosas importantes.
+
+Primero, le pidió que si se reunía con alguna mujer no le dijera dónde vivía, porque podían aprovecharse de la situación o buscar hacer fiestas en el lugar donde se hospedaba. Segundo, le pidió que no dijera que era ingeniero ni máster en ciencias, ya que eso podía generar interés por razones equivocadas. Tercero, le pidió que no mencionara que era becado por dos instituciones, porque aparentar tener dinero podía atraer a personas oportunistas.
+
+Después de aproximadamente un mes, la persona se enfermó. Su esposa e hijos todavía no habían podido viajar porque no les daban la visa, por lo que se encontraba solo. En ese contexto, un amigo lo llevó a un bar de peruanas donde había buena comida y también se podía cantar. En el lugar, cantó la canción ``El gato en la oscuridad'' y, conforme avanzó la noche, empezó la farra.
+
+Luego se acercó a una chica peruana, tomaron y bailaron. Sin embargo, recordó los consejos de su esposa e intentó no presentarse como alguien con dinero o estatus. Por eso, dijo que vivía con dieciséis personas, que era albañil y que no tenía dinero. Esta parte de la historia permitió comprender cómo una persona puede verse envuelta en situaciones de riesgo si no actúa con prudencia desde el inicio.
+
+La reflexión final fue que no se debe actuar de forma desleal ni mantener conductas incorrectas dentro de una relación. Si una persona ya no quiere continuar una relación, lo correcto es hablar con honestidad y terminarla, no engañar ni estar con varias personas al mismo tiempo.
+
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\linewidth]{img/reflexion_decisiones_integridad.png}
+    \caption{Reflexión sobre prudencia, decisiones personales e integridad.}
+    \label{fig:reflexion_decisiones_integridad}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{Evolución de SSL a TLS}
+
+SSL significa \textit{Secure Sockets Layer}, en español, Capa de Conexión Segura. TLS significa \textit{Transport Layer Security}, en español, Seguridad de la Capa de Transporte. Ambos protocolos se relacionan con la protección de comunicaciones en red, especialmente en servicios web.
+
+SSL fue utilizado en etapas iniciales de la seguridad web, pero actualmente se considera un protocolo antiguo. TLS surgió como su reemplazo y se ha convertido en el estándar moderno para proteger comunicaciones entre clientes y servidores.
+
+Según \textcite{oppliger2023ssl}, SSL y TLS permiten proteger comunicaciones mediante cifrado, autenticación e integridad. Esto significa que ayudan a evitar que terceros puedan leer, modificar o suplantar una comunicación.
+
+\begin{table}[H]
+\centering
+\caption{Evolución general de SSL a TLS}
+\label{tab:evolucion_ssl_tls}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Etapa} & \textbf{Descripción} \\ \hline
+SSL & Protocolo antiguo utilizado para proteger comunicaciones, actualmente considerado inseguro. \\ \hline
+TLS 1.0 y TLS 1.1 & Versiones de transición que reemplazaron SSL, pero hoy se consideran obsoletas. \\ \hline
+TLS 1.2 & Versión ampliamente utilizada y aceptada durante varios años como estándar seguro. \\ \hline
+TLS 1.3 & Versión moderna, más eficiente y con mejoras de seguridad. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:evolucion_ssl_tls}, la evolución de SSL a TLS representa el paso de protocolos heredados hacia mecanismos más seguros y eficientes.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\linewidth]{img/evolucion_ssl_tls.png}
+    \caption{Evolución de los protocolos SSL hacia TLS.}
+    \label{fig:evolucion_ssl_tls}
+\end{figure}
+
+\subsubsection{TLS 1.2 y TLS 1.3}
+
+TLS 1.2 y TLS 1.3 son versiones importantes dentro de la seguridad de comunicaciones modernas. TLS 1.2 ha sido ampliamente utilizado en aplicaciones web, servidores y servicios en línea. TLS 1.3, en cambio, simplifica el proceso de conexión y elimina mecanismos antiguos considerados inseguros.
+
+La principal ventaja de TLS 1.3 es que reduce pasos durante el establecimiento de la conexión, mejora el rendimiento y fortalece la seguridad al evitar algoritmos débiles.
+
+\begin{table}[H]
+\centering
+\caption{Comparación general entre TLS 1.2 y TLS 1.3}
+\label{tab:tls12_tls13}
+\begin{tabular}{|p{0.28\linewidth}|p{0.28\linewidth}|p{0.34\linewidth}|}
+\hline
+\textbf{Aspecto} & \textbf{TLS 1.2} & \textbf{TLS 1.3} \\ \hline
+Uso & Muy usado en servicios web. & Versión moderna recomendada. \\ \hline
+Seguridad & Segura si está bien configurada. & Elimina algoritmos antiguos o débiles. \\ \hline
+Rendimiento & Requiere más pasos de negociación. & Reduce pasos y mejora el tiempo de conexión. \\ \hline
+Configuración & Puede admitir opciones inseguras si no se administra bien. & Simplifica opciones criptográficas. \\ \hline
+\end{tabular}
+\end{table}
+
+En la práctica, el uso de TLS no depende únicamente de instalar un certificado. También se debe configurar correctamente el servidor, deshabilitar protocolos antiguos y verificar que los algoritmos usados sean seguros.
+
+\subsubsection{Práctica de Laboratorio N.° 2: SSL/TLS}
+
+La Práctica de Laboratorio N.° 2 se relacionó con la aplicación de protocolos criptográficos mediante SSL/TLS. En este tipo de práctica se busca comprender cómo un servidor puede proteger sus comunicaciones mediante certificados digitales y cifrado.
+
+Esta actividad permitió relacionar la teoría con un escenario real, ya que HTTPS utiliza TLS para proteger la conexión entre navegador y servidor. De esta forma, el usuario puede verificar la identidad del sitio y transmitir información con mayor seguridad.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre SSL/TLS y la práctica de laboratorio}
+\label{tab:lab_ssl_tls}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Concepto} & \textbf{Aplicación en laboratorio} \\ \hline
+Certificado digital & Permite identificar el servidor. \\ \hline
+Cifrado & Protege los datos enviados entre cliente y servidor. \\ \hline
+HTTPS & Aplica TLS sobre comunicación web. \\ \hline
+OpenSSL & Permite generar claves, certificados y revisar información criptográfica. \\ \hline
+Validación & Permite comprobar si la conexión segura está correctamente configurada. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Kerberos y SSO}
+
+Kerberos es un protocolo de autenticación que permite verificar la identidad de usuarios y servicios dentro de una red. Su funcionamiento se basa en tickets, los cuales permiten acceder a servicios sin enviar la contraseña directamente en cada solicitud.
+
+Dentro de Kerberos existen componentes importantes como el AS y el TGS. AS significa \textit{Authentication Service}, en español, Servicio de Autenticación. TGS significa \textit{Ticket Granting Service}, en español, Servicio de Concesión de Tickets.
+
+SSO significa \textit{Single Sign-On}, en español, Inicio de Sesión Único. Según \textcite{radha2012sso}, SSO permite acceder a múltiples aplicaciones mediante una autenticación centralizada. Esto mejora la experiencia del usuario, ya que no necesita ingresar credenciales en cada sistema por separado.
+
+
+Tal como se observa en la Figura \ref{fig:kerberos_sso}, Kerberos y SSO ayudan a organizar el acceso a servicios sin repetir constantemente el envío de credenciales.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\linewidth]{img/kerberos_sso.png}
+    \caption{Funcionamiento general de Kerberos y SSO en una red.}
+    \label{fig:kerberos_sso}
+\end{figure}
+
+\subsubsection{Seguridad en redes}
+
+La seguridad en redes se encarga de proteger los datos durante su transmisión, almacenamiento y procesamiento dentro de infraestructuras digitales. Su importancia ha aumentado debido al uso de internet, dispositivos móviles, aplicaciones web, redes de datos, redes celulares y servicios críticos.
+
+Según \textcite{gutierrez2003protocolos}, la seguridad de redes se relaciona con protocolos y mecanismos que protegen la comunicación. Esto significa que una red segura no depende de una sola herramienta, sino de varias medidas que trabajan juntas.
+
+Entre los entornos que requieren seguridad en redes se encuentran:
+
+\begin{itemize}
+    \item Redes corporativas e institucionales.
+    \item Aplicaciones web y servicios en línea.
+    \item Redes móviles y dispositivos personales.
+    \item Bancos, hospitales, sistemas petroleros y servicios públicos.
+    \item Infraestructuras de misión crítica.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\linewidth]{img/seguridad_redes.png}
+    \caption{Ámbitos protegidos por la seguridad en redes.}
+    \label{fig:seguridad_redes}
+\end{figure}
+
+\subsubsection{Ciberseguridad, ciberdefensa y soberanía}
+
+Durante la clase se relacionó la ciberseguridad con la ciberdefensa y la soberanía del Estado. La ciberseguridad se enfoca en proteger sistemas, redes, aplicaciones y datos frente a amenazas digitales. La ciberdefensa, en cambio, se vincula con la protección estratégica de un país frente a ataques en el ciberespacio.
+
+Según \textcite{villacis2022ciberseguridad}, la ciberseguridad y la ciberdefensa son temas relevantes para analizar la situación actual del Ecuador. Esto permite comprender que la protección digital no solo pertenece a empresas privadas, sino también a instituciones públicas, Fuerzas Armadas y servicios esenciales.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre ciberseguridad y ciberdefensa}
+\label{tab:ciberseguridad_ciberdefensa}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Concepto} & \textbf{Descripción} \\ \hline
+Ciberseguridad & Protege sistemas, redes, datos y aplicaciones frente a amenazas digitales. \\ \hline
+Ciberdefensa & Protege los intereses estratégicos del Estado en el ciberespacio. \\ \hline
+Acciones proactivas & Buscan prevenir incidentes antes de que ocurran. \\ \hline
+Acciones reactivas & Responden cuando ya ocurrió un evento de seguridad. \\ \hline
+Soberanía digital & Capacidad de proteger recursos digitales críticos de un país. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:ciberseguridad_ciberdefensa}, ambos conceptos se complementan para fortalecer la protección de organizaciones y Estados.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\linewidth]{img/ciberseguridad_ciberdefensa.png}
+    \caption{Relación entre ciberseguridad, ciberdefensa y soberanía digital.}
+    \label{fig:ciberseguridad_ciberdefensa}
+\end{figure}
+
+\subsubsection{Modelos de servicios en la nube}
+
+
+\begin{table}[H]
+\centering
+\caption{Modelos de servicios en la nube}
+\label{tab:modelos_nube}
+\begin{tabular}{|p{0.18\linewidth}|p{0.34\linewidth}|p{0.38\linewidth}|}
+\hline
+\textbf{Modelo} & \textbf{Significado} & \textbf{Descripción} \\ \hline
+SaaS & Software as a Service / Software como Servicio & El usuario utiliza una aplicación ya lista, como correo o almacenamiento web. \\ \hline
+PaaS & Platform as a Service / Plataforma como Servicio & El proveedor ofrece una plataforma para desarrollar y desplegar aplicaciones. \\ \hline
+IaaS & Infrastructure as a Service / Infraestructura como Servicio & El proveedor ofrece servidores, redes y almacenamiento virtualizados. \\ \hline
+CaaS & Container as a Service / Contenedores como Servicio & Permite gestionar aplicaciones empaquetadas en contenedores. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:modelos_nube}, cada modelo entrega un nivel diferente de control y responsabilidad al usuario.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\linewidth]{img/modelos_nube.png}
+    \caption{Modelos de servicios en la nube: SaaS, PaaS, IaaS y CaaS.}
+    \label{fig:modelos_nube}
+\end{figure}
+
+\subsubsection{Seguridad perimetral}
+
+La seguridad perimetral busca proteger el límite entre una red interna y redes externas, como internet. Su objetivo es reducir accesos no autorizados, filtrar tráfico sospechoso y proteger los servicios expuestos.
+
+Según \textcite{arellano2005seguridadperimetral}, la seguridad perimetral se enfoca en proteger el acceso a una red mediante controles en sus límites. Esto significa que funciona como una primera línea de defensa frente a amenazas externas.
+
+En clase se revisó una estructura de cuatro capas:
+
+\begin{table}[H]
+\centering
+\caption{Capas básicas de seguridad perimetral}
+\label{tab:capas_seguridad_perimetral}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Capa} & \textbf{Función} \\ \hline
+Edge o mitigación & Filtra o reduce tráfico malicioso antes de que afecte la red interna. \\ \hline
+Firewall perimetral & Controla el tráfico permitido o bloqueado entre redes. \\ \hline
+Segmentación & Divide la red para limitar el alcance de un incidente. \\ \hline
+Servidores y bases de datos & Protege los recursos críticos donde se almacena o procesa información sensible. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:capas_seguridad_perimetral}, la seguridad perimetral organiza varios niveles de defensa para reducir riesgos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/capas_seguridad_perimetral.png}
+    \caption{Capas básicas de seguridad perimetral en una red.}
+    \label{fig:capas_seguridad_perimetral}
+\end{figure}
+
+\subsection{Conclusión}
+
+En esta clase se comprendió la evolución de los protocolos criptográficos desde SSL hasta TLS, reconociendo que TLS 1.2 y TLS 1.3 son versiones importantes para proteger comunicaciones actuales. También se revisaron mecanismos de autenticación como Kerberos y SSO, los cuales permiten gestionar accesos de forma más organizada. Además, se analizó la seguridad en redes desde un enfoque amplio, incluyendo ciberseguridad, ciberdefensa, servicios en la nube y seguridad perimetral. Finalmente, se reconoció que proteger una red requiere varias capas de defensa, controles técnicos y una gestión responsable de los recursos digitales.
+
+
+\section{Semana 2 – Clase 4 (02/07/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender la importancia de la seguridad en redes dentro de una organización.
+    \item Explicar el propósito de la seguridad perimetral como primera línea de defensa.
+    \item Identificar el modelo Zero Trust como una estrategia moderna de protección.
+    \item Relacionar el enfoque Zero Trust con el modelo aplicado por Google.
+    \item Reconocer tendencias actuales de ciberseguridad orientadas a redes, accesos y servicios digitales.
+    \item Relacionar los conceptos revisados con la Práctica de Laboratorio N.° 3.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se reflexionó sobre Bill Gates, cofundador de Microsoft, como una figura importante dentro de la evolución de la tecnología moderna. Su trayectoria permitió analizar cómo una idea tecnológica puede transformar la forma en que las personas trabajan, estudian y se comunican.
+
+Más allá del éxito empresarial, la reflexión permitió comprender que la innovación tecnológica debe estar acompañada de responsabilidad. Crear software, plataformas o servicios digitales no consiste únicamente en desarrollar soluciones funcionales, sino también en proteger a los usuarios, cuidar la información y anticipar riesgos.
+
+
+Esta reflexión se relaciona con la seguridad en redes porque las grandes plataformas digitales no pueden depender solo de contraseñas o firewalls básicos. Necesitan modelos de seguridad más completos, como seguridad perimetral, monitoreo, segmentación y Zero Trust.
+
+\begin{itemize}
+    \item La innovación permite crear nuevas soluciones.
+    \item La seguridad permite que esas soluciones sean confiables.
+    \item La confianza del usuario depende de que sus datos estén protegidos.
+    \item Una buena arquitectura de red debe pensar en prevención, detección y respuesta.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/reflexion_bill_gates_innovacion.png}
+    \caption{Reflexión sobre innovación tecnológica, responsabilidad y seguridad digital.}
+    \label{fig:reflexion_bill_gates_innovacion}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{Seguridad en redes}
+
+La seguridad en redes consiste en proteger la comunicación, los dispositivos, los servicios y los datos que circulan dentro de una infraestructura tecnológica. Su objetivo es evitar accesos no autorizados, interrupciones, robo de información o modificación de datos.
+
+Una red puede incluir computadoras, servidores, routers, switches, aplicaciones, bases de datos, servicios en la nube y dispositivos móviles. Por esta razón, la seguridad en redes no debe verse como una sola herramienta, sino como un conjunto de controles que trabajan de manera coordinada.
+
+Entre los riesgos más comunes en redes se encuentran:
+
+\begin{itemize}
+    \item Acceso no autorizado a recursos internos.
+    \item Escaneo de puertos y reconocimiento de servicios.
+    \item Ataques de denegación de servicio.
+    \item Interceptación de tráfico.
+    \item Malware o tráfico malicioso.
+    \item Configuraciones inseguras en firewalls o servidores.
+\end{itemize}
+
+Tal como se observa en la Figura \ref{fig:seguridad_perimetral}, la seguridad en redes requiere proteger tanto el acceso externo como los recursos internos de la organización.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/seguridad_perimetral.png}
+    \caption{Seguridad en redes y protección del perímetro organizacional.}
+    \label{fig:seguridad_perimetral}
+\end{figure}
+
+\subsubsection{Seguridad perimetral}
+
+La seguridad perimetral es una estrategia que busca proteger el límite entre la red interna de una organización y redes externas, como internet. Funciona como una primera barrera de defensa para controlar qué tráfico puede ingresar o salir.
+
+Según \textcite{arellano2005seguridadperimetral}, la seguridad perimetral se enfoca en proteger el acceso a una red mediante controles ubicados en sus límites. Esto significa que no se debe permitir que cualquier conexión externa llegue directamente a los sistemas internos.
+
+Algunos mecanismos utilizados en seguridad perimetral son firewalls, routers con listas de control de acceso, sistemas IDS/IPS, zonas desmilitarizadas, segmentación de red y monitoreo de tráfico.
+
+\begin{table}[H]
+\centering
+\caption{Controles comunes en seguridad perimetral}
+\label{tab:controles_seguridad_perimetral}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Control} & \textbf{Función} \\ \hline
+Firewall & Permite o bloquea tráfico según reglas definidas. \\ \hline
+IDS/IPS & Detecta o previene tráfico sospechoso. \\ \hline
+DMZ & Aísla servicios públicos de la red interna. \\ \hline
+Segmentación & Divide la red para limitar el alcance de incidentes. \\ \hline
+Monitoreo & Permite identificar comportamientos anómalos. \\ \hline
+\end{tabular}
+\end{table}
+
+La seguridad perimetral sigue siendo importante, pero actualmente no es suficiente por sí sola. Las organizaciones modernas utilizan servicios en la nube, trabajo remoto y múltiples dispositivos, por lo que el perímetro ya no es tan claro como antes.
+
+\subsubsection{Firewalls y evolución hacia NGFW}
+
+Un firewall es una herramienta que controla el tráfico de red mediante reglas. Puede permitir, bloquear o registrar conexiones según criterios como dirección IP, puerto, protocolo o estado de la conexión.
+
+Según \textcite{molina2009firewall}, un firewall en Linux puede ser una solución de seguridad útil para pequeñas y medianas empresas. Esto demuestra que el filtrado de tráfico es una medida esencial incluso en entornos con recursos limitados.
+
+Con el tiempo, los firewalls tradicionales evolucionaron hacia los NGFW. NGFW significa \textit{Next Generation Firewall}, en español, Firewall de Nueva Generación. Este tipo de firewall no solo filtra por IP o puerto, sino que también puede inspeccionar aplicaciones, usuarios, amenazas y contenido.
+
+Según \textcite{liang2022firewalls}, la evolución de los firewalls apunta hacia redes más seguras mediante firewalls de nueva generación. Esto significa que las amenazas actuales requieren controles más avanzados que el filtrado básico.
+
+\begin{table}[H]
+\centering
+\caption{Comparación entre firewall tradicional y NGFW}
+\label{tab:firewall_ngfw}
+\begin{tabular}{|p{0.3\linewidth}|p{0.28\linewidth}|p{0.32\linewidth}|}
+\hline
+\textbf{Aspecto} & \textbf{Firewall tradicional} & \textbf{NGFW} \\ \hline
+Filtrado & IP, puerto y protocolo. & IP, puerto, aplicación, usuario y contenido. \\ \hline
+Inspección & Básica. & Más profunda y contextual. \\ \hline
+Amenazas & Bloqueo por reglas simples. & Puede integrar detección de amenazas. \\ \hline
+Uso & Redes tradicionales. & Redes modernas y entornos empresariales. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/evolucion_firewall_ngfw.png}
+    \caption{Evolución del firewall tradicional hacia el firewall de nueva generación.}
+    \label{fig:evolucion_firewall_ngfw}
+\end{figure}
+
+\subsubsection{Zero Trust}
+
+Zero Trust significa ``confianza cero''. Es un modelo de seguridad que parte de la idea de que ningún usuario, dispositivo o servicio debe ser confiable automáticamente, aunque se encuentre dentro de la red interna.
+
+En un modelo tradicional, muchas organizaciones confiaban demasiado en los usuarios o dispositivos que estaban dentro del perímetro. Sin embargo, con trabajo remoto, servicios en la nube y ataques más complejos, esta idea dejó de ser suficiente.
+
+Según \textcite{flanigan2018zerotrust}, el modelo Zero Trust propone verificar continuamente el acceso y reducir la confianza implícita dentro de la red. Esto significa que cada solicitud debe validarse antes de permitir el acceso a un recurso.
+
+\begin{table}[H]
+\centering
+\caption{Principios básicos del modelo Zero Trust}
+\label{tab:zero_trust_principios}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Principio} & \textbf{Descripción} \\ \hline
+Nunca confiar automáticamente & Ningún usuario o dispositivo se considera seguro solo por estar dentro de la red. \\ \hline
+Verificar siempre & Cada acceso debe validarse mediante identidad, contexto y políticas. \\ \hline
+Mínimo privilegio & El usuario solo recibe los permisos estrictamente necesarios. \\ \hline
+Segmentación & Los recursos se dividen para limitar el impacto de un incidente. \\ \hline
+Monitoreo continuo & Se revisa constantemente el comportamiento de usuarios y dispositivos. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:modelo_zero_trust}, Zero Trust no elimina la seguridad perimetral, sino que la complementa con verificación constante y control de accesos más estricto.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/modelo_zero_trust.png}
+    \caption{Principios generales del modelo Zero Trust.}
+    \label{fig:modelo_zero_trust}
+\end{figure}
+
+\subsubsection{Zero Trust y el modelo de Google}
+
+Durante la clase se mencionó el modelo de Google como ejemplo de una estrategia relacionada con Zero Trust. Este enfoque busca que el acceso a servicios corporativos no dependa únicamente de estar conectado a una red interna, sino de validar identidad, dispositivo, ubicación, contexto y nivel de riesgo.
+
+Este modelo resulta importante porque muchas organizaciones ya no trabajan únicamente dentro de una oficina. Los usuarios pueden conectarse desde diferentes lugares, dispositivos y redes, por lo que la seguridad debe acompañar al usuario y no solo proteger un perímetro físico.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre seguridad tradicional y Zero Trust}
+\label{tab:tradicional_zero_trust}
+\begin{tabular}{|p{0.42\linewidth}|p{0.48\linewidth}|}
+\hline
+\textbf{Seguridad tradicional} & \textbf{Zero Trust} \\ \hline
+Confía más en usuarios dentro de la red interna. & No confía automáticamente en ningún acceso. \\ \hline
+Protege principalmente el perímetro. & Protege cada acceso a recursos específicos. \\ \hline
+Se basa mucho en ubicación de red. & Evalúa identidad, dispositivo, contexto y riesgo. \\ \hline
+Menor verificación continua. & Verificación constante y monitoreo permanente. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/zero_trust_google.png}
+    \caption{Modelo Zero Trust aplicado a accesos corporativos modernos.}
+    \label{fig:zero_trust_google}
+\end{figure}
+
+\subsubsection{Tendencias mundiales en ciberseguridad}
+
+Las tendencias actuales en ciberseguridad muestran que las organizaciones necesitan pasar de modelos defensivos simples a enfoques más integrales. Esto se debe al aumento de servicios en la nube, ataques automatizados, dispositivos conectados, trabajo remoto y dependencia de aplicaciones web.
+
+Entre las tendencias revisadas se pueden destacar:
+
+\begin{itemize}
+    \item Mayor adopción de Zero Trust.
+    \item Uso de firewalls de nueva generación.
+    \item Seguridad orientada a identidad.
+    \item Protección de servicios en la nube.
+    \item Automatización de monitoreo y respuesta.
+    \item Mayor atención a la seguridad de aplicaciones.
+    \item Segmentación de redes para reducir impacto de incidentes.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Tendencias actuales en ciberseguridad}
+\label{tab:tendencias_ciberseguridad}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Tendencia} & \textbf{Importancia} \\ \hline
+Zero Trust & Reduce la confianza implícita y exige verificación continua. \\ \hline
+Seguridad en la nube & Protege datos y servicios alojados en proveedores externos. \\ \hline
+NGFW & Mejora el filtrado tradicional con inspección avanzada. \\ \hline
+Seguridad de identidad & Refuerza el control de usuarios, roles y accesos. \\ \hline
+Automatización & Ayuda a detectar y responder más rápido ante incidentes. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:tendencias_ciberseguridad}, la ciberseguridad actual combina controles de red, identidad, nube, monitoreo y respuesta.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/tendencias_ciberseguridad.png}
+    \caption{Tendencias mundiales en ciberseguridad.}
+    \label{fig:tendencias_ciberseguridad}
+\end{figure}
+
+\subsubsection{Práctica de Laboratorio N.° 3}
+
+La Práctica de Laboratorio N.° 3 se relacionó con la aplicación de conceptos de seguridad en redes dentro de un entorno controlado. Esta actividad permitió comprender que los controles de seguridad deben verificarse mediante pruebas, configuraciones y evidencias.
+
+La práctica también permitió reforzar la idea de que proteger una red requiere más que instalar una herramienta. Es necesario comprender qué se desea proteger, qué tráfico debe permitirse, qué servicios deben exponerse y qué riesgos podrían presentarse.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre teoría y práctica de seguridad en redes}
+\label{tab:lab3_seguridad_redes}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Concepto revisado} & \textbf{Relación con la práctica} \\ \hline
+Seguridad perimetral & Controlar accesos hacia la red o servicios. \\ \hline
+Firewall & Definir reglas para permitir o bloquear tráfico. \\ \hline
+Zero Trust & Verificar accesos y aplicar mínimo privilegio. \\ \hline
+Monitoreo & Observar eventos o comportamientos sospechosos. \\ \hline
+Evidencias & Registrar configuraciones, pruebas y resultados. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Conclusión}
+
+En esta clase se analizó la seguridad en redes desde un enfoque moderno, considerando la seguridad perimetral, los firewalls, los firewalls de nueva generación y el modelo Zero Trust. Se comprendió que proteger una red no consiste únicamente en bloquear accesos externos, sino en verificar continuamente usuarios, dispositivos y servicios. Además, la relación con las tendencias actuales de ciberseguridad permitió reconocer que las organizaciones necesitan controles más dinámicos, monitoreo constante y modelos de acceso basados en confianza mínima.
+
+
+\section{Semana 3 – Clase 5 (07/07/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender el concepto de seguridad en redes desde un enfoque multinivel.
+    \item Explicar la importancia de la defensa en profundidad dentro de una infraestructura tecnológica.
+    \item Diferenciar IDS e IPS como mecanismos de detección y prevención de intrusiones.
+    \item Reconocer el funcionamiento general de herramientas como Snort.
+    \item Diferenciar firewall, NGFW y WAF dentro de la protección de redes y aplicaciones.
+    \item Identificar el propósito de SIEM, UTM, DPI y seguridad de endpoints.
+    \item Relacionar los conceptos revisados con la Práctica de Laboratorio sobre configuración de firewalls en Linux.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se reflexionó sobre la diferencia entre pecado venial y pecado capital, los dones espirituales y la importancia de actuar con responsabilidad. Aunque el tema pertenece a una dimensión personal y espiritual, permitió analizar cómo las decisiones pequeñas pueden convertirse en hábitos, y cómo los hábitos pueden influir en la forma en que una persona enfrenta sus responsabilidades.
+
+También se mencionaron los dones de sabiduría, entendimiento, consejo, fortaleza, ciencia, piedad y temor de Dios. Estos dones pueden relacionarse con la formación profesional, porque un estudiante no solo necesita conocimiento técnico, sino también criterio, constancia y capacidad para tomar decisiones correctas.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre la reflexión y la formación profesional}
+\label{tab:reflexion_dones}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Idea de la reflexión} & \textbf{Relación con seguridad informática} \\ \hline
+Sabiduría & Permite decidir qué controles aplicar y cuándo aplicarlos. \\ \hline
+Entendimiento & Ayuda a comprender el origen de un problema o vulnerabilidad. \\ \hline
+Consejo & Permite escuchar recomendaciones antes de tomar decisiones técnicas. \\ \hline
+Fortaleza & Ayuda a continuar incluso cuando una práctica o configuración falla. \\ \hline
+Ciencia & Se relaciona con el aprendizaje técnico y el análisis de evidencias. \\ \hline
+Responsabilidad & Evita actuar de forma descuidada frente a sistemas o datos sensibles. \\ \hline
+\end{tabular}
+\end{table}
+
+Esta reflexión se conectó con la seguridad en redes porque una infraestructura segura también depende de decisiones responsables. Una mala regla de firewall, un servicio expuesto o una alerta ignorada pueden parecer detalles pequeños, pero pueden convertirse en incidentes graves si no se corrigen a tiempo.
+
+\begin{itemize}
+    \item Las decisiones pequeñas también construyen seguridad.
+    \item La prevención requiere disciplina, no solo herramientas.
+    \item Un sistema seguro necesita controles, pero también personas responsables.
+    \item La defensa en profundidad se parece a una formación integral: varias capas protegen mejor que una sola.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/reflexion_dones_responsabilidad.png}
+    \caption{Reflexión sobre responsabilidad, criterio y toma de decisiones en seguridad.}
+    \label{fig:reflexion_dones_responsabilidad}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{Seguridad en redes y defensa en profundidad}
+
+La seguridad en redes busca proteger la comunicación, los dispositivos, los servicios y los datos que circulan dentro de una infraestructura tecnológica. Sin embargo, una red no debe depender de una sola barrera de protección, ya que si esa barrera falla, todo el sistema puede quedar expuesto.
+
+Por esta razón, se aplica el enfoque de defensa en profundidad. Este modelo propone utilizar varias capas de seguridad para reducir riesgos. Así, si un atacante supera una capa, todavía existen otros controles que pueden detectar, contener o bloquear la amenaza.
+
+\begin{table}[H]
+\centering
+\caption{Capas generales de defensa en profundidad}
+\label{tab:defensa_profundidad}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Capa} & \textbf{Ejemplo de control} \\ \hline
+Perímetro & Firewall, NGFW, IDS/IPS. \\ \hline
+Red interna & Segmentación, VLAN, monitoreo de tráfico. \\ \hline
+Aplicaciones & WAF, validación de entradas, autenticación segura. \\ \hline
+Endpoints & Antivirus, EDR, control de dispositivos. \\ \hline
+Datos & Cifrado, copias de seguridad, control de acceso. \\ \hline
+Usuarios & Capacitación, políticas, mínimo privilegio. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:defensa_en_profundidad}, la defensa en profundidad combina controles preventivos, detectivos y correctivos para proteger una red de forma más completa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/defensa_en_profundidad.png}
+    \caption{Modelo de defensa en profundidad aplicado a seguridad en redes.}
+    \label{fig:defensa_en_profundidad}
+\end{figure}
+
+\subsubsection{IDS e IPS}
+
+IDS significa \textit{Intrusion Detection System}, en español, Sistema de Detección de Intrusiones. Su función principal es observar el tráfico o los eventos del sistema para detectar comportamientos sospechosos y generar alertas.
+
+IPS significa \textit{Intrusion Prevention System}, en español, Sistema de Prevención de Intrusiones. A diferencia de un IDS, un IPS no solo detecta eventos sospechosos, sino que también puede tomar acciones para bloquearlos o detenerlos.
+
+En clase se relacionaron estos mecanismos con políticas de acceso, detección y prevención. La detección permite identificar un posible ataque, mientras que la prevención puede aplicar acciones como bloquear tráfico, enviar contenido a cuarentena o clasificar mensajes sospechosos como phishing o spam.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre IDS e IPS}
+\label{tab:ids_ips}
+\begin{tabular}{|p{0.25\linewidth}|p{0.32\linewidth}|p{0.33\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{IDS} & \textbf{IPS} \\ \hline
+Significado & Intrusion Detection System / Sistema de Detección de Intrusiones. & Intrusion Prevention System / Sistema de Prevención de Intrusiones. \\ \hline
+Función & Detecta y alerta. & Detecta y puede bloquear. \\ \hline
+Acción & Genera registros o notificaciones. & Puede descartar paquetes, bloquear conexiones o aplicar reglas. \\ \hline
+Uso & Monitoreo y análisis. & Protección activa ante amenazas. \\ \hline
+\end{tabular}
+\end{table}
+
+La guía de laboratorio de IDS/IPS indica que Snort puede utilizarse para instalar y configurar un sistema de detección en un entorno controlado, generar tráfico malicioso desde Kali Linux y observar alertas con apoyo de Wireshark. :contentReference[oaicite:2]{index=2}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/ids_ips_funcionamiento.png}
+    \caption{Diferencia general entre IDS e IPS en una red.}
+    \label{fig:ids_ips_funcionamiento}
+\end{figure}
+
+\subsubsection{Snort}
+
+Snort es una herramienta utilizada para detectar intrusiones mediante el análisis del tráfico de red. Puede trabajar con reglas que identifican patrones sospechosos, como escaneos, ataques de denegación de servicio o intentos de explotación.
+
+En la práctica de laboratorio, Snort se configura en Ubuntu Server y se utiliza junto con Metasploit y Wireshark. La guía indica que se deben configurar reglas, generar tráfico malicioso desde Kali Linux y observar los resultados en los registros de Snort. :contentReference[oaicite:3]{index=3}
+
+\begin{table}[H]
+\centering
+\caption{Elementos básicos del funcionamiento de Snort}
+\label{tab:snort_elementos}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Función} \\ \hline
+Interfaz de red & Captura el tráfico que será analizado. \\ \hline
+Archivo de configuración & Define red interna, reglas y parámetros de análisis. \\ \hline
+Reglas & Establecen patrones para detectar eventos sospechosos. \\ \hline
+Alertas & Informan cuando el tráfico coincide con una regla. \\ \hline
+Logs & Guardan evidencia de los eventos detectados. \\ \hline
+\end{tabular}
+\end{table}
+
+Snort es útil porque permite observar cómo una herramienta de seguridad interpreta el tráfico de red. Sin embargo, su efectividad depende de una configuración adecuada y de reglas correctamente diseñadas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/snort_arquitectura.png}
+    \caption{Funcionamiento general de Snort como herramienta IDS/IPS.}
+    \label{fig:snort_arquitectura}
+\end{figure}
+
+\subsubsection{Firewall, NGFW y WAF}
+
+Un firewall es una barrera que controla el tráfico de red según reglas definidas. Puede permitir o bloquear conexiones según dirección IP, puerto, protocolo o estado de conexión.
+
+Según \textcite{molina2009firewall}, un firewall en Linux puede ser una solución de seguridad para proteger sistemas frente a accesos no autorizados. Esto se relaciona con la práctica de laboratorio, donde se utilizan herramientas como UFW e iptables para definir reglas de filtrado.
+
+NGFW significa \textit{Next Generation Firewall}, en español, Firewall de Nueva Generación. Según \textcite{liang2022firewalls}, la evolución de los firewalls busca redes más seguras mediante funciones avanzadas. Un NGFW puede incluir inspección de aplicaciones, usuarios, contenido y amenazas.
+
+WAF significa \textit{Web Application Firewall}, en español, Firewall de Aplicaciones Web. Su función principal es proteger aplicaciones web frente a ataques como inyección SQL, XSS o solicitudes maliciosas.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre firewall, NGFW y WAF}
+\label{tab:firewall_ngfw_waf}
+\begin{tabular}{|p{0.22\linewidth}|p{0.32\linewidth}|p{0.36\linewidth}|}
+\hline
+\textbf{Control} & \textbf{Protege principalmente} & \textbf{Ejemplo de uso} \\ \hline
+Firewall & Red y tráfico por puertos o protocolos. & Permitir HTTP y bloquear SSH. \\ \hline
+NGFW & Red, aplicaciones, usuarios y amenazas. & Inspección avanzada de tráfico. \\ \hline
+WAF & Aplicaciones web. & Bloquear inyección SQL o XSS. \\ \hline
+\end{tabular}
+\end{table}
+
+La guía de firewall en Linux indica que se deben configurar reglas con UFW e iptables para permitir tráfico legítimo y bloquear tráfico no autorizado, y luego validar la configuración mediante pruebas desde Kali Linux. :contentReference[oaicite:4]{index=4}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/firewall_ngfw_waf.png}
+    \caption{Relación entre firewall tradicional, NGFW y WAF.}
+    \label{fig:firewall_ngfw_waf}
+\end{figure}
+
+\subsubsection{SIEM}
+
+SIEM significa \textit{Security Information and Event Management}, en español, Gestión de Información y Eventos de Seguridad. Su función es recopilar, correlacionar y analizar eventos de seguridad provenientes de distintos sistemas.
+
+Según \textcite{lopez2023siem}, la tecnología SIEM permite analizar eventos de seguridad dentro de una organización. Esto significa que ayuda a reunir información que, por separado, podría pasar desapercibida.
+
+Un SIEM puede recibir datos de firewalls, servidores, endpoints, aplicaciones, sistemas IDS/IPS y servicios en la nube. Luego, utiliza reglas o correlaciones para identificar comportamientos sospechosos.
+
+\begin{table}[H]
+\centering
+\caption{Funciones principales de un SIEM}
+\label{tab:siem_funciones}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Recolección & Recibe logs y eventos desde varios sistemas. \\ \hline
+Correlación & Relaciona eventos que podrían indicar un incidente. \\ \hline
+Alertamiento & Genera notificaciones cuando detecta patrones de riesgo. \\ \hline
+Investigación & Facilita el análisis de eventos históricos. \\ \hline
+Cumplimiento & Ayuda a mantener registros para auditorías. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/siem_funcionamiento.png}
+    \caption{Funcionamiento general de un SIEM en una organización.}
+    \label{fig:siem_funcionamiento}
+\end{figure}
+
+\subsubsection{UTM y DPI}
+
+UTM significa \textit{Unified Threat Management}, en español, Gestión Unificada de Amenazas. Es una solución que integra varias funciones de seguridad en una sola plataforma, como firewall, antivirus, filtrado web, VPN, antispam e IDS/IPS.
+
+DPI significa \textit{Deep Packet Inspection}, en español, Inspección Profunda de Paquetes. Esta tecnología analiza con mayor detalle el contenido del tráfico de red, no solo la dirección IP o el puerto.
+
+Según \textcite{bremler2014dpi}, DPI permite inspeccionar contenido dentro del tráfico de red. Esto significa que puede ayudar a detectar amenazas, aplicaciones no autorizadas o comportamientos sospechosos.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre UTM y DPI}
+\label{tab:utm_dpi}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Descripción} \\ \hline
+UTM & Integra varias funciones de seguridad en una sola solución. \\ \hline
+DPI & Inspecciona el contenido detallado de los paquetes de red. \\ \hline
+Firewall & Filtra tráfico según reglas. \\ \hline
+Antispam & Detecta mensajes no deseados o sospechosos. \\ \hline
+IDS/IPS & Detecta o previene comportamientos maliciosos. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:dpi_paquetes}, DPI permite analizar el tráfico con más profundidad que un filtrado básico.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/dpi_paquetes.png}
+    \caption{Inspección profunda de paquetes mediante DPI.}
+    \label{fig:dpi_paquetes}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/utm_seguridad.png}
+    \caption{Funciones integradas en una solución UTM.}
+    \label{fig:utm_seguridad}
+\end{figure}
+
+\subsubsection{Seguridad de endpoints}
+
+Un endpoint es un dispositivo final que se conecta a una red, como una computadora, laptop, teléfono, servidor o equipo de trabajo. La seguridad de endpoints busca proteger estos dispositivos frente a malware, accesos no autorizados, pérdida de datos o ejecución de software malicioso.
+
+Según \textcite{jimenez2025endpoints}, las soluciones de seguridad en endpoints permiten comparar mecanismos de protección aplicados a dispositivos finales. Esto demuestra que la seguridad no solo debe concentrarse en el perímetro de la red, sino también en cada equipo conectado.
+
+\begin{table}[H]
+\centering
+\caption{Controles comunes en seguridad de endpoints}
+\label{tab:endpoints}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Control} & \textbf{Función} \\ \hline
+Antivirus/antimalware & Detecta y bloquea software malicioso. \\ \hline
+EDR & Monitorea comportamiento y permite responder a incidentes. \\ \hline
+Actualizaciones & Corrigen vulnerabilidades del sistema o aplicaciones. \\ \hline
+Cifrado de disco & Protege información si el dispositivo se pierde o es robado. \\ \hline
+Control de aplicaciones & Limita ejecución de software no autorizado. \\ \hline
+\end{tabular}
+\end{table}
+
+La seguridad de endpoints es importante porque muchos ataques empiezan en dispositivos de usuario, por ejemplo mediante phishing, archivos maliciosos o credenciales robadas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/seguridad_endpoint.png}
+    \caption{Controles aplicados a la seguridad de endpoints.}
+    \label{fig:seguridad_endpoint}
+\end{figure}
+
+\subsubsection{Práctica de laboratorio: configuración de firewalls en Linux}
+
+La práctica de laboratorio se relacionó con la configuración de firewalls en Linux mediante UFW e iptables. UFW permite administrar reglas de firewall de forma sencilla en Ubuntu, mientras que iptables ofrece un control más detallado sobre el tráfico entrante, saliente o reenviado.
+
+La guía indica que se deben configurar reglas para permitir tráfico HTTP en el puerto 80 y bloquear SSH en el puerto 22. Además, se propone usar Kali Linux para realizar escaneos y validar si las reglas aplicadas funcionan correctamente. :contentReference[oaicite:5]{index=5}
+
+\begin{table}[H]
+\centering
+\caption{Relación entre conceptos de clase y práctica de firewall}
+\label{tab:practica_firewall_linux}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Concepto} & \textbf{Aplicación práctica} \\ \hline
+Firewall & Controlar tráfico permitido y bloqueado. \\ \hline
+UFW & Configurar reglas básicas de forma sencilla. \\ \hline
+iptables & Aplicar reglas más específicas sobre conexiones. \\ \hline
+Kali Linux & Realizar pruebas de escaneo y validación. \\ \hline
+Nmap/Nikto & Comprobar servicios expuestos y posibles vulnerabilidades. \\ \hline
+\end{tabular}
+\end{table}
+
+Esta práctica permitió comprender que una regla de firewall debe probarse. No basta con configurarla; también es necesario verificar desde otra máquina si el puerto realmente está permitido, bloqueado o filtrado.
+
+\subsection{Conclusión}
+
+En esta clase se comprendió que la seguridad en redes requiere un enfoque multinivel. La defensa en profundidad permite combinar controles como firewalls, IDS/IPS, WAF, SIEM, UTM, DPI y seguridad de endpoints para reducir riesgos. También se diferenció el papel de un IDS, que detecta y alerta, frente a un IPS, que puede prevenir o bloquear eventos sospechosos. Finalmente, la relación con la práctica de firewalls en Linux permitió observar que las reglas de seguridad deben configurarse, probarse y documentarse para comprobar su efectividad dentro de un entorno controlado.
+
+
+\section{Semana 3 – Clase 6 (09/07/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender la importancia de la seguridad en aplicaciones web.
+    \item Reconocer el rol de OWASP en la identificación de riesgos comunes en aplicaciones.
+    \item Identificar vulnerabilidades web frecuentes como control de acceso roto, inyección y fallas criptográficas.
+    \item Explicar el propósito de un WAF dentro de la protección de aplicaciones web.
+    \item Relacionar el NIST SSDF con el desarrollo de software seguro.
+    \item Comprender el ciclo de vida de desarrollo seguro del software.
+    \item Reconocer la importancia de integrar seguridad en pipelines CI/CD.
+    \item Relacionar los conceptos revisados con la práctica de laboratorio sobre Snort y SQL Injection.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se compartió una experiencia ocurrida durante un viaje a Venezuela, donde el docente viajó junto con otros instructores para certificarse en tecnologías Cisco. En la anécdota, se mencionó que obtuvo una calificación baja en un examen y que, al comunicarse con su esposa, recibió una respuesta firme: no debía presentarse como alguien derrotado, porque era un ejemplo para su familia.
+
+Esta reflexión permitió analizar que el amor y el apoyo no siempre se expresan únicamente con consuelo. A veces, una persona que nos quiere también nos impulsa a dar una mejor versión de nosotros mismos, especialmente cuando estamos por rendirnos o justificarnos ante una dificultad.
+
+\begin{table}[H]
+\centering
+\caption{Ideas principales de la reflexión sobre la mejor versión personal}
+\label{tab:reflexion_mejor_version}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Idea} & \textbf{Aprendizaje} \\ \hline
+Exigencia positiva & Las personas que nos aprecian también pueden impulsarnos a mejorar. \\ \hline
+Responsabilidad & Ser ejemplo para otros exige actuar con disciplina y compromiso. \\ \hline
+Superación & Un resultado bajo no define la capacidad de una persona. \\ \hline
+Actitud & La forma de enfrentar un error influye en el resultado futuro. \\ \hline
+Mejor versión & El esfuerzo constante permite transformar una debilidad en aprendizaje. \\ \hline
+\end{tabular}
+\end{table}
+
+Esta reflexión se relaciona con la seguridad del software porque los errores también aparecen durante el desarrollo de aplicaciones. Una vulnerabilidad no debe verse solo como una falla, sino como una oportunidad para corregir, fortalecer y aprender. En este sentido, desarrollar software seguro implica mantener una actitud de mejora continua.
+
+\begin{itemize}
+    \item Una mala calificación no define al estudiante; una vulnerabilidad no define a todo el sistema.
+    \item Lo importante es detectar el error, corregirlo y evitar que se repita.
+    \item La seguridad requiere disciplina, revisión constante y aprendizaje.
+    \item El desarrollo seguro exige dar una mejor versión técnica y ética como futuros ingenieros.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.72\linewidth]{img/reflexion_mejor_version.png}
+    \caption{Reflexión sobre superación, responsabilidad y mejora continua.}
+    \label{fig:reflexion_mejor_version}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{Seguridad en aplicaciones web}
+
+La seguridad en aplicaciones web busca proteger los sistemas que funcionan a través de navegadores, servidores y servicios en línea. Este tipo de seguridad es importante porque muchas aplicaciones manejan datos personales, credenciales, pagos, archivos, sesiones y comunicación entre usuarios.
+
+Una aplicación web puede ser vulnerable si no valida correctamente las entradas, si permite accesos indebidos, si expone información sensible o si utiliza configuraciones inseguras. Por esta razón, la seguridad debe considerarse desde el diseño y no únicamente al final del desarrollo.
+
+\begin{table}[H]
+\centering
+\caption{Riesgos comunes en aplicaciones web}
+\label{tab:riesgos_apps_web}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Riesgo} & \textbf{Descripción} \\ \hline
+Control de acceso roto & Usuarios acceden a funciones o datos que no les corresponden. \\ \hline
+Inyección & Datos maliciosos son enviados a consultas o comandos. \\ \hline
+Fallas criptográficas & Información sensible no se protege correctamente. \\ \hline
+Configuración insegura & Servicios, permisos o mensajes de error quedan expuestos. \\ \hline
+Fallas de autenticación & El sistema no valida correctamente la identidad del usuario. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:seguridad_aplicaciones_web}, la seguridad web requiere proteger tanto el lado del usuario como el servidor, la base de datos y las comunicaciones.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{img/seguridad_aplicaciones_web.png}
+    \caption{Elementos principales de la seguridad en aplicaciones web.}
+    \label{fig:seguridad_aplicaciones_web}
+\end{figure}
+
+\subsubsection{OWASP}
+
+OWASP significa \textit{Open Worldwide Application Security Project}, en español, Proyecto Abierto Mundial de Seguridad de Aplicaciones. Es una comunidad que publica guías, herramientas y listas de riesgos para mejorar la seguridad de aplicaciones web.
+
+Según \textcite{fredj2020owasp}, OWASP Top Ten se utiliza como referencia para estudiar métodos de protección en aplicaciones web. Esto significa que OWASP ayuda a identificar vulnerabilidades comunes y a priorizar acciones de seguridad durante el desarrollo.
+
+Según \textcite{li2020owasp}, los riesgos de OWASP también pueden relacionarse con herramientas de análisis estático de seguridad. Esto permite entender que OWASP no solo sirve para estudiar ataques, sino también para orientar pruebas y revisiones de código.
+
+\begin{table}[H]
+\centering
+\caption{Riesgos OWASP revisados en clase}
+\label{tab:owasp_riesgos_clase}
+\begin{tabular}{|p{0.36\linewidth}|p{0.54\linewidth}|}
+\hline
+\textbf{Riesgo} & \textbf{Descripción general} \\ \hline
+Broken Access Control & Fallas que permiten acceder a recursos o funciones no autorizadas. \\ \hline
+Security Misconfiguration & Configuraciones inseguras en servidores, aplicaciones o servicios. \\ \hline
+Software Supply Chain Failures & Riesgos asociados a dependencias, librerías o componentes externos. \\ \hline
+Cryptographic Failures & Protección incorrecta de datos sensibles. \\ \hline
+Injection & Envío de datos maliciosos a consultas, comandos o intérpretes. \\ \hline
+Insecure Design & Diseño débil que no considera amenazas desde el inicio. \\ \hline
+Authentication Failures & Fallas en el inicio de sesión o gestión de identidad. \\ \hline
+Software or Data Integrity Failures & Alteración de software, datos o actualizaciones. \\ \hline
+Security Logging and Alerting Failures & Falta de registros o alertas ante eventos importantes. \\ \hline
+Mishandling of Exceptional Conditions & Manejo inadecuado de errores o situaciones inesperadas. \\ \hline
+\end{tabular}
+\end{table}
+
+En esta sección se mantuvo la lista revisada en clase. Para un informe formal, es importante confirmar si corresponde a una versión oficial, preliminar o material interno de la asignatura.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/owasp_top10.png}
+    \caption{Riesgos de seguridad web asociados a OWASP.}
+    \label{fig:owasp_top10}
+\end{figure}
+
+\subsubsection{WAF: Web Application Firewall}
+
+WAF significa \textit{Web Application Firewall}, en español, Firewall de Aplicaciones Web. Es una herramienta de seguridad diseñada para proteger aplicaciones web frente a solicitudes maliciosas.
+
+A diferencia de un firewall tradicional, que filtra tráfico por direcciones IP, puertos o protocolos, un WAF analiza solicitudes HTTP y HTTPS. Esto le permite detectar ataques como inyección SQL, XSS, manipulación de parámetros o intentos de acceso no autorizado.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre firewall tradicional y WAF}
+\label{tab:firewall_waf}
+\begin{tabular}{|p{0.42\linewidth}|p{0.48\linewidth}|}
+\hline
+\textbf{Firewall tradicional} & \textbf{WAF} \\ \hline
+Protege principalmente la red. & Protege principalmente aplicaciones web. \\ \hline
+Filtra por IP, puerto o protocolo. & Analiza solicitudes HTTP/HTTPS. \\ \hline
+Controla conexiones. & Detecta patrones de ataques web. \\ \hline
+No siempre entiende la lógica de la aplicación. & Puede aplicar reglas específicas para riesgos web. \\ \hline
+\end{tabular}
+\end{table}
+
+El WAF no reemplaza el desarrollo seguro, pero ayuda a reducir riesgos cuando una aplicación se encuentra expuesta a internet. Su uso debe complementarse con buenas prácticas de programación, pruebas de seguridad y monitoreo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.86\linewidth]{img/waf_funcionamiento.png}
+    \caption{Funcionamiento general de un WAF frente a solicitudes web.}
+    \label{fig:waf_funcionamiento}
+\end{figure}
+
+\subsubsection{NIST y SSDF}
+
+NIST significa \textit{National Institute of Standards and Technology}, en español, Instituto Nacional de Estándares y Tecnología. Esta institución publica guías y marcos de referencia utilizados en seguridad, gestión de riesgos y desarrollo seguro.
+
+Según \textcite{shen2013nist}, el NIST Cybersecurity Framework permite organizar actividades de ciberseguridad. Esto se relaciona con el desarrollo seguro porque ayuda a estructurar procesos de identificación, protección, detección, respuesta y recuperación.
+
+SSDF significa \textit{Secure Software Development Framework}, en español, Marco de Desarrollo de Software Seguro. Este marco propone prácticas para integrar seguridad durante el ciclo de vida del software, desde la planificación hasta la entrega.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre NIST y desarrollo seguro}
+\label{tab:nist_ssdf}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Propósito} \\ \hline
+NIST & Publica estándares, guías y marcos de referencia. \\ \hline
+Cybersecurity Framework & Organiza actividades de ciberseguridad. \\ \hline
+SSDF & Propone prácticas para desarrollar software seguro. \\ \hline
+Gestión de riesgos & Permite identificar amenazas y reducir vulnerabilidades. \\ \hline
+Mejora continua & Ayuda a revisar y fortalecer procesos de seguridad. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:nist_ssdf}, el SSDF permite incluir seguridad dentro de las etapas del desarrollo de software.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.86\linewidth]{img/nist_ssdf.png}
+    \caption{Relación entre NIST SSDF y desarrollo de software seguro.}
+    \label{fig:nist_ssdf}
+\end{figure}
+
+\subsubsection{SSDLC: Ciclo de vida de desarrollo seguro del software}
+
+SSDLC significa \textit{Secure Software Development Life Cycle}, en español, Ciclo de Vida de Desarrollo Seguro del Software. Es un enfoque que integra actividades de seguridad en todas las fases del desarrollo.
+
+Según \textcite{devicente2019ssdlc}, el S-SDLC permite aplicar seguridad dentro de metodologías ágiles. Esto demuestra que la seguridad no tiene que ser un proceso separado, sino que puede incorporarse en la planificación, diseño, codificación, pruebas y mantenimiento.
+
+\begin{table}[H]
+\centering
+\caption{Fases generales del SSDLC}
+\label{tab:ssdlc}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Fase} & \textbf{Actividad de seguridad} \\ \hline
+Planificación & Identificar requisitos de seguridad y riesgos. \\ \hline
+Diseño & Aplicar arquitectura segura y modelado de amenazas. \\ \hline
+Desarrollo & Programar con buenas prácticas y evitar vulnerabilidades comunes. \\ \hline
+Pruebas & Realizar pruebas de seguridad, análisis estático o dinámico. \\ \hline
+Despliegue & Configurar entornos seguros y controlar accesos. \\ \hline
+Mantenimiento & Corregir vulnerabilidades y actualizar dependencias. \\ \hline
+\end{tabular}
+\end{table}
+
+La principal idea del SSDLC es que corregir una vulnerabilidad al final puede ser más costoso que prevenirla desde el diseño. Por eso, la seguridad debe formar parte del proceso de desarrollo desde el inicio.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/ssdlc_ciclo.png}
+    \caption{Fases del ciclo de vida de desarrollo seguro del software.}
+    \label{fig:ssdlc_ciclo}
+\end{figure}
+
+\subsubsection{Pipelines CI/CD seguros}
+
+CI/CD significa \textit{Continuous Integration} y \textit{Continuous Delivery/Deployment}, en español, Integración Continua y Entrega o Despliegue Continuo. Un pipeline CI/CD automatiza tareas como compilación, pruebas, análisis y despliegue de una aplicación.
+
+Según \textcite{ghaleb2026cicd}, las configuraciones CI/CD forman parte de las prácticas de desarrollo en aplicaciones modernas. Esto significa que la seguridad también debe integrarse dentro de estos flujos automáticos.
+
+Un pipeline seguro puede incluir análisis de dependencias, revisión de secretos expuestos, pruebas automatizadas, análisis estático de código y validación antes del despliegue.
+
+\begin{table}[H]
+\centering
+\caption{Controles de seguridad en pipelines CI/CD}
+\label{tab:cicd_seguro}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Control} & \textbf{Propósito} \\ \hline
+Análisis estático & Revisar código fuente en busca de vulnerabilidades. \\ \hline
+Análisis de dependencias & Detectar librerías vulnerables o desactualizadas. \\ \hline
+Gestión de secretos & Evitar exponer claves, tokens o contraseñas. \\ \hline
+Pruebas automatizadas & Validar que los cambios no rompan funcionalidades críticas. \\ \hline
+Revisión antes del despliegue & Reducir errores antes de publicar la aplicación. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:pipeline_cicd_seguro}, integrar seguridad en CI/CD permite detectar errores antes de que lleguen a producción.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/pipeline_cicd_seguro.png}
+    \caption{Pipeline CI/CD con controles de seguridad integrados.}
+    \label{fig:pipeline_cicd_seguro}
+\end{figure}
+
+\subsubsection{DevSecOps}
+
+DevSecOps significa \textit{Development, Security and Operations}, en español, Desarrollo, Seguridad y Operaciones. Este enfoque busca integrar la seguridad dentro del trabajo diario de desarrollo y operaciones.
+
+Según \textcite{myrbakken2017devsecops}, DevSecOps busca incorporar seguridad dentro de los procesos de desarrollo y operación del software. Esto significa que la seguridad no debe ser responsabilidad de una sola persona o etapa, sino de todo el equipo.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre desarrollo, seguridad y operaciones}
+\label{tab:devsecops}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Área} & \textbf{Responsabilidad} \\ \hline
+Desarrollo & Crear funcionalidades seguras y mantener código de calidad. \\ \hline
+Seguridad & Definir controles, pruebas y criterios de protección. \\ \hline
+Operaciones & Desplegar, monitorear y mantener sistemas disponibles. \\ \hline
+Equipo completo & Compartir responsabilidad sobre la seguridad del producto. \\ \hline
+\end{tabular}
+\end{table}
+
+DevSecOps se relaciona con el SSDLC porque ambos buscan evitar que la seguridad sea una revisión tardía. En lugar de corregir solo al final, se busca prevenir, detectar y mejorar durante todo el ciclo de vida del software.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/devsecops.png}
+    \caption{Integración de desarrollo, seguridad y operaciones en DevSecOps.}
+    \label{fig:devsecops}
+\end{figure}
+
+\subsubsection{Práctica de laboratorio: Snort y SQL Injection}
+
+La práctica de laboratorio se relacionó con el uso de herramientas de seguridad para analizar tráfico y detectar comportamientos sospechosos. En este contexto, Snort permite observar eventos de red, mientras que una prueba de SQL Injection permite comprender cómo una aplicación vulnerable puede recibir entradas maliciosas.
+
+SQL Injection significa inyección SQL. Es una vulnerabilidad que ocurre cuando una aplicación permite que datos ingresados por el usuario modifiquen una consulta a la base de datos. Esto puede permitir acceso no autorizado, filtración de información o alteración de datos.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre Snort, SQL Injection y seguridad web}
+\label{tab:snort_sqlinjection}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Relación con la práctica} \\ \hline
+Snort & Permite detectar tráfico o patrones sospechosos en la red. \\ \hline
+SQL Injection & Representa una vulnerabilidad web común. \\ \hline
+OWASP & Clasifica riesgos frecuentes en aplicaciones web. \\ \hline
+WAF & Puede ayudar a bloquear solicitudes maliciosas. \\ \hline
+SSDLC & Busca prevenir este tipo de fallas desde el desarrollo. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/sql_injection.png}
+    \caption{Funcionamiento general de un ataque de SQL Injection.}
+    \label{fig:sql_injection}
+\end{figure}
+
+\subsection{Conclusión}
+
+En esta clase se comprendió que la seguridad en aplicaciones web debe integrarse desde el diseño y mantenerse durante todo el ciclo de vida del software. OWASP permitió identificar riesgos comunes como inyección, fallas de autenticación y configuraciones inseguras, mientras que WAF se presentó como una herramienta de protección para aplicaciones expuestas. Además, el estudio de NIST SSDF, SSDLC, CI/CD seguro y DevSecOps permitió reconocer que la seguridad no debe aplicarse solo al final del desarrollo, sino durante todas sus etapas. Finalmente, la relación con Snort y SQL Injection permitió conectar la seguridad de redes con la protección de aplicaciones web.
+
+
+
+\section{Semana 4 – Clase 7 (14/07/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender el propósito de un Sistema de Gestión de Seguridad de la Información.
+    \item Identificar la relación entre SGSI, EGSI e ISO 27000.
+    \item Reconocer niveles de seguridad física, lógica, procedural y legal dentro de una organización.
+    \item Comprender el uso de ISO/IEC 27001 e ISO/IEC 27002 en la gestión de seguridad.
+    \item Relacionar el NIST Cybersecurity Framework con funciones de identificación, protección, detección, respuesta y recuperación.
+    \item Reconocer a MAGERIT como una metodología orientada al análisis y gestión de riesgos.
+    \item Comparar de forma general ISO/IEC 27002 y NIST Cybersecurity Framework.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se presentó el video \textit{Where the Hell is Matt?}, donde una persona aparece bailando en diferentes lugares del mundo, como Sídney, Lisboa, Miami, San Francisco, Vancouver, Río de Janeiro, Jerusalén, París, Montreal, Los Ángeles, São Paulo y Seattle. Aunque el video parece simple, transmite un mensaje importante sobre conexión, diversidad y participación.
+
+La reflexión permitió analizar que una acción sencilla puede unir a personas de distintos países, culturas e idiomas. En el video, el baile funciona como un lenguaje común que no necesita explicación técnica para ser comprendido. Esto permite relacionar la experiencia con el trabajo colaborativo, ya que muchas veces los proyectos grandes se construyen con la participación de personas diferentes.
+
+\begin{table}[H]
+\centering
+\caption{Ideas principales de la reflexión sobre \textit{Where the Hell is Matt?}}
+\label{tab:reflexion_matt}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Idea} & \textbf{Aprendizaje} \\ \hline
+Diversidad & Personas de distintos lugares pueden participar en una misma idea. \\ \hline
+Conexión & Una acción simple puede generar unión y colaboración. \\ \hline
+Participación & Los resultados mejoran cuando varias personas aportan desde su contexto. \\ \hline
+Visión global & Los problemas actuales no siempre se limitan a un solo país o institución. \\ \hline
+Trabajo conjunto & La cooperación permite lograr objetivos más amplios. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/reflexion_where_the_hell_is_matt.png}
+    \caption{Reflexión sobre diversidad, colaboración y visión global.}
+    \label{fig:reflexion_where_the_hell_is_matt}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{SGSI: Sistema de Gestión de Seguridad de la Información}
+
+SGSI significa Sistema de Gestión de Seguridad de la Información. Es un conjunto organizado de políticas, procesos, controles, responsabilidades y recursos que permiten proteger la información dentro de una organización.
+
+Según \textcite{martelo2015sgsi}, un SGSI puede apoyarse en componentes de gestión documental para organizar la seguridad de la información. Esto significa que la seguridad no depende únicamente de herramientas técnicas, sino también de procedimientos, registros, documentación y seguimiento.
+
+Un SGSI busca proteger la confidencialidad, integridad y disponibilidad de la información. Para lograrlo, se identifican activos, amenazas, vulnerabilidades, riesgos y controles.
+
+\begin{table}[H]
+\centering
+\caption{Componentes generales de un SGSI}
+\label{tab:componentes_sgsi}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Componente} & \textbf{Descripción} \\ \hline
+Políticas & Reglas generales que orientan la seguridad de la información. \\ \hline
+Procesos & Actividades organizadas para gestionar controles y riesgos. \\ \hline
+Activos & Información, sistemas, servicios o recursos que deben protegerse. \\ \hline
+Riesgos & Posibles eventos que podrían afectar la seguridad. \\ \hline
+Controles & Medidas aplicadas para reducir o gestionar riesgos. \\ \hline
+Mejora continua & Revisión periódica para fortalecer la seguridad. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:sgsi_componentes}, un SGSI integra elementos técnicos, administrativos y organizacionales para proteger la información.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/sgsi_componentes.png}
+    \caption{Componentes principales de un Sistema de Gestión de Seguridad de la Información.}
+    \label{fig:sgsi_componentes}
+\end{figure}
+
+\subsubsection{EGSI}
+
+EGSI puede entenderse como un enfoque de gestión de seguridad de la información orientado a organizar controles, riesgos y responsabilidades dentro de una institución. Su propósito es ayudar a que la seguridad no se maneje de forma improvisada, sino mediante planificación y seguimiento.
+
+En el contexto de la clase, EGSI se relacionó con la necesidad de proteger activos de información mediante controles físicos, lógicos, procedurales y legales. Esto permite que la organización no solo piense en computadoras o redes, sino también en documentos, personas, procesos y normativa.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre EGSI y gestión de seguridad}
+\label{tab:egsi_gestion}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Propósito dentro de EGSI} \\ \hline
+Activos & Identificar qué información o recurso debe protegerse. \\ \hline
+Amenazas & Reconocer eventos que podrían causar daño. \\ \hline
+Vulnerabilidades & Detectar debilidades que podrían ser aprovechadas. \\ \hline
+Riesgos & Analizar probabilidad e impacto de un incidente. \\ \hline
+Controles & Aplicar medidas para reducir los riesgos identificados. \\ \hline
+Responsables & Definir quién debe implementar, revisar o aprobar controles. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Niveles de seguridad: física, lógica, procedural y legal}
+
+Durante la clase se revisaron niveles de seguridad que permiten organizar la protección de una institución. Estos niveles ayudan a comprender que la seguridad de la información no se limita únicamente a contraseñas o firewalls.
+
+\begin{table}[H]
+\centering
+\caption{Niveles de seguridad en una organización}
+\label{tab:niveles_seguridad}
+\begin{tabular}{|p{0.24\linewidth}|p{0.66\linewidth}|}
+\hline
+\textbf{Nivel} & \textbf{Descripción y ejemplos} \\ \hline
+Física & Protege instalaciones y equipos. Incluye cerramientos, videovigilancia, control de acceso físico, pararrayos, UPS, reguladores y generadores eléctricos. \\ \hline
+Lógica & Protege sistemas, bases de datos, redes, repositorios digitales, controles de acceso, usuarios, roles y permisos. \\ \hline
+Procedural & Define procesos, normas internas, planes de respuesta, respaldos, gestión de incidentes y responsabilidades. \\ \hline
+Legal & Considera leyes, contratos, políticas institucionales, cumplimiento normativo y protección de datos. \\ \hline
+\end{tabular}
+\end{table}
+
+La seguridad física evita que un daño material afecte la continuidad del servicio. La seguridad lógica protege los sistemas digitales. La seguridad procedural ordena la forma de actuar ante situaciones normales o incidentes. Finalmente, la seguridad legal ayuda a cumplir normas y reducir responsabilidades.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/niveles_seguridad_sgsi.png}
+    \caption{Niveles de seguridad física, lógica, procedural y legal.}
+    \label{fig:niveles_seguridad_sgsi}
+\end{figure}
+
+\subsubsection{ISO/IEC 27000, 27001 y 27002}
+
+La familia ISO/IEC 27000 está orientada a la gestión de seguridad de la información. Estas normas permiten organizar conceptos, requisitos y controles para proteger la información en una organización.
+
+Según \textcite{disterer2013iso}, ISO/IEC 27000, 27001 y 27002 se utilizan para la gestión de seguridad de la información. Esto significa que estas normas ayudan a estructurar un SGSI y a seleccionar controles adecuados.
+
+ISO/IEC 27000 presenta términos y fundamentos. ISO/IEC 27001 define requisitos para implementar un SGSI. ISO/IEC 27002 ofrece controles y buenas prácticas para proteger activos de información.
+
+\begin{table}[H]
+\centering
+\caption{Normas principales de la familia ISO/IEC 27000}
+\label{tab:iso27000_clase7}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Norma} & \textbf{Propósito} \\ \hline
+ISO/IEC 27000 & Presenta conceptos, vocabulario y fundamentos de seguridad de la información. \\ \hline
+ISO/IEC 27001 & Define requisitos para implementar y mantener un SGSI. \\ \hline
+ISO/IEC 27002 & Presenta controles y buenas prácticas de seguridad. \\ \hline
+ISO/IEC 27005 & Se orienta a la gestión de riesgos de seguridad de la información. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:iso27000_familia}, las normas ISO/IEC 27000 permiten estructurar la seguridad desde una visión de gestión y mejora continua.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/iso27000_familia.png}
+    \caption{Familia ISO/IEC 27000 aplicada a la gestión de seguridad de la información.}
+    \label{fig:iso27000_familia}
+\end{figure}
+
+\subsubsection{NIST Cybersecurity Framework}
+
+El NIST Cybersecurity Framework es un marco de referencia que permite organizar actividades de ciberseguridad. Sus funciones principales son identificar, proteger, detectar, responder y recuperar.
+
+Según \textcite{shen2013nist}, el NIST Cybersecurity Framework presenta una estructura para gestionar actividades de ciberseguridad. Esto permite que una organización entienda sus riesgos, aplique controles y responda ante incidentes.
+
+\begin{table}[H]
+\centering
+\caption{Funciones principales del NIST Cybersecurity Framework}
+\label{tab:nist_csf_funciones}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Identificar & Reconocer activos, riesgos, amenazas y contexto organizacional. \\ \hline
+Proteger & Aplicar controles para reducir la probabilidad de incidentes. \\ \hline
+Detectar & Identificar eventos o comportamientos anómalos. \\ \hline
+Responder & Actuar frente a incidentes para contenerlos y gestionarlos. \\ \hline
+Recuperar & Restaurar servicios y mejorar después de un incidente. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:nist_csf_funciones}, este marco permite ver la seguridad como un ciclo continuo y no como una actividad aislada.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.86\linewidth]{img/nist_csf_funciones.png}
+    \caption{Funciones principales del NIST Cybersecurity Framework.}
+    \label{fig:nist_csf_funciones}
+\end{figure}
+
+\subsubsection{Comparación entre ISO/IEC 27002 y NIST Cybersecurity Framework}
+
+El Taller N.° 2 se relacionó con la comparación entre ISO/IEC 27002 y NIST Cybersecurity Framework. Ambos enfoques ayudan a mejorar la seguridad, pero tienen una orientación distinta.
+
+ISO/IEC 27002 se enfoca en controles y buenas prácticas que pueden aplicarse dentro de un SGSI. En cambio, NIST Cybersecurity Framework organiza la ciberseguridad mediante funciones generales como identificar, proteger, detectar, responder y recuperar.
+
+\begin{table}[H]
+\centering
+\caption{Comparación general entre ISO/IEC 27002 y NIST Cybersecurity Framework}
+\label{tab:comparacion_iso_nist}
+\begin{tabular}{|p{0.28\linewidth}|p{0.31\linewidth}|p{0.31\linewidth}|}
+\hline
+\textbf{Criterio} & \textbf{ISO/IEC 27002} & \textbf{NIST Cybersecurity Framework} \\ \hline
+Enfoque & Controles y buenas prácticas de seguridad. & Funciones para gestionar ciberseguridad. \\ \hline
+Uso principal & Apoyar la implementación de controles dentro de un SGSI. & Organizar actividades de ciberseguridad y gestión de riesgos. \\ \hline
+Estructura & Controles agrupados por dominios. & Identificar, proteger, detectar, responder y recuperar. \\ \hline
+Aplicación & Gestión interna de seguridad de la información. & Gestión amplia de riesgos de ciberseguridad. \\ \hline
+Resultado esperado & Controles definidos y aplicados. & Capacidad organizada para prevenir y responder ante incidentes. \\ \hline
+\end{tabular}
+\end{table}
+
+Ambos modelos pueden complementarse. ISO/IEC 27002 ayuda a seleccionar controles concretos, mientras que NIST CSF permite visualizar la gestión de seguridad como un proceso integral.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/comparacion_iso27002_nist.png}
+    \caption{Comparación general entre ISO/IEC 27002 y NIST Cybersecurity Framework.}
+    \label{fig:comparacion_iso27002_nist}
+\end{figure}
+
+\subsubsection{MAGERIT}
+
+MAGERIT es una metodología orientada al análisis y gestión de riesgos de los sistemas de información. En clase se mencionó que se organiza en tres libros, los cuales permiten guiar el proceso de análisis, apoyar la aplicación práctica y presentar elementos de referencia.
+
+Su propósito es identificar activos, amenazas, vulnerabilidades, impactos y medidas de protección. De esta manera, MAGERIT ayuda a tomar decisiones más ordenadas sobre qué controles implementar y cómo priorizar riesgos.
+
+\begin{table}[H]
+\centering
+\caption{Elementos básicos de análisis de riesgos en MAGERIT}
+\label{tab:magerit_riesgos}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Descripción} \\ \hline
+Activo & Recurso que tiene valor para la organización. \\ \hline
+Amenaza & Evento que podría causar daño. \\ \hline
+Vulnerabilidad & Debilidad que puede ser aprovechada por una amenaza. \\ \hline
+Impacto & Consecuencia que tendría un incidente. \\ \hline
+Riesgo & Combinación de probabilidad e impacto. \\ \hline
+Control & Medida aplicada para reducir o gestionar el riesgo. \\ \hline
+\end{tabular}
+\end{table}
+
+Aunque MAGERIT no se desarrolló en profundidad en la clase, se relaciona directamente con SGSI, ISO 27000 y NIST CSF porque todos buscan gestionar la seguridad mediante análisis, controles y mejora continua.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.86\linewidth]{img/magerit_riesgos.png}
+    \caption{Elementos generales del análisis de riesgos según MAGERIT.}
+    \label{fig:magerit_riesgos}
+\end{figure}
+
+\subsection{Conclusión}
+
+En esta clase se comprendió que la seguridad de la información debe gestionarse mediante procesos organizados y no únicamente mediante herramientas técnicas. El SGSI permite estructurar políticas, controles, riesgos y responsabilidades, mientras que ISO/IEC 27000, ISO/IEC 27001 e ISO/IEC 27002 ofrecen una base para implementar buenas prácticas. Además, el NIST Cybersecurity Framework permitió observar la ciberseguridad como un ciclo de identificación, protección, detección, respuesta y recuperación. Finalmente, MAGERIT se relacionó con la gestión de riesgos, destacando la importancia de identificar activos, amenazas, vulnerabilidades e impactos antes de aplicar controles.
+
+
+\section{Semana 4 – Clase 8 (16/07/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender el propósito general de los CIS Controls dentro de la protección de sistemas.
+    \item Reconocer la importancia de la informática forense en el análisis de incidentes.
+    \item Identificar mecanismos básicos para la detección y mitigación de ataques en redes IP.
+    \item Comprender el funcionamiento general de Metasploit Framework y sus tipos de módulos.
+    \item Explicar el propósito de CVE como sistema de identificación de vulnerabilidades.
+    \item Reconocer el uso de DVWA y OWASP Juice Shop como entornos vulnerables de práctica.
+    \item Comprender la función de OWASP ZAP en el análisis de seguridad de aplicaciones web.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se reflexionó sobre la parábola del hijo pródigo, presentada en Lucas 15. Esta historia muestra a un hijo que se aleja, toma malas decisiones y desperdicia sus recursos, pero luego reconoce sus errores y decide volver. La respuesta del padre no se centra únicamente en el castigo, sino en la oportunidad de restaurar, corregir y empezar de nuevo.
+
+Esta reflexión permitió analizar que equivocarse no siempre significa perder definitivamente una oportunidad. Lo importante es reconocer el error, asumir responsabilidad y corregir el camino. En la vida académica y profesional, esta idea se relaciona con la capacidad de aprender de las fallas y mejorar después de una mala decisión.
+
+\begin{table}[H]
+\centering
+\caption{Ideas principales de la reflexión sobre el hijo pródigo}
+\label{tab:reflexion_hijo_prodigo}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Idea} & \textbf{Aprendizaje} \\ \hline
+Reconocimiento del error & El primer paso para mejorar es aceptar que algo se hizo mal. \\ \hline
+Responsabilidad & Cada decisión tiene consecuencias que deben asumirse. \\ \hline
+Restauración & Un error puede convertirse en una oportunidad de cambio. \\ \hline
+Humildad & Pedir ayuda o volver a empezar no significa fracasar. \\ \hline
+Corrección & Aprender del error permite tomar mejores decisiones en el futuro. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.72\linewidth]{img/reflexion_hijo_prodigo.png}
+    \caption{Reflexión sobre error, responsabilidad y oportunidad de mejora.}
+    \label{fig:reflexion_hijo_prodigo}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{CIS Controls}
+
+CIS Controls significa \textit{Center for Internet Security Controls}, en español, Controles del Centro para la Seguridad de Internet. Son un conjunto de buenas prácticas que ayudan a proteger sistemas, redes y datos frente a amenazas comunes.
+
+Estos controles permiten priorizar acciones de seguridad. En lugar de aplicar medidas de forma desordenada, proponen pasos concretos como inventariar activos, controlar software, proteger configuraciones, administrar accesos y monitorear eventos.
+
+\begin{table}[H]
+\centering
+\caption{Ejemplos de controles asociados a CIS Controls}
+\label{tab:cis_controls}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Control} & \textbf{Propósito} \\ \hline
+Inventario de activos & Saber qué equipos, sistemas y aplicaciones existen en la organización. \\ \hline
+Control de software & Evitar el uso de programas no autorizados o inseguros. \\ \hline
+Gestión de vulnerabilidades & Identificar y corregir fallas de seguridad. \\ \hline
+Control de accesos & Limitar permisos según la función del usuario. \\ \hline
+Monitoreo de eventos & Detectar actividades sospechosas o anómalas. \\ \hline
+Respuesta ante incidentes & Actuar de forma organizada cuando ocurre un evento de seguridad. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:cis_controls}, los CIS Controls ayudan a organizar medidas de seguridad de forma priorizada y práctica.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.86\linewidth]{img/cis_controls.png}
+    \caption{Controles básicos para fortalecer la seguridad de una organización.}
+    \label{fig:cis_controls}
+\end{figure}
+
+\subsubsection{Informática forense}
+
+La informática forense es el área que se encarga de recolectar, preservar, analizar y presentar evidencias digitales. Su objetivo es comprender qué ocurrió durante un incidente, cómo ocurrió, qué sistemas fueron afectados y qué información puede servir como prueba.
+
+En una investigación forense se pueden analizar registros, archivos, tráfico de red, dispositivos, correos, accesos de usuarios y eventos del sistema. Para que la evidencia sea útil, debe mantenerse íntegra y documentada.
+
+\begin{table}[H]
+\centering
+\caption{Fases generales de la informática forense}
+\label{tab:informatica_forense}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Fase} & \textbf{Descripción} \\ \hline
+Identificación & Reconocer qué dispositivos o datos pueden contener evidencia. \\ \hline
+Preservación & Evitar que la evidencia sea alterada o eliminada. \\ \hline
+Recolección & Obtener copias o registros relevantes de forma controlada. \\ \hline
+Análisis & Revisar la evidencia para reconstruir los hechos. \\ \hline
+Reporte & Presentar los hallazgos de forma clara y ordenada. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/informatica_forense.png}
+    \caption{Proceso general de análisis en informática forense.}
+    \label{fig:informatica_forense}
+\end{figure}
+
+\subsubsection{Detección y mitigación de ataques reales a redes IP}
+
+La detección de ataques consiste en identificar comportamientos sospechosos dentro de una red. La mitigación, en cambio, busca reducir el impacto del ataque o detenerlo antes de que cause más daño.
+
+Un ataque a redes IP puede incluir escaneo de puertos, intentos de explotación, fuerza bruta, denegación de servicio, tráfico malicioso o conexiones no autorizadas. Para detectar estos eventos se pueden usar herramientas como IDS/IPS, firewalls, SIEM, registros del sistema y análisis de tráfico.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre detección y mitigación de ataques}
+\label{tab:deteccion_mitigacion}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Acción} & \textbf{Descripción} \\ \hline
+Detección & Identifica señales de posible ataque o comportamiento anómalo. \\ \hline
+Análisis & Revisa evidencias para comprender el origen y alcance del evento. \\ \hline
+Contención & Limita el avance del ataque dentro de la red. \\ \hline
+Mitigación & Reduce el impacto mediante bloqueos, reglas o cambios de configuración. \\ \hline
+Recuperación & Restaura servicios afectados y fortalece controles. \\ \hline
+\end{tabular}
+\end{table}
+
+Según \textcite{diaz2025pythonvulnerabilidades}, la automatización puede apoyar la detección y análisis de vulnerabilidades. Esto demuestra que las herramientas automatizadas ayudan a identificar fallas con mayor rapidez, aunque siempre deben complementarse con interpretación humana.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/mitigacion_ataques_redes.png}
+    \caption{Proceso general de detección y mitigación de ataques en redes IP.}
+    \label{fig:mitigacion_ataques_redes}
+\end{figure}
+
+\subsubsection{Metasploit Framework}
+
+Metasploit Framework es una herramienta utilizada para buscar, analizar y ejecutar pruebas de seguridad sobre vulnerabilidades conocidas. Su uso debe realizarse únicamente en entornos autorizados, laboratorios o sistemas propios.
+
+
+\begin{table}[H]
+\centering
+\caption{Tipos de módulos en Metasploit Framework}
+\label{tab:modulos_metasploit}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Módulo} & \textbf{Función} \\ \hline
+Auxiliary & Escanea, investiga o recopila información del objetivo sin explotarlo directamente. \\ \hline
+Exploits & Aprovechan una vulnerabilidad para afectar el sistema o conseguir acceso. \\ \hline
+Payloads & Código que se ejecuta en el objetivo después de una explotación exitosa. \\ \hline
+Post & Se usa después del acceso para recopilar información o realizar acciones posteriores. \\ \hline
+Encoders & Modifican el payload para cambiar su forma o evitar detecciones simples. \\ \hline
+Nops & Rellenan espacio en memoria para apoyar la estabilidad de ciertos exploits. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/metasploit_modulos.png}
+    \caption{Tipos de módulos utilizados en Metasploit Framework.}
+    \label{fig:metasploit_modulos}
+\end{figure}
+
+\subsubsection{CVE: Common Vulnerabilities and Exposures}
+
+CVE significa \textit{Common Vulnerabilities and Exposures}, en español, Vulnerabilidades y Exposiciones Comunes. Es un sistema público que asigna identificadores únicos a vulnerabilidades conocidas en software, hardware o firmware.
+
+Según \textcite{mell2002cve}, CVE funciona como un esquema común para nombrar vulnerabilidades. Esto significa que permite que investigadores, empresas y herramientas se refieran a una misma vulnerabilidad usando un código estandarizado.
+
+Por ejemplo, un identificador CVE permite buscar información sobre la falla, productos afectados, severidad, parches disponibles y posibles exploits relacionados.
+
+\begin{table}[H]
+\centering
+\caption{Utilidad de un identificador CVE}
+\label{tab:cve_utilidad}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Uso} & \textbf{Descripción} \\ \hline
+Identificación & Asigna un código único a una vulnerabilidad. \\ \hline
+Comunicación & Permite que distintas fuentes hablen de la misma falla. \\ \hline
+Búsqueda & Facilita encontrar información técnica o parches. \\ \hline
+Gestión de riesgos & Ayuda a priorizar correcciones según severidad. \\ \hline
+Relación con exploits & Permite asociar vulnerabilidades con módulos o pruebas. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/cve_identificacion.png}
+    \caption{Uso de CVE para identificar vulnerabilidades conocidas.}
+    \label{fig:cve_identificacion}
+\end{figure}
+
+\subsubsection{DVWA}
+
+DVWA significa \textit{Damn Vulnerable Web Application}, en español, Aplicación Web Intencionalmente Vulnerable. Es una aplicación creada para practicar seguridad web en un ambiente seguro y controlado.
+
+DVWA permite experimentar con vulnerabilidades como SQL Injection, XSS, CSRF, autenticación débil y otras fallas comunes. Su objetivo no es usarse en producción, sino servir como laboratorio para estudiantes y profesionales.
+
+\begin{table}[H]
+\centering
+\caption{Uso educativo de DVWA}
+\label{tab:dvwa}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Aspecto} & \textbf{Descripción} \\ \hline
+Propósito & Practicar pruebas de seguridad web de forma controlada. \\ \hline
+Tipo de entorno & Aplicación vulnerable local. \\ \hline
+Vulnerabilidades & SQL Injection, XSS, CSRF, autenticación débil, entre otras. \\ \hline
+Uso recomendado & Laboratorios, clases y entrenamiento ético. \\ \hline
+Riesgo & No debe exponerse a internet ni usarse en producción. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/dvwa_entorno.png}
+    \caption{DVWA como entorno vulnerable para prácticas de seguridad web.}
+    \label{fig:dvwa_entorno}
+\end{figure}
+
+\subsubsection{msfconsole}
+
+\texttt{msfconsole} es la interfaz principal de línea de comandos de Metasploit Framework. Desde esta consola se pueden buscar módulos, seleccionarlos, revisar información, configurar parámetros y ejecutar pruebas.
+
+En clase se relacionó \texttt{msfconsole} con comandos como \texttt{search}, \texttt{use}, \texttt{info}, \texttt{set} y \texttt{run}. Estos comandos permiten organizar una prueba dentro de Metasploit.
+
+\begin{table}[H]
+\centering
+\caption{Comandos básicos de msfconsole}
+\label{tab:msfconsole}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Comando} & \textbf{Función} \\ \hline
+\texttt{search} & Busca módulos por nombre, servicio o CVE. \\ \hline
+\texttt{use} & Selecciona un módulo para trabajar con él. \\ \hline
+\texttt{info} & Muestra información técnica del módulo. \\ \hline
+\texttt{show options} & Presenta parámetros requeridos o disponibles. \\ \hline
+\texttt{set} & Configura valores como IP objetivo o puerto. \\ \hline
+\texttt{run} & Ejecuta el módulo seleccionado. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{OWASP ZAP}
+
+OWASP ZAP significa \textit{Zed Attack Proxy}. Es una herramienta de código abierto utilizada para analizar la seguridad de aplicaciones web. Funciona como un proxy entre el navegador y la aplicación, permitiendo observar solicitudes, respuestas y posibles vulnerabilidades.
+
+Según \textcite{putra2024owaspzap}, OWASP ZAP puede apoyar la detección de brechas de seguridad en sitios web. Esto significa que ayuda a identificar fallas durante pruebas de seguridad, especialmente en aplicaciones web.
+
+La guía de laboratorio de OWASP ZAP indica que la herramienta permite realizar análisis pasivo, escaneo activo y detección de vulnerabilidades en aplicaciones inseguras como DVWA o Juice Shop. :contentReference[oaicite:3]{index=3}
+
+\begin{table}[H]
+\centering
+\caption{Funciones principales de OWASP ZAP}
+\label{tab:owasp_zap}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Proxy & Intercepta tráfico entre navegador y aplicación web. \\ \hline
+Análisis pasivo & Observa tráfico sin modificarlo directamente. \\ \hline
+Escaneo activo & Envía pruebas controladas para detectar vulnerabilidades. \\ \hline
+Alertas & Clasifica posibles hallazgos de seguridad. \\ \hline
+Reporte & Genera informes con vulnerabilidades y recomendaciones. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/owasp_zap_proxy.png}
+    \caption{OWASP ZAP funcionando como proxy para analizar una aplicación web.}
+    \label{fig:owasp_zap_proxy}
+\end{figure}
+
+\subsubsection{OWASP Juice Shop}
+
+OWASP Juice Shop es una aplicación web vulnerable creada con fines educativos. Permite practicar ataques y pruebas de seguridad en un entorno controlado, especialmente sobre riesgos comunes de aplicaciones web.
+
+A diferencia de aplicaciones reales, Juice Shop está diseñada para contener fallas intencionales. Por ello, es útil para aprender sobre inyección, autenticación débil, exposición de datos, fallas de control de acceso y otros riesgos.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre DVWA, Juice Shop y OWASP ZAP}
+\label{tab:dvwa_juice_zap}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Herramienta o entorno} & \textbf{Función} \\ \hline
+DVWA & Aplicación vulnerable para practicar ataques web básicos. \\ \hline
+Juice Shop & Aplicación vulnerable moderna con múltiples retos de seguridad. \\ \hline
+OWASP ZAP & Herramienta para interceptar, analizar y reportar vulnerabilidades web. \\ \hline
+Navegador & Medio desde donde el usuario interactúa con la aplicación. \\ \hline
+Kali Linux & Entorno donde se pueden ejecutar herramientas de análisis. \\ \hline
+\end{tabular}
+\end{table}
+
+La relación entre estas herramientas permite practicar seguridad web sin afectar sistemas reales. DVWA y Juice Shop funcionan como objetivos vulnerables, mientras que OWASP ZAP ayuda a identificar y documentar los hallazgos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/juice_shop_entorno.png}
+    \caption{OWASP Juice Shop como aplicación vulnerable para prácticas de seguridad web.}
+    \label{fig:juice_shop_entorno}
+\end{figure}
+
+\subsection{Conclusión}
+
+En esta clase se comprendió la relación entre controles de seguridad, análisis forense, detección de ataques y herramientas de práctica ofensiva. Los CIS Controls permiten organizar medidas de protección, mientras que la informática forense ayuda a analizar incidentes y aprender de ellos. Además, Metasploit Framework, CVE, DVWA, OWASP ZAP y Juice Shop permitieron reconocer la importancia de practicar en entornos controlados y autorizados. Finalmente, se reforzó que el uso de herramientas ofensivas debe tener un propósito educativo, ético y orientado a mejorar la seguridad de los sistemas.
+
+
+
+\section{Semana 5 – Clase 9 (16/07/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Comprender el propósito de la inteligencia de amenazas dentro de la ciberseguridad.
+    \item Identificar la relación entre información, análisis y respuesta ante amenazas.
+    \item Reconocer el concepto de threat hunting automatizado como búsqueda proactiva de amenazas.
+    \item Relacionar el uso de automatización y aprendizaje automático con la detección de comportamientos sospechosos.
+    \item Comprender la importancia de la seguridad de identidad dentro de entornos modernos.
+    \item Analizar los temas expuestos por los grupos como parte del aprendizaje colaborativo de la asignatura.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se realizó una reflexión basada en varios textos bíblicos, entre ellos Filipenses 4:4, Salmo 23, Salmo 27 y Filipenses 4:13. Estos pasajes transmiten ideas relacionadas con alegría, confianza, fortaleza y seguridad en momentos de dificultad.
+
+La reflexión permitió comprender que una persona no siempre puede controlar los problemas que aparecen, pero sí puede decidir cómo enfrentarlos. En el ámbito académico, esto se relaciona con mantener una actitud firme frente a exposiciones, evaluaciones, prácticas o temas complejos.
+
+\begin{table}[H]
+\centering
+\caption{Ideas principales de la reflexión sobre confianza y fortaleza}
+\label{tab:reflexion_confianza_fortaleza}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Idea} & \textbf{Aprendizaje} \\ \hline
+Alegría & Ayuda a mantener una actitud positiva incluso en momentos exigentes. \\ \hline
+Confianza & Permite avanzar aunque exista incertidumbre o dificultad. \\ \hline
+Fortaleza & Ayuda a no rendirse ante errores, presión o cansancio. \\ \hline
+Dirección & Tener una guía permite tomar mejores decisiones. \\ \hline
+Perseverancia & El esfuerzo constante permite superar retos académicos y profesionales. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/reflexion_confianza_fortaleza.png}
+    \caption{Reflexión sobre confianza, fortaleza y perseverancia frente a los desafíos.}
+    \label{fig:reflexion_confianza_fortaleza}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{Exposiciones como estrategia de aprendizaje}
+
+En esta clase se desarrollaron exposiciones grupales relacionadas con temas actuales de ciberseguridad. Esta dinámica permitió que cada grupo investigara, organizara información y explicara un tema específico al resto de la clase.
+
+Las exposiciones son importantes porque ayudan a fortalecer la comprensión de conceptos técnicos. No solo se trata de leer información, sino de seleccionar lo más relevante, explicarlo con claridad y relacionarlo con ejemplos prácticos.
+
+\begin{table}[H]
+\centering
+\caption{Temas expuestos durante la clase}
+\label{tab:exposiciones_clase9}
+\begin{tabular}{|p{0.24\linewidth}|p{0.66\linewidth}|}
+\hline
+\textbf{Grupo} & \textbf{Tema expuesto} \\ \hline
+Grupo 2 & Inteligencia de amenazas. \\ \hline
+Grupo 1 & Threat hunting automatizado. \\ \hline
+Grupo 3 & Identity posture security. \\ \hline
+\end{tabular}
+\end{table}
+
+Estos temas tienen relación entre sí porque todos buscan mejorar la capacidad de una organización para anticiparse, detectar y responder frente a riesgos de seguridad.
+
+\subsubsection{Grupo 2: Inteligencia de amenazas}
+
+La inteligencia de amenazas, conocida en inglés como \textit{Threat Intelligence}, consiste en recolectar, analizar y utilizar información sobre amenazas de ciberseguridad. Su objetivo es ayudar a las organizaciones a comprender quién puede atacarlas, qué técnicas podrían utilizarse y cómo prepararse mejor.
+
+Según \textcite{anchala2024incidentes}, la inteligencia de amenazas puede integrarse en la gestión de incidentes para apoyar la contención de ataques informáticos. Esto significa que no solo sirve para conocer amenazas, sino también para tomar decisiones durante la respuesta a incidentes.
+
+La inteligencia de amenazas puede incluir información sobre direcciones IP maliciosas, dominios sospechosos, malware, vulnerabilidades explotadas, tácticas de atacantes y campañas activas.
+
+
+Tal como se observa en la Figura \ref{fig:inteligencia_amenazas}, la inteligencia de amenazas transforma datos dispersos en información útil para la toma de decisiones.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/inteligencia_amenazas.png}
+    \caption{Elementos principales de la inteligencia de amenazas.}
+    \label{fig:inteligencia_amenazas}
+\end{figure}
+
+\subsubsection{Flujo de inteligencia de amenazas}
+
+La inteligencia de amenazas puede organizarse como un proceso. Primero se recolectan datos, luego se analizan, se contextualizan y finalmente se utilizan para tomar decisiones de seguridad.
+
+\begin{table}[H]
+\centering
+\caption{Flujo general de inteligencia de amenazas}
+\label{tab:flujo_threat_intelligence}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Etapa} & \textbf{Propósito} \\ \hline
+Recolección & Obtener datos desde fuentes internas o externas. \\ \hline
+Análisis & Revisar si los datos representan una amenaza real. \\ \hline
+Contextualización & Relacionar la amenaza con los activos de la organización. \\ \hline
+Priorización & Determinar qué amenazas requieren atención inmediata. \\ \hline
+Acción & Aplicar controles, alertas, bloqueos o medidas de respuesta. \\ \hline
+\end{tabular}
+\end{table}
+
+Este flujo es importante porque no toda alerta tiene la misma gravedad. Una organización debe saber diferenciar entre información útil, ruido y eventos que realmente requieren una acción inmediata.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/flujo_threat_intelligence.png}
+    \caption{Flujo general para transformar datos en inteligencia de amenazas.}
+    \label{fig:flujo_threat_intelligence}
+\end{figure}
+
+\subsubsection{Grupo 1: Threat hunting automatizado}
+
+Threat hunting significa búsqueda de amenazas. Es una actividad proactiva que intenta encontrar comportamientos sospechosos dentro de una red o sistema antes de que se conviertan en incidentes graves.
+
+A diferencia de una alerta tradicional, el threat hunting no espera únicamente a que una herramienta avise. El analista formula hipótesis, busca señales débiles, revisa registros y trata de descubrir actividad maliciosa que pudo pasar desapercibida.
+
+Según \textcite{aragones2022threathunting}, las técnicas de Machine Learning pueden aplicarse al threat hunting. Esto significa que la automatización puede ayudar a detectar patrones anómalos o comportamientos que serían difíciles de revisar manualmente.
+
+
+
+Tal como se observa en la Figura \ref{fig:threat_hunting_automatizado}, el threat hunting automatizado combina datos, hipótesis, análisis y herramientas para buscar amenazas ocultas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/threat_hunting_automatizado.png}
+    \caption{Proceso general de threat hunting automatizado.}
+    \label{fig:threat_hunting_automatizado}
+\end{figure}
+
+\subsubsection{Automatización y Machine Learning en threat hunting}
+
+La automatización permite procesar grandes cantidades de registros, eventos y tráfico de red. Esto es útil porque un analista humano no puede revisar manualmente todos los datos generados por una organización.
+
+Machine Learning puede ayudar a identificar patrones anómalos, clasificar eventos o detectar comportamientos que se alejan de lo normal. Sin embargo, no reemplaza completamente al analista, ya que los resultados deben interpretarse y validarse.
+
+\begin{table}[H]
+\centering
+\caption{Aportes de la automatización al threat hunting}
+\label{tab:automatizacion_threat_hunting}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Aporte} & \textbf{Descripción} \\ \hline
+Velocidad & Permite revisar grandes volúmenes de datos en menos tiempo. \\ \hline
+Priorización & Ayuda a identificar eventos que podrían tener mayor riesgo. \\ \hline
+Detección de anomalías & Encuentra comportamientos fuera de lo común. \\ \hline
+Reducción de tareas repetitivas & Libera al analista de revisiones manuales extensas. \\ \hline
+Apoyo a decisiones & Entrega información para investigar con mayor precisión. \\ \hline
+\end{tabular}
+\end{table}
+
+La automatización debe utilizarse con cuidado, ya que puede generar falsos positivos o pasar por alto eventos si no está bien configurada. Por ello, el criterio humano sigue siendo necesario.
+
+\subsubsection{Grupo 3: Identity Posture Security}
+
+Identity Posture Security puede entenderse como la revisión y fortalecimiento de la postura de seguridad de las identidades dentro de una organización. Se enfoca en analizar usuarios, roles, permisos, accesos y configuraciones relacionadas con identidad.
+
+En entornos modernos, la identidad se ha convertido en uno de los puntos más importantes de seguridad. Muchas amenazas actuales no necesitan romper una red directamente; pueden usar credenciales robadas, permisos excesivos o cuentas mal configuradas.
+
+Según \textcite{upadhyaya2025posture}, la gestión de postura puede relacionarse con modelos Zero Trust. Esto significa que la seguridad de identidad debe revisarse continuamente y no asumir que un usuario es confiable solo porque ya inició sesión.
+
+\begin{table}[H]
+\centering
+\caption{Elementos revisados en Identity Posture Security}
+\label{tab:identity_posture}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Descripción} \\ \hline
+Usuarios & Revisar cuentas activas, inactivas o innecesarias. \\ \hline
+Roles & Verificar si los roles asignados corresponden a las funciones reales. \\ \hline
+Permisos & Identificar permisos excesivos o mal configurados. \\ \hline
+Autenticación & Evaluar uso de contraseñas seguras y multifactor. \\ \hline
+Accesos privilegiados & Controlar cuentas con permisos administrativos. \\ \hline
+Monitoreo & Detectar accesos inusuales o comportamientos sospechosos. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:identity_posture_security}, la postura de identidad busca reducir riesgos asociados a cuentas, privilegios y accesos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/identity_posture_security.png}
+    \caption{Elementos principales de Identity Posture Security.}
+    \label{fig:identity_posture_security}
+\end{figure}
+
+\subsubsection{Relación entre inteligencia de amenazas, threat hunting e identidad}
+
+Los tres temas expuestos se complementan dentro de una estrategia de ciberseguridad. La inteligencia de amenazas permite conocer qué riesgos existen. El threat hunting ayuda a buscar señales de esos riesgos dentro de la organización. La seguridad de identidad reduce la posibilidad de que un atacante use cuentas o permisos para avanzar dentro del sistema.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre los temas expuestos}
+\label{tab:relacion_exposiciones_clase9}
+\begin{tabular}{|p{0.3\linewidth}|p{0.6\linewidth}|}
+\hline
+\textbf{Tema} & \textbf{Aporte a la ciberseguridad} \\ \hline
+Inteligencia de amenazas & Permite comprender amenazas externas y priorizar riesgos. \\ \hline
+Threat hunting automatizado & Busca comportamientos sospechosos antes de que causen mayor daño. \\ \hline
+Identity Posture Security & Reduce riesgos asociados a usuarios, roles, permisos y credenciales. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/gestion_identidades.png}
+    \caption{Relación entre amenazas, búsqueda proactiva y gestión de identidades.}
+    \label{fig:gestion_identidades}
+\end{figure}
+
+\subsection{Conclusión}
+
+En esta clase se analizaron temas actuales de ciberseguridad mediante exposiciones grupales. La inteligencia de amenazas permitió comprender cómo la información sobre atacantes, vulnerabilidades e indicadores puede apoyar la respuesta ante incidentes. El threat hunting automatizado mostró la importancia de buscar amenazas de forma proactiva, utilizando herramientas y técnicas como Machine Learning para analizar grandes volúmenes de datos. Finalmente, Identity Posture Security permitió reconocer que la identidad es un punto crítico de protección, especialmente en entornos modernos donde los accesos, roles y permisos deben revisarse continuamente. En conjunto, estos temas refuerzan la importancia de anticiparse a los riesgos y no limitarse únicamente a reaccionar cuando ya ocurrió un incidente.
+
+
+\section{Semana 5 – Clase 10 (16/07/2026)}
+
+\subsection{Objetivos de aprendizaje}
+
+Al finalizar esta clase, el estudiante será capaz de:
+
+\begin{itemize}
+    \item Diferenciar seguridad de la información, ciberseguridad, ciberespacio y ciberdefensa.
+    \item Comprender la importancia de la ciberdefensa dentro de la protección de infraestructuras digitales.
+    \item Reconocer el propósito del threat hunting automatizado dentro de la detección proactiva de amenazas.
+    \item Identificar la función de los monitores de integridad de archivos.
+    \item Relacionar la seguridad en la nube con prácticas DevSecOps.
+    \item Comprender la importancia de analizar riesgos en dependencias de Python.
+    \item Reconocer el uso de blockchain como propuesta tecnológica para votaciones digitales.
+    \item Analizar los temas expuestos por los grupos como parte del aprendizaje colaborativo.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Durante la clase se realizó una reflexión breve sobre la importancia de estudiar. Aunque la idea puede parecer sencilla, se relaciona directamente con la formación profesional, ya que el conocimiento no se construye en un solo día, sino mediante constancia, práctica y disciplina.
+
+Estudiar no significa únicamente memorizar conceptos para una evaluación. También implica comprender, relacionar ideas, corregir errores y prepararse para resolver problemas reales. En el área de ciberseguridad, esta actitud es especialmente importante porque las amenazas cambian constantemente y las herramientas se actualizan con rapidez.
+
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/reflexion_estudio_constancia.png}
+    \caption{Reflexión sobre estudio, constancia y actualización profesional.}
+    \label{fig:reflexion_estudio_constancia}
+\end{figure}
+
+\subsection{Desarrollo}
+
+\subsubsection{Exposiciones como cierre de la unidad}
+
+En esta clase se continuó con las exposiciones grupales relacionadas con temas actuales de ciberseguridad. Esta actividad permitió revisar conceptos amplios y conectar la seguridad técnica con áreas como nube, DevSecOps, análisis de dependencias, integridad de archivos, ciberdefensa y blockchain.
+
+\begin{table}[H]
+\centering
+\caption{Temas expuestos durante la clase}
+\label{tab:exposiciones_clase10}
+\begin{tabular}{|p{0.24\linewidth}|p{0.66\linewidth}|}
+\hline
+\textbf{Grupo} & \textbf{Tema expuesto} \\ \hline
+Grupo 4 & Threat hunting automatizado. \\ \hline
+Grupo 5 & Monitores de integridad de archivos. \\ \hline
+Grupo 6 & Seguridad en la nube y DevSecOps. \\ \hline
+Grupo 7 & Analizador de riesgos de dependencias en Python. \\ \hline
+Grupo 8 & Blockchain en votaciones. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/exposiciones_ciberseguridad.png}
+    \caption{Temas principales de las exposiciones de ciberseguridad.}
+    \label{fig:exposiciones_ciberseguridad}
+\end{figure}
+
+\subsubsection{Seguridad de la información, ciberseguridad, ciberespacio y ciberdefensa}
+
+La seguridad de la información busca proteger los datos frente a accesos no autorizados, modificaciones indebidas o pérdida de disponibilidad. Su alcance incluye información digital, física, documental y organizacional.
+
+La ciberseguridad se enfoca en proteger sistemas, redes, aplicaciones, dispositivos y servicios digitales frente a amenazas tecnológicas. Aunque se relaciona con la seguridad de la información, tiene un enfoque más orientado al entorno digital.
+
+El ciberespacio es el entorno donde interactúan redes, sistemas, usuarios, servicios digitales e infraestructura tecnológica. En este espacio ocurren comunicaciones, transacciones, ataques, defensa y operaciones digitales.
+
+La ciberdefensa se relaciona con la protección estratégica de un Estado, institución o infraestructura crítica frente a amenazas en el ciberespacio. Según \textcite{villacis2022ciberseguridad}, la ciberseguridad y la ciberdefensa son conceptos relevantes para analizar la situación actual del Ecuador. Esto permite comprender que la protección digital también tiene impacto nacional e institucional.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre conceptos de seguridad digital}
+\label{tab:seguridad_ciberseguridad_ciberdefensa}
+\begin{tabular}{|p{0.25\linewidth}|p{0.65\linewidth}|}
+\hline
+\textbf{Concepto} & \textbf{Descripción} \\ \hline
+Seguridad de la información & Protege la confidencialidad, integridad y disponibilidad de la información en cualquier formato. \\ \hline
+Ciberseguridad & Protege sistemas, redes, aplicaciones y servicios digitales. \\ \hline
+Ciberespacio & Entorno digital donde interactúan usuarios, sistemas, redes e infraestructuras. \\ \hline
+Ciberdefensa & Protección estratégica frente a amenazas digitales que pueden afectar instituciones o al Estado. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:ciberespacio_ciberdefensa}, estos conceptos están relacionados, pero no significan exactamente lo mismo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/ciberespacio_ciberdefensa.png}
+    \caption{Relación entre seguridad de la información, ciberseguridad, ciberespacio y ciberdefensa.}
+    \label{fig:ciberespacio_ciberdefensa}
+\end{figure}
+
+\subsubsection{Grupo 4: Threat hunting automatizado}
+
+Threat hunting significa búsqueda de amenazas. Es una práctica proactiva que busca identificar comportamientos sospechosos antes de que se conviertan en incidentes graves.
+
+El threat hunting automatizado utiliza herramientas, reglas, análisis de datos o técnicas de Machine Learning para revisar grandes cantidades de información. Esto permite encontrar patrones anómalos que podrían pasar desapercibidos si se revisan manualmente.
+
+Según \textcite{aragones2022threathunting}, las técnicas de Machine Learning pueden aplicarse al threat hunting. Esto significa que la automatización ayuda a descubrir patrones sospechosos, aunque siempre se requiere interpretación humana para validar resultados.
+
+\begin{table}[H]
+\centering
+\caption{Aportes del threat hunting automatizado}
+\label{tab:threat_hunting_clase10}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Aporte} & \textbf{Descripción} \\ \hline
+Búsqueda proactiva & No espera únicamente a que exista una alerta. \\ \hline
+Análisis de datos & Revisa logs, eventos y comportamiento de usuarios o sistemas. \\ \hline
+Automatización & Permite procesar grandes volúmenes de información. \\ \hline
+Detección temprana & Ayuda a identificar señales antes de un incidente mayor. \\ \hline
+Apoyo al analista & Reduce tareas repetitivas y facilita la investigación. \\ \hline
+\end{tabular}
+\end{table}
+
+El threat hunting automatizado no reemplaza al especialista de seguridad, sino que lo apoya. Las herramientas pueden detectar patrones, pero el analista debe interpretar el contexto y decidir si realmente existe un riesgo.
+
+\subsubsection{Grupo 5: Monitores de integridad de archivos}
+
+Los monitores de integridad de archivos son herramientas que permiten verificar si un archivo fue modificado, eliminado o reemplazado sin autorización. Funcionan comparando el estado actual de los archivos con una versión registrada anteriormente.
+
+Este tipo de monitoreo es importante porque muchos ataques modifican archivos de configuración, ejecutables, scripts o registros. Si una organización detecta estos cambios a tiempo, puede investigar y responder antes de que el daño aumente.
+
+\begin{table}[H]
+\centering
+\caption{Funciones de un monitor de integridad de archivos}
+\label{tab:file_integrity_monitoring}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Función} & \textbf{Descripción} \\ \hline
+Registro base & Guarda el estado inicial de archivos importantes. \\ \hline
+Comparación & Revisa si el archivo cambió respecto al estado original. \\ \hline
+Alerta & Notifica cambios sospechosos o no autorizados. \\ \hline
+Investigación & Ayuda a determinar qué archivo cambió y cuándo ocurrió. \\ \hline
+Prevención indirecta & Permite detectar ataques o errores de configuración. \\ \hline
+\end{tabular}
+\end{table}
+
+Estos monitores se relacionan con la integridad, uno de los principios de la seguridad de la información. Si un archivo cambia sin autorización, la organización debe investigarlo para determinar si fue una actualización legítima, un error o una actividad maliciosa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\linewidth]{img/file_integrity_monitoring.png}
+    \caption{Funcionamiento general de un monitor de integridad de archivos.}
+    \label{fig:file_integrity_monitoring}
+\end{figure}
+
+\subsubsection{Grupo 6: Seguridad en la nube y DevSecOps}
+
+La seguridad en la nube busca proteger datos, aplicaciones, identidades y servicios alojados en proveedores externos. Este tipo de seguridad requiere comprender el modelo de responsabilidad compartida, donde tanto el proveedor como el cliente tienen obligaciones.
+
+DevSecOps significa \textit{Development, Security and Operations}, en español, Desarrollo, Seguridad y Operaciones. Según \textcite{myrbakken2017devsecops}, DevSecOps integra seguridad dentro de los procesos de desarrollo y operación. Esto significa que la seguridad no debe revisarse solo al final, sino durante todo el ciclo de vida del software.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre seguridad en la nube y DevSecOps}
+\label{tab:nube_devsecops}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Relación con seguridad} \\ \hline
+Identidades & Controlar usuarios, roles, permisos y accesos. \\ \hline
+Datos & Proteger información almacenada o transmitida en la nube. \\ \hline
+Configuraciones & Evitar servicios expuestos o permisos excesivos. \\ \hline
+Automatización & Integrar controles de seguridad en pipelines. \\ \hline
+DevSecOps & Incluir seguridad en desarrollo, despliegue y operación. \\ \hline
+\end{tabular}
+\end{table}
+
+Según \textcite{ghaleb2026cicd}, las configuraciones CI/CD forman parte de prácticas modernas de desarrollo. Por ello, integrar controles de seguridad en pipelines ayuda a detectar errores antes de que lleguen a producción.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/seguridad_nube_devsecops.png}
+    \caption{Relación entre seguridad en la nube, DevSecOps y automatización.}
+    \label{fig:seguridad_nube_devsecops}
+\end{figure}
+
+\subsubsection{Grupo 7: Analizador de riesgos de dependencias en Python}
+
+Las aplicaciones modernas suelen utilizar librerías y dependencias externas. Esto facilita el desarrollo, pero también introduce riesgos si una dependencia contiene vulnerabilidades, está desactualizada o proviene de una fuente no confiable.
+
+Un analizador de riesgos de dependencias en Python permite revisar paquetes instalados, versiones utilizadas y posibles vulnerabilidades conocidas. Este tipo de herramienta ayuda a identificar problemas antes de que sean explotados.
+
+Según \textcite{diaz2025pythonvulnerabilidades}, una herramienta automatizada puede apoyar la detección y análisis de vulnerabilidades mediante Python. Esto demuestra que la automatización puede fortalecer la revisión de seguridad en proyectos de software.
+
+\begin{table}[H]
+\centering
+\caption{Riesgos asociados a dependencias en Python}
+\label{tab:dependencias_python}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Riesgo} & \textbf{Descripción} \\ \hline
+Dependencia vulnerable & Una librería tiene una falla de seguridad conocida. \\ \hline
+Versión desactualizada & El proyecto utiliza una versión antigua sin parches. \\ \hline
+Dependencia abandonada & El paquete ya no recibe mantenimiento. \\ \hline
+Paquete malicioso & Una librería puede incluir código dañino. \\ \hline
+Dependencias transitivas & Una librería instalada depende de otras que también pueden ser vulnerables. \\ \hline
+\end{tabular}
+\end{table}
+
+Este tema se relaciona con DevSecOps porque la revisión de dependencias puede integrarse en un pipeline CI/CD. De esta forma, el sistema puede alertar cuando una librería insegura entra al proyecto.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/riesgo_dependencias_python.png}
+    \caption{Análisis de riesgos asociados a dependencias en proyectos Python.}
+    \label{fig:riesgo_dependencias_python}
+\end{figure}
+
+\subsubsection{Grupo 8: Blockchain en votaciones}
+
+Blockchain es una tecnología basada en registros distribuidos, donde la información se almacena en bloques enlazados criptográficamente. En el contexto de votaciones, se propone como una alternativa para mejorar trazabilidad, transparencia e integridad de los registros.
+
+Sin embargo, su uso en votaciones también presenta retos. No basta con que los votos queden registrados; también se deben proteger la identidad del votante, el secreto del voto, la disponibilidad del sistema, la auditoría y la confianza pública.
+
+\begin{table}[H]
+\centering
+\caption{Ventajas y retos de blockchain en votaciones}
+\label{tab:blockchain_votaciones}
+\begin{tabular}{|p{0.42\linewidth}|p{0.48\linewidth}|}
+\hline
+\textbf{Posibles ventajas} & \textbf{Retos importantes} \\ \hline
+Puede mejorar la trazabilidad de registros. & Debe proteger el secreto del voto. \\ \hline
+Facilita auditoría de transacciones. & Requiere garantizar identidad sin exponer al votante. \\ \hline
+Reduce alteraciones no detectadas. & Necesita alta disponibilidad y confianza pública. \\ \hline
+Puede fortalecer la integridad de datos. & La tecnología no elimina todos los riesgos electorales. \\ \hline
+\end{tabular}
+\end{table}
+
+Blockchain puede aportar integridad y trazabilidad, pero no soluciona por sí sola todos los problemas de una votación digital. Para que un sistema de este tipo sea confiable, también debe considerar aspectos legales, sociales, técnicos y éticos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{img/blockchain_votaciones.png}
+    \caption{Uso de blockchain como propuesta para trazabilidad e integridad en votaciones.}
+    \label{fig:blockchain_votaciones}
+\end{figure}
+
+\subsubsection{Relación general entre los temas expuestos}
+
+Los temas expuestos durante la clase permiten comprender que la ciberseguridad moderna requiere varias capacidades. Se necesita detectar amenazas, proteger archivos críticos, asegurar servicios en la nube, revisar dependencias de software y analizar nuevas tecnologías con criterio.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre los temas de la clase}
+\label{tab:relacion_temas_clase10}
+\begin{tabular}{|p{0.34\linewidth}|p{0.56\linewidth}|}
+\hline
+\textbf{Tema} & \textbf{Aporte a la ciberseguridad} \\ \hline
+Threat hunting automatizado & Permite buscar amenazas de forma proactiva. \\ \hline
+Monitores de integridad & Detectan cambios no autorizados en archivos. \\ \hline
+Seguridad en la nube & Protege servicios, datos e identidades en entornos cloud. \\ \hline
+DevSecOps & Integra seguridad durante desarrollo y operación. \\ \hline
+Análisis de dependencias & Identifica librerías vulnerables o desactualizadas. \\ \hline
+Blockchain en votaciones & Propone integridad y trazabilidad, aunque requiere análisis cuidadoso. \\ \hline
+\end{tabular}
+\end{table}
+
+En conjunto, estos temas muestran que la seguridad debe abordarse desde distintas perspectivas. No es suficiente proteger únicamente la red; también se deben proteger archivos, identidades, código, dependencias, servicios en la nube y procesos críticos.
+
+\subsection{Conclusión}
+
+En esta clase se integraron varios temas actuales de ciberseguridad mediante exposiciones grupales. Se diferenciaron conceptos como seguridad de la información, ciberseguridad, ciberespacio y ciberdefensa, reconociendo su importancia en instituciones y Estados. Además, se analizaron herramientas y enfoques como threat hunting automatizado, monitores de integridad de archivos, seguridad en la nube, DevSecOps y análisis de dependencias en Python. Finalmente, el tema de blockchain en votaciones permitió comprender que las nuevas tecnologías pueden aportar trazabilidad e integridad, pero también requieren evaluación técnica, ética y legal antes de aplicarse en sistemas reales.
+
+
+
+
+
+
+
+
+\end{document}

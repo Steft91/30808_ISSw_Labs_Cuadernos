@@ -1,0 +1,34 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {section}{\numberline {II}Objetivos}{1}{section.2}%
+\contentsline {subsection}{\numberline {\mbox {II-A}}Objetivo General}{1}{subsection.2.1}%
+\contentsline {subsection}{\numberline {\mbox {II-B}}Objetivos Específicos}{1}{subsection.2.2}%
+\contentsline {section}{\numberline {III}Topología de Prueba}{1}{section.3}%
+\contentsline {section}{\numberline {IV}Marco Teórico}{1}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}TLS/SSL}{1}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}HTTPS}{1}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}OpenSSL}{2}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Servidor web Apache}{2}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Certificado autofirmado}{2}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Kali Linux y herramientas de prueba}{3}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Seguridad en GNU/Linux}{3}{subsection.4.7}%
+\contentsline {section}{\numberline {V}Desarrollo}{3}{section.5}%
+\contentsline {subsection}{\numberline {\mbox {V-A}}Configuración del servidor web con TLS/SSL}{3}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}1}Verificación de la dirección IP del servidor}{3}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}2}Verificación del servicio Apache}{4}{subsubsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}3}Creación del directorio para certificados}{4}{subsubsection.5.1.3}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}4}Generación del certificado autofirmado}{4}{subsubsection.5.1.4}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}5}Configuración del sitio SSL en Apache}{4}{subsubsection.5.1.5}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}6}Activación del módulo SSL y verificación del puerto 443}{5}{subsubsection.5.1.6}%
+\contentsline {subsection}{\numberline {\mbox {V-B}}Verificación de la conexión HTTPS desde Kali Linux}{5}{subsection.5.2}%
+\contentsline {subsection}{\numberline {\mbox {V-C}}Pruebas de seguridad desde Kali Linux}{5}{subsection.5.3}%
+\contentsline {subsubsection}{\numberline {\mbox {V-C}1}Escaneo del puerto 443 con nmap}{5}{subsubsection.5.3.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-C}2}Análisis TLS/SSL con sslscan}{5}{subsubsection.5.3.2}%
+\contentsline {subsubsection}{\numberline {\mbox {V-C}3}Captura de tráfico HTTPS}{6}{subsubsection.5.3.3}%
+\contentsline {section}{\numberline {VI}Análisis de resultados}{6}{section.6}%
+\contentsline {section}{\numberline {VII}Tareas adicionales}{6}{section.7}%
+\contentsline {subsection}{\numberline {\mbox {VII-A}}Importancia de utilizar TLS/SSL en servidores web}{6}{subsection.7.1}%
+\contentsline {subsection}{\numberline {\mbox {VII-B}}Limitaciones de un certificado autofirmado}{7}{subsection.7.2}%
+\contentsline {subsection}{\numberline {\mbox {VII-C}}Medidas adicionales para mejorar la seguridad del servidor}{7}{subsection.7.3}%
+\contentsline {subsection}{\numberline {\mbox {VII-D}}Matriz paso a paso del funcionamiento del protocolo HTTPS}{7}{subsection.7.4}%
+\contentsline {section}{\numberline {VIII}Conclusiones}{8}{section.8}%
+\contentsline {section}{\numberline {IX}Recomendaciones}{8}{section.9}%

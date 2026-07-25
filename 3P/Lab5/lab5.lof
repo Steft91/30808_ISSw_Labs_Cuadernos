@@ -1,0 +1,15 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Funcionamiento general de un firewall en una red.}}{2}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Filtrado de tráfico por puertos en un firewall Linux.}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Gestión básica de reglas de firewall mediante UFW.}}{3}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Cadenas principales utilizadas por iptables para filtrar tráfico.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Pruebas de seguridad desde Kali Linux hacia un servidor protegido por firewall.}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Herramientas utilizadas para validar reglas de firewall desde Kali Linux.}}{4}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Instalación de UFW en Ubuntu Desktop.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Reglas configuradas y estado de UFW en Ubuntu Desktop.}}{5}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Instalación de iptables en Ubuntu Server.}}{5}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Reglas básicas configuradas con iptables en Ubuntu Server.}}{5}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Guardado de reglas iptables para mantener la configuración del firewall.}}{5}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Escaneo de puertos 80 y 22 desde Kali Linux mediante Nmap.}}{5}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Análisis del servidor web mediante Nikto desde Kali Linux.}}{6}{figure.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Generación de tráfico hacia el puerto 80 mediante hping3.}}{6}{figure.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Reglas adicionales de iptables para permitir únicamente HTTP, HTTPS y SSH.}}{6}{figure.15}%

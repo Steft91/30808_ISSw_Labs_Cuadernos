@@ -1,0 +1,595 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 7\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Análisis de Vulnerabilidades utilizando Metasploit Framework en un Entorno Controlado en Linux.
+ \par}
+    \vspace{2cm}
+    
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\newpage
+
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+El análisis de vulnerabilidades es una actividad fundamental dentro de la ciberseguridad, ya que permite identificar debilidades presentes en sistemas, servicios o aplicaciones antes de que puedan ser explotadas en un entorno real. En este contexto, herramientas como Metasploit Framework permiten buscar, analizar y reutilizar exploits conocidos dentro de laboratorios controlados y con fines educativos.
+
+Un exploit es un fragmento de código o técnica que aprovecha una vulnerabilidad específica para alterar el comportamiento normal de un sistema. Estas vulnerabilidades suelen estar asociadas a identificadores CVE, los cuales permiten reconocer y clasificar fallos de seguridad conocidos públicamente. Por esta razón, comprender la relación entre exploits, CVEs y servicios vulnerables es importante para evaluar riesgos y proponer medidas de mitigación.
+
+En esta práctica se utilizará Kali Linux como máquina de análisis ofensivo y Metasploitable 2 como objetivo vulnerable. Debido a que no se dispone de Ubuntu Server, se realizará una adaptación del entorno utilizando Metasploitable 2 como principal máquina objetivo, ya que está diseñada intencionalmente con vulnerabilidades reales para prácticas de seguridad. Ubuntu Desktop podrá utilizarse únicamente como estación adicional de prueba si es necesario.
+
+El laboratorio permitirá explorar Metasploit Framework, buscar exploits por nombre o CVE, revisar información técnica de módulos, configurar parámetros de ataque y ejecutar módulos auxiliares para reconocimiento. Además, se incluirá una discusión ética sobre la diferencia entre pruebas en entornos simulados y ataques en sistemas reales.
+
+\section{Objetivos}
+
+\subsection{Objetivo General}
+
+Analizar vulnerabilidades en un entorno controlado mediante Metasploit Framework, utilizando Kali Linux como máquina ofensiva y Metasploitable 2 como objetivo vulnerable para comprender el uso ético de exploits y CVEs.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el concepto de exploit y CVE dentro del contexto de ciberseguridad.
+    
+    \item Utilizar Metasploit Framework para buscar y analizar exploits conocidos.
+    
+    \item Configurar módulos de Metasploit mediante parámetros como \texttt{RHOSTS}, puertos y servicios objetivo.
+    
+    \item Ejecutar módulos auxiliares para reconocimiento y análisis de servicios vulnerables.
+    
+    \item Aplicar criterios éticos durante la ejecución de pruebas ofensivas en un laboratorio controlado.
+    
+    \item Comparar plataformas de entrenamiento en seguridad ofensiva como Metasploitable 2, DVWA, TryHackMe y Hack The Box.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrollará en un entorno virtual controlado compuesto principalmente por Kali Linux y Metasploitable 2. Kali Linux será utilizado como máquina ofensiva, ya que incluye Metasploit Framework y herramientas de análisis de seguridad. Metasploitable 2 será utilizado como objetivo vulnerable, reemplazando a Ubuntu Server debido a que no se dispone de dicha máquina en el entorno de trabajo.
+
+\begin{table}[H]
+\centering
+\caption{Máquinas y herramientas utilizadas en la práctica}
+\label{tab:topologia_metasploit}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Máquina o herramienta} & \textbf{Función dentro de la práctica} \\ \hline
+Kali Linux & Máquina ofensiva utilizada para ejecutar Metasploit Framework y realizar búsqueda de exploits. \\ \hline
+Metasploitable 2 & Máquina vulnerable utilizada como objetivo principal para pruebas controladas. \\ \hline
+Ubuntu Desktop & Máquina opcional utilizada como estación de usuario o apoyo dentro del entorno virtual. \\ \hline
+Metasploit Framework & Herramienta utilizada para buscar exploits, revisar módulos, configurar parámetros y ejecutar pruebas. \\ \hline
+Módulos auxiliares & Componentes de Metasploit utilizados para reconocimiento y análisis previo de servicios. \\ \hline
+\end{tabular}
+\end{table}
+
+\section{Marco Teórico}
+
+\subsection{Vulnerabilidades en sistemas informáticos}
+
+Una vulnerabilidad es una debilidad presente en un sistema, servicio, aplicación o configuración que puede ser aprovechada por un atacante para afectar su funcionamiento normal. Estas debilidades pueden permitir acceso no autorizado, ejecución de comandos, exposición de información o interrupción de servicios.
+
+Según \textcite{brilhante2023vulnerabilities}, ``el riesgo de explotación depende de la vulnerabilidad y su contexto''. Esto significa que no todas las vulnerabilidades representan el mismo nivel de peligro, ya que su impacto depende del servicio afectado, la facilidad de explotación y las condiciones del entorno.
+
+En esta práctica se analizarán vulnerabilidades dentro de un entorno controlado, utilizando Kali Linux como máquina ofensiva y Metasploitable 2 como objetivo vulnerable. Esta configuración permite estudiar fallos de seguridad sin afectar sistemas reales.
+
+Tal como se observa en la Figura \ref{fig:vulnerabilidades_sistemas}, una vulnerabilidad puede convertirse en un riesgo cuando existe una técnica o herramienta capaz de explotarla.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/vulnerabilidades_sistemas.png}
+    \caption{Relación entre vulnerabilidad, amenaza, exploit y riesgo.}
+    \label{fig:vulnerabilidades_sistemas}
+\end{figure}
+
+\subsection{Exploit}
+
+Un exploit es una técnica, fragmento de código o módulo que aprovecha una vulnerabilidad específica para producir un efecto no autorizado en un sistema. Puede utilizarse para obtener acceso, ejecutar comandos, provocar caída de un servicio o demostrar la existencia de una falla.
+
+Según la guía de laboratorio, un exploit aprovecha una vulnerabilidad para ejecutar comandos no autorizados o alterar el funcionamiento normal del software. :contentReference[oaicite:1]{index=1}
+
+En ciberseguridad, los exploits pueden emplearse con fines maliciosos o con fines defensivos. En un laboratorio educativo, su uso debe estar limitado a sistemas propios, vulnerables y autorizados, como Metasploitable 2.
+
+Tal como se observa en la Figura \ref{fig:exploit_funcionamiento}, el exploit actúa como el medio técnico que permite aprovechar una vulnerabilidad existente en un servicio.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/exploit_funcionamiento.png}
+    \caption{Funcionamiento general de un exploit sobre un servicio vulnerable.}
+    \label{fig:exploit_funcionamiento}
+\end{figure}
+
+\subsection{CVE}
+
+CVE significa \textit{Common Vulnerabilities and Exposures}, en español, Vulnerabilidades y Exposiciones Comunes. Es un sistema de identificación utilizado para nombrar vulnerabilidades conocidas públicamente mediante códigos únicos.
+
+Según \textcite{mell2002cve}, ``CVE proporciona nombres comunes para vulnerabilidades conocidas''. Esto permite que investigadores, fabricantes, administradores y herramientas de seguridad puedan referirse a una misma vulnerabilidad de manera estandarizada.
+
+Un ejemplo de identificador CVE es \texttt{CVE-2017-0144}, asociado a la vulnerabilidad utilizada por EternalBlue. Estos identificadores facilitan la búsqueda de información técnica, parches, exploits y medidas de mitigación.
+
+Tal como se observa en la Figura \ref{fig:cve_identificacion}, un CVE permite relacionar una vulnerabilidad con su descripción, impacto, referencias y posibles soluciones.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/cve_identificacion.png}
+    \caption{Uso de identificadores CVE para clasificar vulnerabilidades públicas.}
+    \label{fig:cve_identificacion}
+\end{figure}
+
+\subsection{Metasploit Framework}
+
+Metasploit Framework es una plataforma utilizada para pruebas de penetración, investigación de vulnerabilidades y ejecución controlada de módulos de seguridad. Permite buscar exploits, revisar información técnica, configurar objetivos y ejecutar pruebas dentro de entornos autorizados.
+
+Según \textcite{raj2020metasploit}, ``Metasploit es una herramienta utilizada para pruebas de penetración''. Esto significa que permite simular ataques controlados con el objetivo de evaluar la seguridad de un sistema.
+
+De forma similar, \textcite{moore2017metasploit} señala que ``Metasploit apoya procesos de explotación y pruebas de seguridad''. Esto se relaciona con el laboratorio porque se utilizará para buscar módulos, revisar información y ejecutar pruebas sobre Metasploitable 2.
+
+La guía propone explorar comandos como \texttt{search}, \texttt{show exploits}, \texttt{use}, \texttt{info}, \texttt{set} y \texttt{run}, los cuales permiten buscar, seleccionar, configurar y ejecutar módulos dentro de Metasploit. :contentReference[oaicite:2]{index=2}
+
+\begin{table}[H]
+\centering
+\caption{Comandos básicos de Metasploit}
+\label{tab:comandos_metasploit}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Comando} & \textbf{Función} \\ \hline
+\texttt{search} & Busca módulos por nombre, servicio o CVE. \\ \hline
+\texttt{use} & Selecciona un módulo específico. \\ \hline
+\texttt{info} & Muestra detalles técnicos del módulo seleccionado. \\ \hline
+\texttt{set} & Configura parámetros como \texttt{RHOSTS} o puertos. \\ \hline
+\texttt{run} & Ejecuta el módulo configurado. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:metasploit_framework}, Metasploit permite pasar desde la búsqueda de un módulo hasta su configuración y ejecución controlada.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/metasploit_framework.png}
+    \caption{Flujo general de uso de Metasploit Framework en una prueba controlada.}
+    \label{fig:metasploit_framework}
+\end{figure}
+
+\subsection{Metasploitable 2}
+
+Metasploitable 2 es una máquina virtual vulnerable diseñada para prácticas de ciberseguridad. Contiene servicios intencionalmente inseguros que permiten estudiar explotación de vulnerabilidades, escaneo de servicios y pruebas ofensivas dentro de un entorno local.
+
+Según la guía de laboratorio, Metasploitable 2 es una máquina virtual con vulnerabilidades reales creada con fines educativos. :contentReference[oaicite:3]{index=3}
+
+En esta práctica, Metasploitable 2 reemplaza a Ubuntu Server como objetivo principal, debido a que no se dispone de una máquina Ubuntu Server. Esta adaptación mantiene el propósito del laboratorio, ya que permite trabajar con servicios vulnerables como FTP, SSH, Samba o Apache dentro de una red interna controlada.
+
+Tal como se observa en la Figura \ref{fig:metasploitable2_entorno}, Metasploitable 2 actúa como objetivo vulnerable frente a las pruebas realizadas desde Kali Linux.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/metasploitable2_entorno.png}
+    \caption{Uso de Metasploitable 2 como máquina vulnerable en un entorno controlado.}
+    \label{fig:metasploitable2_entorno}
+\end{figure}
+
+\subsection{Módulos auxiliares y reconocimiento}
+
+Los módulos auxiliares de Metasploit permiten realizar tareas de reconocimiento, escaneo y verificación sin ejecutar directamente un exploit. Estos módulos ayudan a identificar servicios, versiones, configuraciones débiles o accesos inseguros.
+
+En la guía se propone utilizar el módulo \texttt{auxiliary/scanner/ftp/anonymous}, el cual permite verificar si un servicio FTP acepta acceso anónimo. Este tipo de prueba resulta útil antes de ejecutar un exploit, ya que permite conocer mejor el objetivo. :contentReference[oaicite:4]{index=4}
+
+El reconocimiento es una fase importante dentro de una prueba de seguridad, porque permite mapear servicios disponibles y seleccionar módulos adecuados según el sistema objetivo.
+
+Tal como se observa en la Figura \ref{fig:modulos_auxiliares}, los módulos auxiliares permiten recolectar información antes de una explotación controlada.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/modulos_auxiliares.png}
+    \caption{Uso de módulos auxiliares para reconocimiento previo en Metasploit.}
+    \label{fig:modulos_auxiliares}
+\end{figure}
+
+\subsection{Ética en pruebas de seguridad ofensiva}
+
+Las pruebas de seguridad ofensiva deben realizarse únicamente en entornos autorizados. Ejecutar exploits o escaneos contra sistemas reales sin permiso puede causar daños, interrupción de servicios o consecuencias legales.
+
+Según \textcite{garcia2006hackeoetico}, ``el hackeo ético requiere autorización y responsabilidad''. Esto significa que las técnicas ofensivas solo deben aplicarse con fines de evaluación, aprendizaje o mejora de seguridad, y siempre con permiso del propietario del sistema.
+
+En esta práctica, las pruebas se limitan a una red interna virtual y a una máquina vulnerable diseñada para entrenamiento. Esto permite aprender el uso de Metasploit sin comprometer sistemas externos.
+
+Tal como se observa en la Figura \ref{fig:etica_hacking}, una prueba ofensiva ética requiere autorización, alcance definido, documentación y medidas de seguridad.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/etica_hacking.png}
+    \caption{Principios básicos de ética en pruebas de seguridad ofensiva.}
+    \label{fig:etica_hacking}
+\end{figure}
+
+\subsection{Plataformas de entrenamiento en ciberseguridad ofensiva}
+
+Las plataformas de entrenamiento en ciberseguridad permiten practicar análisis, explotación y defensa en entornos controlados. Algunas son locales, como Metasploitable 2 o DVWA, mientras que otras funcionan en línea, como TryHackMe y Hack The Box.
+
+Según \textcite{ramirezSimulacionCiberseguridad}, ``las plataformas de simulación apoyan la capacitación en ciberseguridad''. Esto significa que estos entornos permiten desarrollar habilidades prácticas sin afectar sistemas reales.
+
+La guía solicita comparar plataformas como Metasploitable 2, DVWA, TryHackMe y Hack The Box, considerando criterios como dificultad, tiempo requerido, tipo de vulnerabilidad, acceso obtenido, asistencia ofrecida y herramientas utilizadas. :contentReference[oaicite:5]{index=5}
+
+\begin{table}[H]
+\centering
+\caption{Plataformas de entrenamiento en ciberseguridad ofensiva}
+\label{tab:plataformas_entrenamiento}
+\begin{tabular}{|p{0.26\linewidth}|p{0.40\linewidth}|p{0.24\linewidth}|}
+\hline
+\textbf{Plataforma} & \textbf{Descripción} & \textbf{Acceso} \\ \hline
+Metasploitable 2 & Máquina virtual vulnerable para prácticas generales. & Local \\ \hline
+DVWA & Aplicación web vulnerable para practicar XSS, SQLi y CSRF. & Local \\ \hline
+TryHackMe & Plataforma educativa con laboratorios guiados. & Online \\ \hline
+Hack The Box & Plataforma con retos y máquinas vulnerables. & Online \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:plataformas_entrenamiento}, cada plataforma ofrece un enfoque distinto para practicar seguridad ofensiva, desde laboratorios guiados hasta retos avanzados.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/plataformas_entrenamiento.png}
+    \caption{Comparación general de plataformas de entrenamiento en ciberseguridad ofensiva.}
+    \label{fig:plataformas_entrenamiento}
+\end{figure}
+
+\section{Desarrollo}
+
+\subsection{Preparación del entorno controlado}
+
+La primera parte de la práctica consistió en preparar el entorno virtual para el análisis de vulnerabilidades mediante Metasploit Framework. La guía original plantea el uso de Kali Linux, Ubuntu Desktop, Ubuntu Server y Metasploitable 2. Sin embargo, debido a que no se disponía de Ubuntu Server, se utilizó Metasploitable 2 como objetivo vulnerable principal.
+
+Esta adaptación permitió mantener el objetivo central de la práctica, ya que Metasploitable 2 es una máquina diseñada intencionalmente con vulnerabilidades reales para actividades educativas en ciberseguridad.
+
+\subsubsection{Verificación de direcciones IP}
+
+Inicialmente, se verificó la dirección IP de Kali Linux, máquina utilizada para ejecutar Metasploit Framework.
+
+\begin{verbatim}
+ip a
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ip_kali_metasploit.png}
+    \caption{Verificación de dirección IP en Kali Linux.}
+    \label{fig:ip_kali_metasploit}
+\end{figure}
+
+Luego, se verificó la dirección IP de Metasploitable 2, máquina utilizada como objetivo vulnerable.
+
+\begin{verbatim}
+ifconfig
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ip_metasploitable.png}
+    \caption{Verificación de dirección IP en Metasploitable 2.}
+    \label{fig:ip_metasploitable}
+\end{figure}
+
+\subsubsection{Comprobación de conectividad}
+
+Después de identificar las direcciones IP, se realizó una prueba de conectividad desde Kali Linux hacia Metasploitable 2 mediante el comando \texttt{ping}.
+
+\begin{verbatim}
+ping -c 4 192.168.200.5
+\end{verbatim}
+
+Esta prueba permitió comprobar que ambas máquinas estaban conectadas dentro de la misma red interna y que Kali Linux podía comunicarse con el objetivo vulnerable.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ping_metasploitable.png}
+    \caption{Prueba de conectividad entre Kali Linux y Metasploitable 2.}
+    \label{fig:ping_metasploitable}
+\end{figure}
+
+\subsection{Inicio de Metasploit Framework}
+
+La segunda parte de la práctica consistió en iniciar Metasploit Framework desde Kali Linux. Esta herramienta permitió buscar exploits, analizar módulos disponibles, configurar parámetros y ejecutar pruebas controladas sobre la máquina vulnerable.
+
+\begin{verbatim}
+sudo msfconsole
+\end{verbatim}
+
+Al iniciar Metasploit, se accedió a la consola principal, desde donde se exploraron comandos como \texttt{search}, \texttt{use}, \texttt{info}, \texttt{set} y \texttt{run}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/msfconsole_inicio.png}
+    \caption{Inicio de Metasploit Framework desde Kali Linux.}
+    \label{fig:msfconsole_inicio}
+\end{figure}
+
+\subsection{Búsqueda de exploits por nombre o CVE}
+
+Posteriormente, se realizaron búsquedas dentro de Metasploit para identificar módulos relacionados con servicios vulnerables o CVE específicos.
+
+\begin{verbatim}
+search samba
+search cve:2017-0144
+\end{verbatim}
+
+El comando \texttt{search samba} permitió listar módulos asociados a vulnerabilidades del servicio Samba. Por otro lado, la búsqueda por CVE permitió observar cómo Metasploit relaciona identificadores públicos de vulnerabilidades con módulos disponibles.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/search_samba_cve.png}
+    \caption{Búsqueda de exploits por servicio y por CVE en Metasploit.}
+    \label{fig:search_samba_cve}
+\end{figure}
+
+\subsection{Análisis de un exploit}
+
+Después de explorar los módulos disponibles, se seleccionó el exploit \texttt{vsftpd\_234\_backdoor}, asociado a una versión vulnerable del servicio FTP.
+
+\begin{verbatim}
+use exploit/unix/ftp/vsftpd_234_backdoor
+info
+\end{verbatim}
+
+El comando \texttt{info} permitió revisar información técnica del módulo, como descripción, plataforma, opciones requeridas, referencias y objetivo del exploit.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/info_vsftpd.png}
+    \caption{Información técnica del exploit vsftpd 2.3.4 en Metasploit.}
+    \label{fig:info_vsftpd}
+\end{figure}
+
+\subsection{Reutilización de un exploit en entorno controlado}
+
+La siguiente parte consistió en configurar el exploit seleccionado contra la máquina Metasploitable 2. Para ello, se definió el parámetro \texttt{RHOSTS} con la dirección IP del objetivo vulnerable y el parámetro \texttt{LHOST} con la dirección IP de Kali Linux.
+
+\begin{verbatim}
+set RHOSTS 192.168.200.5
+set LHOST 192.168.200.50
+run
+\end{verbatim}
+
+La prueba fue ejecutada únicamente dentro de la red virtual del laboratorio, respetando el alcance autorizado de la práctica.
+
+Después de ejecutar el módulo, Metasploit inició un manejador inverso en la dirección configurada como \texttt{LHOST}. Sin embargo, el exploit no logró establecer una sesión con el objetivo y mostró el mensaje \texttt{ConnectionTimeout}. Esto indica que la conexión hacia el servicio FTP del objetivo no pudo completarse correctamente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/exploit_vsftpd_resultado.png}
+    \caption{Resultado de la ejecución del exploit vsftpd en el entorno controlado.}
+    \label{fig:exploit_vsftpd_resultado}
+\end{figure}
+
+Aunque no se obtuvo una shell remota, la prueba permitió comprender el proceso de configuración de un exploit en Metasploit, incluyendo la definición de \texttt{RHOSTS}, \texttt{LHOST} y la ejecución del módulo dentro de un entorno controlado.
+
+\subsubsection{Verificación del puerto FTP con Nmap}
+
+Para verificar la causa del fallo, se realizó un escaneo específico del puerto FTP desde Kali Linux mediante \texttt{nmap}. El resultado mostró que el puerto \texttt{21/tcp} se encontraba en estado \texttt{filtered}, por lo que el servicio FTP no estaba accesible directamente desde la máquina atacante.
+
+\begin{verbatim}
+nmap -p 21 192.168.200.5
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/nmap_ftp_filtrado.png}
+    \caption{Escaneo del puerto FTP en Metasploitable 2 mediante Nmap.}
+    \label{fig:nmap_ftp_filtrado}
+\end{figure}
+
+Este resultado explica por qué el exploit \texttt{vsftpd\_234\_backdoor} no logró crear una sesión remota. Aunque el módulo fue configurado y ejecutado correctamente, el puerto objetivo no respondió como un servicio FTP accesible, lo que produjo un tiempo de espera durante la conexión.
+
+\subsection{Automatización del análisis con módulos auxiliares}
+
+Además de los exploits, Metasploit cuenta con módulos auxiliares que permiten realizar tareas de reconocimiento y verificación. En esta práctica se utilizó el módulo \texttt{ftp/anonymous} para comprobar si el servicio FTP permitía acceso anónimo.
+
+\begin{verbatim}
+back
+use auxiliary/scanner/ftp/anonymous
+set RHOSTS 192.168.200.5
+run
+\end{verbatim}
+
+Este tipo de análisis resulta útil antes de ejecutar exploits, ya que permite identificar configuraciones débiles o servicios expuestos en el objetivo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/aux_ftp_anonymous.png}
+    \caption{Uso de módulo auxiliar para verificar acceso anónimo al servicio FTP.}
+    \label{fig:aux_ftp_anonymous}
+\end{figure}
+
+\subsection{Discusión ética}
+
+El uso de Metasploit Framework requiere responsabilidad, autorización y un alcance claramente definido. En esta práctica, las pruebas se realizaron únicamente sobre Metasploitable 2, una máquina vulnerable diseñada para entrenamiento.
+
+Existen diferencias importantes entre un entorno simulado y un entorno real. En un entorno simulado, las vulnerabilidades están preparadas para aprendizaje y no afectan a usuarios reales. En cambio, ejecutar exploits en sistemas reales sin autorización puede causar daños, pérdida de información, interrupción de servicios y consecuencias legales.
+
+Un ingeniero de software tiene la obligación de comprender estas vulnerabilidades para prevenirlas desde el diseño, desarrollo, pruebas y mantenimiento del sistema. Además, debe aplicar buenas prácticas como actualización de dependencias, validación de entradas, configuración segura de servicios y revisión periódica de vulnerabilidades.
+
+Entre las malas prácticas de desarrollo o administración que pueden permitir estos ataques se encuentran el uso de software desactualizado, contraseñas débiles, servicios innecesarios expuestos, falta de parches de seguridad y configuraciones por defecto inseguras.
+
+\subsection{Actividad de investigación: comparación de plataformas}
+
+Como parte de la actividad de investigación, se compararon plataformas de entrenamiento en ciberseguridad ofensiva. La comparación incluyó Metasploitable 2, DVWA, TryHackMe y Hack The Box.
+
+\begin{table}[H]
+\centering
+\caption{Comparación de plataformas de entrenamiento en ciberseguridad ofensiva}
+\label{tab:comparacion_plataformas}
+\begin{tabular}{|p{0.15\linewidth}|p{0.18\linewidth}|p{0.14\linewidth}|p{0.15\linewidth}|p{0.16\linewidth}|}
+\hline
+\textbf{Criterio} & \textbf{Metasploitable 2} & \textbf{DVWA} & \textbf{TryHackMe} & \textbf{Hack The Box} \\ \hline
+Nivel de dificultad & Básico a intermedio & Básico & Básico a intermedio & Intermedio a avanzado \\ \hline
+Tiempo requerido & Medio & Bajo & Variable & Alto \\ \hline
+Tipo de vulnerabilidad & Servicios vulnerables & Web: SQLi, XSS, CSRF & Mixtas y guiadas & Mixtas y avanzadas \\ \hline
+Acceso obtenido & Shell o servicios comprometidos & Acceso web o datos & Según laboratorio & Según máquina o reto \\ \hline
+Guía ofrecida & Limitada & Limitada & Alta & Media o baja \\ \hline
+Herramientas usadas & Metasploit, Nmap & Navegador, ZAP, Burp & Varias herramientas & Varias herramientas \\ \hline
+\end{tabular}
+\end{table}
+
+Metasploitable 2 y DVWA son adecuados para prácticas locales, ya que permiten experimentar sin conexión a servicios externos. TryHackMe ofrece laboratorios guiados, útiles para estudiantes que están iniciando. Hack The Box presenta retos más avanzados, por lo que requiere mayor experiencia previa en enumeración, explotación y análisis.
+
+\section{Análisis de resultados}
+
+Durante la práctica se logró utilizar Metasploit Framework para explorar vulnerabilidades dentro de un entorno controlado. La adaptación del laboratorio permitió reemplazar Ubuntu Server por Metasploitable 2, manteniendo el propósito de trabajar con una máquina vulnerable de forma segura y autorizada.
+
+La búsqueda de exploits por nombre y por CVE permitió comprender cómo Metasploit organiza módulos relacionados con servicios vulnerables e identificadores públicos de vulnerabilidades. Esto facilitó relacionar conceptos teóricos como exploit y CVE con herramientas prácticas de análisis.
+
+El uso del módulo \texttt{vsftpd\_234\_backdoor} permitió analizar la estructura de un exploit dentro de Metasploit, incluyendo su información técnica, parámetros requeridos y forma de ejecución. La configuración de \texttt{RHOSTS} y \texttt{LHOST} fue esencial para dirigir la prueba hacia el objetivo correcto y establecer el manejador correspondiente.
+
+Aunque el exploit fue configurado y ejecutado, no se obtuvo una sesión remota. La verificación posterior con \texttt{nmap} mostró que el puerto \texttt{21/tcp} se encontraba en estado \texttt{filtered}, lo cual explica el tiempo de espera observado durante la ejecución del exploit. Este resultado permitió comprender que no basta con seleccionar un exploit adecuado; también es necesario comprobar que el servicio objetivo esté activo y accesible.
+
+El módulo auxiliar \texttt{ftp/anonymous} permitió observar que no todas las pruebas en Metasploit implican explotación directa. Algunas permiten realizar reconocimiento y validación de servicios antes de decidir si existe una vulnerabilidad explotable.
+
+La discusión ética permitió reforzar que estas herramientas deben utilizarse únicamente en laboratorios, sistemas propios o entornos con autorización. El aprendizaje de explotación debe estar orientado a la prevención, corrección y mejora de la seguridad del software.
+
+Finalmente, la comparación de plataformas permitió identificar que existen diferentes entornos para practicar seguridad ofensiva. Metasploitable 2 y DVWA son útiles para laboratorios locales, mientras que TryHackMe y Hack The Box ofrecen experiencias en línea con distintos niveles de dificultad.
+
+
+\subsection{Discusión ética}
+
+El uso de herramientas como Metasploit Framework debe realizarse con responsabilidad, ya que permite ejecutar pruebas que pueden afectar sistemas si se utilizan fuera de un entorno autorizado. Por esta razón, en esta práctica las pruebas se realizaron únicamente dentro de una red virtual controlada y sobre Metasploitable 2, una máquina creada con fines educativos.
+
+La principal diferencia entre un entorno simulado y un entorno real es el nivel de riesgo. En un entorno simulado, las vulnerabilidades están preparadas para practicar y aprender sin afectar a usuarios, empresas o servicios reales. En cambio, realizar pruebas en sistemas reales sin autorización puede causar daños, pérdida de información, interrupción de servicios y consecuencias legales.
+
+Un ingeniero de software tiene la responsabilidad de conocer estas vulnerabilidades no para utilizarlas de forma incorrecta, sino para prevenirlas. Comprender cómo funciona un exploit ayuda a desarrollar aplicaciones más seguras, aplicar actualizaciones, corregir configuraciones débiles y proteger los servicios expuestos.
+
+Entre las malas prácticas que pueden facilitar estos ataques se encuentran el uso de software desactualizado, contraseñas débiles, servicios innecesarios activos, configuraciones por defecto y falta de monitoreo. Por ello, la seguridad debe considerarse desde el diseño del sistema y no únicamente después de que ocurre un incidente.
+
+En conclusión, Metasploit es una herramienta útil para aprender sobre seguridad ofensiva, pero su uso debe estar limitado a laboratorios, sistemas propios o entornos donde exista autorización explícita.
+
+\section{Actividad de investigación}
+
+\subsection{Comparación de plataformas de entrenamiento en ciberseguridad ofensiva}
+
+Como parte de la actividad de investigación, se compararon cuatro plataformas utilizadas para el aprendizaje de seguridad ofensiva: Metasploitable 2, DVWA, TryHackMe y Hack The Box. Estas plataformas permiten practicar análisis de vulnerabilidades, explotación controlada y uso de herramientas de ciberseguridad en distintos niveles de dificultad.
+
+\begin{table}[H]
+\centering
+\caption{Comparación de plataformas de entrenamiento en ciberseguridad ofensiva}
+\label{tab:comparacion_plataformas}
+\begin{tabular}{|p{0.10\linewidth}|p{0.19\linewidth}|p{0.15\linewidth}|p{0.15\linewidth}|p{0.15\linewidth}|}
+\hline
+\textbf{Criterio} & \textbf{Metasploitable 2} & \textbf{DVWA} & \textbf{TryHackMe} & \textbf{Hack The Box} \\ \hline
+Nivel de dificultad & Básico a intermedio & Básico & Básico a intermedio & Intermedio a avanzado \\ \hline
+Tiempo requerido & Medio & Bajo & Variable & Alto \\ \hline
+Tipo de vulnerabilidad explotada & Servicios vulnerables como FTP, SSH, Samba y Apache & Vul. web como SQLi, XSS y CSRF & Vul. variadas en laboratorios guiados & Vul. variadas en retos más avanzados \\ \hline
+Acceso obtenido & Puede permitir acceso a servicios o shell remota & Acceso a datos o funciones web vulnerables & Depende del laboratorio & Depende de la máquina o reto \\ \hline
+Guía o asistencia ofrecida & Limitada & Limitada & Alta & Media o baja \\ \hline
+Herr. utilizadas & Metasploit, Nmap, módulos auxiliares & Navegador, OWASP ZAP, Burp Suite & Herramientas variadas según la sala & Herramientas variadas según el reto \\ \hline
+\end{tabular}
+\end{table}
+
+Metasploitable 2 es útil para practicar explotación de servicios vulnerables dentro de una red local. DVWA se enfoca más en vulnerabilidades web, por lo que resulta adecuada para aprender sobre ataques como SQL Injection o XSS. TryHackMe es una buena opción para estudiantes que necesitan laboratorios guiados y explicaciones paso a paso. Hack The Box, en cambio, suele estar orientada a usuarios con mayor experiencia, ya que sus retos requieren más análisis, enumeración y autonomía.
+
+En general, todas estas plataformas son útiles para aprender ciberseguridad de forma segura. La elección depende del nivel del estudiante, el tipo de vulnerabilidad que se desea practicar y el grado de guía que se necesita.
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender el uso básico de Metasploit Framework como herramienta para el análisis de vulnerabilidades en un entorno controlado.
+
+    \item Se trabajó con Kali Linux como máquina ofensiva y Metasploitable 2 como objetivo vulnerable, reemplazando Ubuntu Server debido a que no se disponía de dicha máquina. Esta adaptación permitió mantener el propósito del laboratorio.
+
+    \item La búsqueda de exploits por nombre y por CVE permitió relacionar vulnerabilidades conocidas con módulos disponibles dentro de Metasploit.
+
+    \item El análisis del módulo \texttt{vsftpd\_234\_backdoor} permitió comprender cómo se revisan los detalles de un exploit, sus opciones requeridas y los parámetros necesarios para su ejecución.
+
+    \item Aunque el exploit fue configurado y ejecutado, no se obtuvo una sesión remota debido a que el puerto \texttt{21/tcp} apareció como \texttt{filtered} en el escaneo con Nmap. Esto permitió comprender que un exploit no depende solo del módulo elegido, sino también de que el servicio vulnerable esté activo y accesible.
+
+    \item El uso de módulos auxiliares permitió observar que Metasploit también sirve para realizar reconocimiento y verificación de servicios, no únicamente para ejecutar exploits.
+
+    \item La discusión ética permitió reforzar que las herramientas ofensivas deben utilizarse únicamente en laboratorios, sistemas propios o entornos autorizados, con fines educativos y de mejora de seguridad.
+
+    \item La comparación de plataformas permitió identificar que existen diferentes espacios de entrenamiento, desde laboratorios locales como Metasploitable 2 y DVWA hasta plataformas en línea como TryHackMe y Hack The Box.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Verificar siempre la conectividad entre Kali Linux y la máquina objetivo antes de ejecutar cualquier módulo de Metasploit.
+
+    \item Realizar un escaneo previo de puertos con herramientas como \texttt{nmap}, ya que esto permite comprobar si el servicio objetivo está activo y accesible.
+
+    \item Revisar las opciones requeridas de cada módulo mediante el comando \texttt{show options} antes de ejecutar un exploit.
+
+    \item Configurar correctamente parámetros como \texttt{RHOSTS} y \texttt{LHOST}, porque un error en estas direcciones puede impedir que la prueba funcione.
+
+    \item Utilizar Metasploit únicamente en entornos controlados y autorizados, evitando cualquier prueba sobre sistemas reales sin permiso.
+
+    \item Complementar Metasploit con herramientas de reconocimiento, como Nmap, para seleccionar mejor los módulos que se van a utilizar.
+
+    \item Mantener una actitud ética durante las prácticas de seguridad ofensiva, orientando el aprendizaje hacia la prevención, corrección y protección de sistemas.
+
+    \item Practicar en plataformas como Metasploitable 2, DVWA, TryHackMe o Hack The Box para fortalecer habilidades de análisis sin comprometer sistemas reales.
+\end{itemize}
+
+\printbibliography[title={Referencias Bibliográficas}]
+
+\end{document}

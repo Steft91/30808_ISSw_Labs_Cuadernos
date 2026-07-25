@@ -1,0 +1,20 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Elementos principales de seguridad en aplicaciones web.}}{1}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Relación entre OWASP, herramientas de análisis y aplicaciones vulnerables.}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Funcionamiento de OWASP ZAP como proxy de análisis web.}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Funcionamiento general de una vulnerabilidad SQL Injection.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Funcionamiento general de una vulnerabilidad Cross-Site Scripting.}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Riesgo conceptual de robo de cookies mediante JavaScript malicioso.}}{3}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Uso de un proxy local para analizar tráfico web mediante OWASP ZAP.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Estructura básica de un reporte de hallazgos generado con OWASP ZAP.}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Verificación de dirección IP en Ubuntu Desktop.}}{4}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Verificación de dirección IP en Kali Linux.}}{4}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Prueba de conectividad entre Kali Linux y Ubuntu Desktop.}}{5}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Aplicación vulnerable ejecutándose en Ubuntu Desktop.}}{5}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Inicio de OWASP ZAP en Kali Linux.}}{5}{figure.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Configuración del navegador para utilizar OWASP ZAP como proxy.}}{5}{figure.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Tráfico HTTP interceptado por OWASP ZAP durante la exploración de la aplicación.}}{6}{figure.15}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Prueba controlada de SQL Injection en la aplicación vulnerable.}}{6}{figure.16}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Alerta generada por OWASP ZAP asociada a posible SQL Injection.}}{6}{figure.17}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Prueba controlada de Cross-Site Scripting en la aplicación vulnerable.}}{6}{figure.18}%
+\contentsline {figure}{\numberline {19}{\ignorespaces Alerta generada por OWASP ZAP asociada a posible Cross-Site Scripting.}}{7}{figure.19}%
+\contentsline {figure}{\numberline {20}{\ignorespaces Generación de reporte de hallazgos mediante OWASP ZAP.}}{7}{figure.20}%

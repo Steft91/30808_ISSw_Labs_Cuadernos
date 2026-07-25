@@ -1,0 +1,643 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{alvarezEndianFirewall}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3d7a488044fefb5a91bcfe2510b29554}{%
+           family={Álvarez\bibnamedelima Gutiérrez},
+           familyi={Á\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={P.\bibnamedelimi E.},
+           giveni={P\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=90e6d3f7b09afd8c8141db90caf056f2}{%
+           family={Rocha\bibnamedelima Gómez},
+           familyi={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={O.\bibnamedelimi E.},
+           giveni={O\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7983bba10670812c0fa4430ed42076a}{%
+           family={Becerra\bibnamedelima Salazar},
+           familyi={B\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5ce7e5a8bdf72fff7884ebe4aa9edb20}
+      \strng{fullhash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{fullhashraw}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{bibnamehash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{authorbibnamehash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{authornamehash}{5ce7e5a8bdf72fff7884ebe4aa9edb20}
+      \strng{authorfullhash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{authorfullhashraw}{05331c5797be1164cf6ab233d0e56cdf}
+      \field{sortinit}{Á}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Endian firewall: NAT, DMZ y filtrado de tráfico ICMP en GNU/Linux}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/81379
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/81379
+      \endverb
+    \endentry
+    \entry{antaryami2021kali}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a82aaf9e010f0487ab16aae78203ac2}{%
+           family={Antaryami},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{fullhash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{fullhashraw}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{bibnamehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authorbibnamehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authornamehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authorfullhash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authorfullhashraw}{5a82aaf9e010f0487ab16aae78203ac2}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Comparative Analysis of Parrot, Kali Linux and Network Security Toolkit ({NST})}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://ualberta.scholaris.ca/bitstreams/927638d2-7be0-4e53-a291-d1c3475b3a3b/download
+      \endverb
+      \verb{url}
+      \verb https://ualberta.scholaris.ca/bitstreams/927638d2-7be0-4e53-a291-d1c3475b3a3b/download
+      \endverb
+    \endentry
+    \entry{hoffman2003iptables}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1ff44b940b81279b471797c76466767b}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e22df9ed0139269301c41baed215ad2b}{%
+           family={Prabhakar},
+           familyi={P\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a5beacd64926f4bafbc3f4dfc110505}{%
+           family={Strooper},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IBM Press}%
+      }
+      \strng{namehash}{bb8d8505676ba2d92d9131ba8acbabcc}
+      \strng{fullhash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{fullhashraw}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{bibnamehash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{authorbibnamehash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{authornamehash}{bb8d8505676ba2d92d9131ba8acbabcc}
+      \strng{authorfullhash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{authorfullhashraw}{889fb3d3f3ae9176157351bdfc180fe9}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 2003 Conference of the Centre for Advanced Studies on Collaborative Research}
+      \field{title}{Testing iptables}
+      \field{year}{2003}
+      \field{pages}{80\bibrangedash 91}
+      \range{pages}{12}
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.5555/961322.961337
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.5555/961322.961337
+      \endverb
+    \endentry
+    \entry{khazaei2025ufw}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ca691d08690f2ba221465061a2dc26c1}{%
+           family={Khazaei},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=98ef8c48d492594541d06ee03b02518b}{%
+           family={Nekouzadeh},
+           familyi={N\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{fullhash}{0865f9080d7658f480f858bc388297dc}
+      \strng{fullhashraw}{0865f9080d7658f480f858bc388297dc}
+      \strng{bibnamehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authorbibnamehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authornamehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authorfullhash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authorfullhashraw}{0865f9080d7658f480f858bc388297dc}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Majlesi Journal of Telecommunication Devices}
+      \field{number}{3}
+      \field{title}{A Lightweight Distributed Firewall Architecture Using Secure Shell and Uncomplicated Firewall}
+      \field{volume}{14}
+      \field{year}{2025}
+      \field{pages}{211}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://openurl.ebsco.com/contentitem/gcd:194825155?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:194825155&crl=c&jrnl=24234117
+      \endverb
+      \verb{url}
+      \verb https://openurl.ebsco.com/contentitem/gcd:194825155?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:194825155&crl=c&jrnl=24234117
+      \endverb
+    \endentry
+    \entry{molina2009firewall}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=55c23de1559a5efb756e5ffaecf68dba}{%
+           family={Molina},
+           familyi={M\bibinitperiod},
+           given={K.\bibnamedelimi J.\bibnamedelimi M.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=946ece4ae604eb3d7cb451bbd7694887}{%
+           family={Meneses},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=812367bc171b0f53b04425426bd1f843}{%
+           family={Silgado},
+           familyi={S\bibinitperiod},
+           given={I.\bibnamedelimi Z.},
+           giveni={I\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{fullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{fullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \strng{bibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorbibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authornamehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{authorfullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorfullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista UIS Ingenierías}
+      \field{number}{2}
+      \field{title}{Firewall--Linux: una solución de seguridad informática para pymes}
+      \field{volume}{8}
+      \field{year}{2009}
+      \field{pages}{155\bibrangedash 165}
+      \range{pages}{11}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+    \endentry
+    \entry{trianaNethserverFirewall}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=65fc02f2eb00ca95554c9660822b199a}{%
+           family={Triana\bibnamedelima Lopez},
+           familyi={T\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={G.\bibnamedelimi A.},
+           giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{fullhash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{fullhashraw}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{bibnamehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authorbibnamehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authornamehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authorfullhash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authorfullhashraw}{65fc02f2eb00ca95554c9660822b199a}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Instalación y configuración un cortafuegos bajo sistemas {GNU/Linux} con NethServer}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/54572
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/54572
+      \endverb
+    \endentry
+    \entry{veloz2017ethical}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=023cc299a621c0ec824720b1685c2f6c}{%
+           family={Veloz},
+           familyi={V\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=129b9f7a2f9af6b3012c5d999e1ce10d}{%
+           family={Alcivar},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5822eb27a48b0f26263209d5a5012fbe}{%
+           family={Salvatierra},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=726ce3f3b9613bc186bd0fa5d461a12d}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{fullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{fullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{bibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorbibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authornamehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{authorfullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorfullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Informática y Sistemas}
+      \field{title}{Ethical hacking, una metodología para descubrir fallas de seguridad en sistemas informáticos mediante la herramienta {KALI-LINUX}}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+      \verb{url}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{alvarezEndianFirewall}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3d7a488044fefb5a91bcfe2510b29554}{%
+           family={Álvarez\bibnamedelima Gutiérrez},
+           familyi={Á\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={P.\bibnamedelimi E.},
+           giveni={P\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=90e6d3f7b09afd8c8141db90caf056f2}{%
+           family={Rocha\bibnamedelima Gómez},
+           familyi={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={O.\bibnamedelimi E.},
+           giveni={O\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7983bba10670812c0fa4430ed42076a}{%
+           family={Becerra\bibnamedelima Salazar},
+           familyi={B\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5ce7e5a8bdf72fff7884ebe4aa9edb20}
+      \strng{fullhash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{fullhashraw}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{bibnamehash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{authorbibnamehash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{authornamehash}{5ce7e5a8bdf72fff7884ebe4aa9edb20}
+      \strng{authorfullhash}{05331c5797be1164cf6ab233d0e56cdf}
+      \strng{authorfullhashraw}{05331c5797be1164cf6ab233d0e56cdf}
+      \field{sortinit}{Á}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Endian firewall: NAT, DMZ y filtrado de tráfico ICMP en GNU/Linux}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/81379
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/81379
+      \endverb
+    \endentry
+    \entry{antaryami2021kali}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a82aaf9e010f0487ab16aae78203ac2}{%
+           family={Antaryami},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{fullhash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{fullhashraw}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{bibnamehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authorbibnamehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authornamehash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authorfullhash}{5a82aaf9e010f0487ab16aae78203ac2}
+      \strng{authorfullhashraw}{5a82aaf9e010f0487ab16aae78203ac2}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Comparative Analysis of Parrot, Kali Linux and Network Security Toolkit ({NST})}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://ualberta.scholaris.ca/bitstreams/927638d2-7be0-4e53-a291-d1c3475b3a3b/download
+      \endverb
+      \verb{url}
+      \verb https://ualberta.scholaris.ca/bitstreams/927638d2-7be0-4e53-a291-d1c3475b3a3b/download
+      \endverb
+    \endentry
+    \entry{hoffman2003iptables}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1ff44b940b81279b471797c76466767b}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e22df9ed0139269301c41baed215ad2b}{%
+           family={Prabhakar},
+           familyi={P\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a5beacd64926f4bafbc3f4dfc110505}{%
+           family={Strooper},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IBM Press}%
+      }
+      \strng{namehash}{bb8d8505676ba2d92d9131ba8acbabcc}
+      \strng{fullhash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{fullhashraw}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{bibnamehash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{authorbibnamehash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{authornamehash}{bb8d8505676ba2d92d9131ba8acbabcc}
+      \strng{authorfullhash}{889fb3d3f3ae9176157351bdfc180fe9}
+      \strng{authorfullhashraw}{889fb3d3f3ae9176157351bdfc180fe9}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 2003 Conference of the Centre for Advanced Studies on Collaborative Research}
+      \field{title}{Testing iptables}
+      \field{year}{2003}
+      \field{pages}{80\bibrangedash 91}
+      \range{pages}{12}
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.5555/961322.961337
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.5555/961322.961337
+      \endverb
+    \endentry
+    \entry{khazaei2025ufw}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ca691d08690f2ba221465061a2dc26c1}{%
+           family={Khazaei},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=98ef8c48d492594541d06ee03b02518b}{%
+           family={Nekouzadeh},
+           familyi={N\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{fullhash}{0865f9080d7658f480f858bc388297dc}
+      \strng{fullhashraw}{0865f9080d7658f480f858bc388297dc}
+      \strng{bibnamehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authorbibnamehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authornamehash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authorfullhash}{0865f9080d7658f480f858bc388297dc}
+      \strng{authorfullhashraw}{0865f9080d7658f480f858bc388297dc}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Majlesi Journal of Telecommunication Devices}
+      \field{number}{3}
+      \field{title}{A Lightweight Distributed Firewall Architecture Using Secure Shell and Uncomplicated Firewall}
+      \field{volume}{14}
+      \field{year}{2025}
+      \field{pages}{211}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://openurl.ebsco.com/contentitem/gcd:194825155?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:194825155&crl=c&jrnl=24234117
+      \endverb
+      \verb{url}
+      \verb https://openurl.ebsco.com/contentitem/gcd:194825155?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:194825155&crl=c&jrnl=24234117
+      \endverb
+    \endentry
+    \entry{molina2009firewall}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=55c23de1559a5efb756e5ffaecf68dba}{%
+           family={Molina},
+           familyi={M\bibinitperiod},
+           given={K.\bibnamedelimi J.\bibnamedelimi M.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=946ece4ae604eb3d7cb451bbd7694887}{%
+           family={Meneses},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=812367bc171b0f53b04425426bd1f843}{%
+           family={Silgado},
+           familyi={S\bibinitperiod},
+           given={I.\bibnamedelimi Z.},
+           giveni={I\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{fullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{fullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \strng{bibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorbibnamehash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authornamehash}{afb64b6303e5807967daf2aeed9d3fda}
+      \strng{authorfullhash}{da3bf7207b43024b108acdd18beec775}
+      \strng{authorfullhashraw}{da3bf7207b43024b108acdd18beec775}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista UIS Ingenierías}
+      \field{number}{2}
+      \field{title}{Firewall--Linux: una solución de seguridad informática para pymes}
+      \field{volume}{8}
+      \field{year}{2009}
+      \field{pages}{155\bibrangedash 165}
+      \range{pages}{11}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/5537/553756879003.pdf
+      \endverb
+    \endentry
+    \entry{trianaNethserverFirewall}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=65fc02f2eb00ca95554c9660822b199a}{%
+           family={Triana\bibnamedelima Lopez},
+           familyi={T\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={G.\bibnamedelimi A.},
+           giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{fullhash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{fullhashraw}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{bibnamehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authorbibnamehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authornamehash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authorfullhash}{65fc02f2eb00ca95554c9660822b199a}
+      \strng{authorfullhashraw}{65fc02f2eb00ca95554c9660822b199a}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Instalación y configuración un cortafuegos bajo sistemas {GNU/Linux} con NethServer}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/54572
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/54572
+      \endverb
+    \endentry
+    \entry{veloz2017ethical}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=023cc299a621c0ec824720b1685c2f6c}{%
+           family={Veloz},
+           familyi={V\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=129b9f7a2f9af6b3012c5d999e1ce10d}{%
+           family={Alcivar},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5822eb27a48b0f26263209d5a5012fbe}{%
+           family={Salvatierra},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=726ce3f3b9613bc186bd0fa5d461a12d}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{fullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{fullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{bibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorbibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authornamehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{authorfullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorfullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Informática y Sistemas}
+      \field{title}{Ethical hacking, una metodología para descubrir fallas de seguridad en sistemas informáticos mediante la herramienta {KALI-LINUX}}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+      \verb{url}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

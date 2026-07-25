@@ -1,0 +1,633 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{felipeSeguridadLinux}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=40fb69031a36225626d2d2df515c128e}{%
+           family={Felipe},
+           familyi={F\bibinitperiod},
+           given={C.\bibnamedelimi T.\bibnamedelimi O.},
+           giveni={C\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{fullhash}{40fb69031a36225626d2d2df515c128e}
+      \strng{fullhashraw}{40fb69031a36225626d2d2df515c128e}
+      \strng{bibnamehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authorbibnamehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authornamehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authorfullhash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authorfullhashraw}{40fb69031a36225626d2d2df515c128e}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Implementando seguridad en {GNU/Linux}}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/79338
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/79338
+      \endverb
+    \endentry
+    \entry{montoya2013apache}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c1e5cbb3e3f8411cee437a68214bd133}{%
+           family={Montoya},
+           familyi={M\bibinitperiod},
+           given={Carlos\bibnamedelimb Eduardo\bibnamedelima Gómez},
+           giveni={C\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a98917921c33c39e0af43dc403e4edc}{%
+           family={Uribe},
+           familyi={U\bibinitperiod},
+           given={Christian\bibnamedelimb Andrés\bibnamedelima Candela},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb266c6934f475ee0750a881d6e51eec}{%
+           family={Rodríguez},
+           familyi={R\bibinitperiod},
+           given={Luis\bibnamedelimb Eduardo\bibnamedelima Sepúlveda},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{55d5cec144f74390544d1e4f6a85ff83}
+      \strng{fullhash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{fullhashraw}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{bibnamehash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{authorbibnamehash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{authornamehash}{55d5cec144f74390544d1e4f6a85ff83}
+      \strng{authorfullhash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{authorfullhashraw}{5b64af4a728a7479d7371cb0c97b5482}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Inge Cuc}
+      \field{number}{2}
+      \field{title}{Seguridad en la configuración del servidor web Apache}
+      \field{volume}{9}
+      \field{year}{2013}
+      \field{pages}{31\bibrangedash 38}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/4977/497779321006.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/4977/497779321006.pdf
+      \endverb
+    \endentry
+    \entry{naylor2014cost}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=013dbad7a9eb63b14e1a037d18b33f7f}{%
+           family={Naylor},
+           familyi={N\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05ffbfe81216070bb3cf75995e64d7df}{%
+           family={Finamore},
+           familyi={F\bibinitperiod},
+           given={Alessandro},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8cd35e34bfc5c9a7b270d6e7971d881}{%
+           family={Leontiadis},
+           familyi={L\bibinitperiod},
+           given={Ilias},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c04b92e407ff554057081fdd9827e35f}{%
+           family={Grunenberger},
+           familyi={G\bibinitperiod},
+           given={Yan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb9a294b3de43f233bed8a0892fcf225}{%
+           family={Mellia},
+           familyi={M\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=35df41fb6545c51446c0f88dd0a5a725}{%
+           family={Munafò},
+           familyi={M\bibinitperiod},
+           given={Maurizio},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d548f2f9d3c14800f049e0c9f0847568}{%
+           family={Papagiannaki},
+           familyi={P\bibinitperiod},
+           given={Konstantina},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bbdb5af156c61cdb2f5ce57cd9833841}{%
+           family={Steenkiste},
+           familyi={S\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{c6f4bcb0b9976cbb9d495f64f89a45d7}
+      \strng{fullhash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{fullhashraw}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{bibnamehash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{authorbibnamehash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{authornamehash}{c6f4bcb0b9976cbb9d495f64f89a45d7}
+      \strng{authorfullhash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{authorfullhashraw}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 10th {ACM} International Conference on Emerging Networking Experiments and Technologies}
+      \field{title}{The Cost of the ``S'' in {HTTPS}}
+      \field{year}{2014}
+      \field{pages}{133\bibrangedash 140}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1145/2674005.2674991
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674991
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674991
+      \endverb
+    \endentry
+    \entry{oppliger2023ssl}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1510100b06a9344cccbe924758a87b1d}{%
+           family={Oppliger},
+           familyi={O\bibinitperiod},
+           given={Rolf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Artech House}%
+      }
+      \strng{namehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \strng{bibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorbibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authornamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SSL} and {TLS}: Theory and Practice}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+    \endentry
+    \entry{veloz2017ethical}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=023cc299a621c0ec824720b1685c2f6c}{%
+           family={Veloz},
+           familyi={V\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=129b9f7a2f9af6b3012c5d999e1ce10d}{%
+           family={Alcivar},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5822eb27a48b0f26263209d5a5012fbe}{%
+           family={Salvatierra},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=726ce3f3b9613bc186bd0fa5d461a12d}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{fullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{fullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{bibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorbibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authornamehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{authorfullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorfullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Informática y Sistemas}
+      \field{title}{Ethical hacking, una metodología para descubrir fallas de seguridad en sistemas informáticos mediante la herramienta {KALI-LINUX}}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+      \verb{url}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+    \endentry
+    \entry{viega2002openssl}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=0f4ed5d81fb9ac843f815f0e3d7e99ba}{%
+           family={Viega},
+           familyi={V\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fd63a85963d3c46bd41e8c3851449069}{%
+           family={Messier},
+           familyi={M\bibinitperiod},
+           given={Matt},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a1ff08ef106bc3aed18880a554e3c45}{%
+           family={Chandra},
+           familyi={C\bibinitperiod},
+           given={Pravir},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {O'Reilly Media}%
+      }
+      \strng{namehash}{1b82fd9e5e13b29e2425b17386fb330d}
+      \strng{fullhash}{9b969642a55bffd1ec55985c96523285}
+      \strng{fullhashraw}{9b969642a55bffd1ec55985c96523285}
+      \strng{bibnamehash}{9b969642a55bffd1ec55985c96523285}
+      \strng{authorbibnamehash}{9b969642a55bffd1ec55985c96523285}
+      \strng{authornamehash}{1b82fd9e5e13b29e2425b17386fb330d}
+      \strng{authorfullhash}{9b969642a55bffd1ec55985c96523285}
+      \strng{authorfullhashraw}{9b969642a55bffd1ec55985c96523285}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Network Security with {OpenSSL}: Cryptography for Secure Communications}
+      \field{year}{2002}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=IIqwAy4qEl0C
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=IIqwAy4qEl0C
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{felipeSeguridadLinux}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=40fb69031a36225626d2d2df515c128e}{%
+           family={Felipe},
+           familyi={F\bibinitperiod},
+           given={C.\bibnamedelimi T.\bibnamedelimi O.},
+           giveni={C\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{fullhash}{40fb69031a36225626d2d2df515c128e}
+      \strng{fullhashraw}{40fb69031a36225626d2d2df515c128e}
+      \strng{bibnamehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authorbibnamehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authornamehash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authorfullhash}{40fb69031a36225626d2d2df515c128e}
+      \strng{authorfullhashraw}{40fb69031a36225626d2d2df515c128e}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Implementando seguridad en {GNU/Linux}}
+      \field{year}{s.f.}
+      \verb{urlraw}
+      \verb https://repository.unad.edu.co/handle/10596/79338
+      \endverb
+      \verb{url}
+      \verb https://repository.unad.edu.co/handle/10596/79338
+      \endverb
+    \endentry
+    \entry{montoya2013apache}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c1e5cbb3e3f8411cee437a68214bd133}{%
+           family={Montoya},
+           familyi={M\bibinitperiod},
+           given={Carlos\bibnamedelimb Eduardo\bibnamedelima Gómez},
+           giveni={C\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a98917921c33c39e0af43dc403e4edc}{%
+           family={Uribe},
+           familyi={U\bibinitperiod},
+           given={Christian\bibnamedelimb Andrés\bibnamedelima Candela},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb266c6934f475ee0750a881d6e51eec}{%
+           family={Rodríguez},
+           familyi={R\bibinitperiod},
+           given={Luis\bibnamedelimb Eduardo\bibnamedelima Sepúlveda},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{55d5cec144f74390544d1e4f6a85ff83}
+      \strng{fullhash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{fullhashraw}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{bibnamehash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{authorbibnamehash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{authornamehash}{55d5cec144f74390544d1e4f6a85ff83}
+      \strng{authorfullhash}{5b64af4a728a7479d7371cb0c97b5482}
+      \strng{authorfullhashraw}{5b64af4a728a7479d7371cb0c97b5482}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Inge Cuc}
+      \field{number}{2}
+      \field{title}{Seguridad en la configuración del servidor web Apache}
+      \field{volume}{9}
+      \field{year}{2013}
+      \field{pages}{31\bibrangedash 38}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://www.redalyc.org/pdf/4977/497779321006.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.redalyc.org/pdf/4977/497779321006.pdf
+      \endverb
+    \endentry
+    \entry{naylor2014cost}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=013dbad7a9eb63b14e1a037d18b33f7f}{%
+           family={Naylor},
+           familyi={N\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05ffbfe81216070bb3cf75995e64d7df}{%
+           family={Finamore},
+           familyi={F\bibinitperiod},
+           given={Alessandro},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8cd35e34bfc5c9a7b270d6e7971d881}{%
+           family={Leontiadis},
+           familyi={L\bibinitperiod},
+           given={Ilias},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c04b92e407ff554057081fdd9827e35f}{%
+           family={Grunenberger},
+           familyi={G\bibinitperiod},
+           given={Yan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb9a294b3de43f233bed8a0892fcf225}{%
+           family={Mellia},
+           familyi={M\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=35df41fb6545c51446c0f88dd0a5a725}{%
+           family={Munafò},
+           familyi={M\bibinitperiod},
+           given={Maurizio},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d548f2f9d3c14800f049e0c9f0847568}{%
+           family={Papagiannaki},
+           familyi={P\bibinitperiod},
+           given={Konstantina},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bbdb5af156c61cdb2f5ce57cd9833841}{%
+           family={Steenkiste},
+           familyi={S\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{c6f4bcb0b9976cbb9d495f64f89a45d7}
+      \strng{fullhash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{fullhashraw}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{bibnamehash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{authorbibnamehash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{authornamehash}{c6f4bcb0b9976cbb9d495f64f89a45d7}
+      \strng{authorfullhash}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \strng{authorfullhashraw}{614aa3bad7afc0dbbcf77c9eede5f1f0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 10th {ACM} International Conference on Emerging Networking Experiments and Technologies}
+      \field{title}{The Cost of the ``S'' in {HTTPS}}
+      \field{year}{2014}
+      \field{pages}{133\bibrangedash 140}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1145/2674005.2674991
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674991
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/abs/10.1145/2674005.2674991
+      \endverb
+    \endentry
+    \entry{oppliger2023ssl}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1510100b06a9344cccbe924758a87b1d}{%
+           family={Oppliger},
+           familyi={O\bibinitperiod},
+           given={Rolf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Artech House}%
+      }
+      \strng{namehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{fullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \strng{bibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorbibnamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authornamehash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhash}{1510100b06a9344cccbe924758a87b1d}
+      \strng{authorfullhashraw}{1510100b06a9344cccbe924758a87b1d}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{SSL} and {TLS}: Theory and Practice}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=TOnNEAAAQBAJ
+      \endverb
+    \endentry
+    \entry{veloz2017ethical}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=023cc299a621c0ec824720b1685c2f6c}{%
+           family={Veloz},
+           familyi={V\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=129b9f7a2f9af6b3012c5d999e1ce10d}{%
+           family={Alcivar},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5822eb27a48b0f26263209d5a5012fbe}{%
+           family={Salvatierra},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=726ce3f3b9613bc186bd0fa5d461a12d}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{fullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{fullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{bibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorbibnamehash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authornamehash}{c6fda0a6c9012600a7597ffd811df978}
+      \strng{authorfullhash}{d7023cbc58351a3f7d033a6f8df82385}
+      \strng{authorfullhashraw}{d7023cbc58351a3f7d033a6f8df82385}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Informática y Sistemas}
+      \field{title}{Ethical hacking, una metodología para descubrir fallas de seguridad en sistemas informáticos mediante la herramienta {KALI-LINUX}}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+      \verb{url}
+      \verb https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/194
+      \endverb
+    \endentry
+    \entry{viega2002openssl}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=0f4ed5d81fb9ac843f815f0e3d7e99ba}{%
+           family={Viega},
+           familyi={V\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fd63a85963d3c46bd41e8c3851449069}{%
+           family={Messier},
+           familyi={M\bibinitperiod},
+           given={Matt},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a1ff08ef106bc3aed18880a554e3c45}{%
+           family={Chandra},
+           familyi={C\bibinitperiod},
+           given={Pravir},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {O'Reilly Media}%
+      }
+      \strng{namehash}{1b82fd9e5e13b29e2425b17386fb330d}
+      \strng{fullhash}{9b969642a55bffd1ec55985c96523285}
+      \strng{fullhashraw}{9b969642a55bffd1ec55985c96523285}
+      \strng{bibnamehash}{9b969642a55bffd1ec55985c96523285}
+      \strng{authorbibnamehash}{9b969642a55bffd1ec55985c96523285}
+      \strng{authornamehash}{1b82fd9e5e13b29e2425b17386fb330d}
+      \strng{authorfullhash}{9b969642a55bffd1ec55985c96523285}
+      \strng{authorfullhashraw}{9b969642a55bffd1ec55985c96523285}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Network Security with {OpenSSL}: Cryptography for Secure Communications}
+      \field{year}{2002}
+      \verb{urlraw}
+      \verb https://books.google.es/books?hl=es&lr=&id=IIqwAy4qEl0C
+      \endverb
+      \verb{url}
+      \verb https://books.google.es/books?hl=es&lr=&id=IIqwAy4qEl0C
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

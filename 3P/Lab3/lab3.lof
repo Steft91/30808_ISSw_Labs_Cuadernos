@@ -1,0 +1,15 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Funcionamiento general de TLS/SSL en una comunicación cliente-servidor.}}{1}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Comparación entre una conexión HTTP y una conexión HTTPS.}}{2}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Generación de clave privada y certificado autofirmado mediante OpenSSL.}}{2}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Uso de un certificado autofirmado en un entorno de prueba.}}{3}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Herramientas utilizadas desde Kali Linux para analizar la conexión TLS/SSL.}}{3}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Verificación de la dirección IP de Metasploitable 2.}}{4}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Verificación del estado del servicio Apache en Metasploitable 2.}}{4}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Creación del directorio para almacenar certificados SSL/TLS.}}{4}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Generación del certificado autofirmado y clave privada mediante OpenSSL.}}{4}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Configuración del sitio SSL de Apache con certificado y clave privada.}}{5}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Verificación del puerto 443 activo en el servidor Apache.}}{5}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Error de conexión segura al intentar acceder al servidor mediante HTTPS desde Kali Linux.}}{5}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Escaneo del puerto 443 del servidor mediante nmap desde Kali Linux.}}{5}{figure.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Análisis de la configuración TLS/SSL mediante sslscan desde Kali Linux.}}{6}{figure.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Captura de tráfico dirigido al puerto 443 del servidor Apache.}}{6}{figure.15}%

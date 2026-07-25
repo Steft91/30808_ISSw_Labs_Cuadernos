@@ -1,0 +1,126 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Semana 1 – Clase 1 (23/06/2026)}{5}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Objetivos de aprendizaje}{5}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Reflexión}{5}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Desarrollo}{6}{subsection.1.3}%
+\contentsline {subsubsection}{\numberline {1.3.1}Identificación, autenticación y autorización}{6}{subsubsection.1.3.1}%
+\contentsline {subsubsection}{\numberline {1.3.2}Control de acceso de usuarios}{7}{subsubsection.1.3.2}%
+\contentsline {subsubsection}{\numberline {1.3.3}Modelos DAC, MAC y RBAC}{8}{subsubsection.1.3.3}%
+\contentsline {subsubsection}{\numberline {1.3.4}SELinux}{9}{subsubsection.1.3.4}%
+\contentsline {subsubsection}{\numberline {1.3.5}CISO: Chief Information Security Officer}{9}{subsubsection.1.3.5}%
+\contentsline {subsubsection}{\numberline {1.3.6}Práctica de Laboratorio N.° 1}{10}{subsubsection.1.3.6}%
+\contentsline {subsection}{\numberline {1.4}Conclusión}{10}{subsection.1.4}%
+\contentsline {section}{\numberline {2}Semana 1 – Clase 2 (25/06/2026)}{11}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Objetivos de aprendizaje}{11}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Reflexión}{11}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Desarrollo}{13}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}Análisis de la evaluación del segundo parcial}{13}{subsubsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.2}Protocolos criptográficos}{13}{subsubsection.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.3.3}Sistemas de autenticación}{15}{subsubsection.2.3.3}%
+\contentsline {subsubsection}{\numberline {2.3.4}Single Sign-On}{15}{subsubsection.2.3.4}%
+\contentsline {subsubsection}{\numberline {2.3.5}TLS/SSL}{16}{subsubsection.2.3.5}%
+\contentsline {subsubsection}{\numberline {2.3.6}SELinux y control de acceso}{17}{subsubsection.2.3.6}%
+\contentsline {subsubsection}{\numberline {2.3.7}Taller N.° 1 y Práctica de Laboratorio N.° 2}{18}{subsubsection.2.3.7}%
+\contentsline {subsection}{\numberline {2.4}Conclusión}{18}{subsection.2.4}%
+\contentsline {section}{\numberline {3}Semana 2 – Clase 3 (30/06/2026)}{18}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Objetivos de aprendizaje}{18}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Reflexión}{19}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Desarrollo}{20}{subsection.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.1}Evolución de SSL a TLS}{20}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}TLS 1.2 y TLS 1.3}{21}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}Práctica de Laboratorio N.° 2: SSL/TLS}{22}{subsubsection.3.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.4}Kerberos y SSO}{23}{subsubsection.3.3.4}%
+\contentsline {subsubsection}{\numberline {3.3.5}Seguridad en redes}{23}{subsubsection.3.3.5}%
+\contentsline {subsubsection}{\numberline {3.3.6}Ciberseguridad, ciberdefensa y soberanía}{24}{subsubsection.3.3.6}%
+\contentsline {subsubsection}{\numberline {3.3.7}Modelos de servicios en la nube}{26}{subsubsection.3.3.7}%
+\contentsline {subsubsection}{\numberline {3.3.8}Seguridad perimetral}{27}{subsubsection.3.3.8}%
+\contentsline {subsection}{\numberline {3.4}Conclusión}{28}{subsection.3.4}%
+\contentsline {section}{\numberline {4}Semana 2 – Clase 4 (02/07/2026)}{28}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Objetivos de aprendizaje}{28}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Reflexión}{28}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Desarrollo}{29}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4.3.1}Seguridad en redes}{29}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.2}Seguridad perimetral}{30}{subsubsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.3}Firewalls y evolución hacia NGFW}{31}{subsubsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.4}Zero Trust}{32}{subsubsection.4.3.4}%
+\contentsline {subsubsection}{\numberline {4.3.5}Zero Trust y el modelo de Google}{34}{subsubsection.4.3.5}%
+\contentsline {subsubsection}{\numberline {4.3.6}Tendencias mundiales en ciberseguridad}{35}{subsubsection.4.3.6}%
+\contentsline {subsubsection}{\numberline {4.3.7}Práctica de Laboratorio N.° 3}{36}{subsubsection.4.3.7}%
+\contentsline {subsection}{\numberline {4.4}Conclusión}{37}{subsection.4.4}%
+\contentsline {section}{\numberline {5}Semana 3 – Clase 5 (07/07/2026)}{37}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Objetivos de aprendizaje}{37}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Reflexión}{37}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Desarrollo}{39}{subsection.5.3}%
+\contentsline {subsubsection}{\numberline {5.3.1}Seguridad en redes y defensa en profundidad}{39}{subsubsection.5.3.1}%
+\contentsline {subsubsection}{\numberline {5.3.2}IDS e IPS}{40}{subsubsection.5.3.2}%
+\contentsline {subsubsection}{\numberline {5.3.3}Snort}{41}{subsubsection.5.3.3}%
+\contentsline {subsubsection}{\numberline {5.3.4}Firewall, NGFW y WAF}{42}{subsubsection.5.3.4}%
+\contentsline {subsubsection}{\numberline {5.3.5}SIEM}{43}{subsubsection.5.3.5}%
+\contentsline {subsubsection}{\numberline {5.3.6}UTM y DPI}{44}{subsubsection.5.3.6}%
+\contentsline {subsubsection}{\numberline {5.3.7}Seguridad de endpoints}{46}{subsubsection.5.3.7}%
+\contentsline {subsubsection}{\numberline {5.3.8}Práctica de laboratorio: configuración de firewalls en Linux}{47}{subsubsection.5.3.8}%
+\contentsline {subsection}{\numberline {5.4}Conclusión}{47}{subsection.5.4}%
+\contentsline {section}{\numberline {6}Semana 3 – Clase 6 (09/07/2026)}{47}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Objetivos de aprendizaje}{47}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Reflexión}{48}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Desarrollo}{49}{subsection.6.3}%
+\contentsline {subsubsection}{\numberline {6.3.1}Seguridad en aplicaciones web}{49}{subsubsection.6.3.1}%
+\contentsline {subsubsection}{\numberline {6.3.2}OWASP}{51}{subsubsection.6.3.2}%
+\contentsline {subsubsection}{\numberline {6.3.3}WAF: Web Application Firewall}{52}{subsubsection.6.3.3}%
+\contentsline {subsubsection}{\numberline {6.3.4}NIST y SSDF}{53}{subsubsection.6.3.4}%
+\contentsline {subsubsection}{\numberline {6.3.5}SSDLC: Ciclo de vida de desarrollo seguro del software}{54}{subsubsection.6.3.5}%
+\contentsline {subsubsection}{\numberline {6.3.6}Pipelines CI/CD seguros}{55}{subsubsection.6.3.6}%
+\contentsline {subsubsection}{\numberline {6.3.7}DevSecOps}{57}{subsubsection.6.3.7}%
+\contentsline {subsubsection}{\numberline {6.3.8}Práctica de laboratorio: Snort y SQL Injection}{58}{subsubsection.6.3.8}%
+\contentsline {subsection}{\numberline {6.4}Conclusión}{59}{subsection.6.4}%
+\contentsline {section}{\numberline {7}Semana 4 – Clase 7 (14/07/2026)}{59}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Objetivos de aprendizaje}{59}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Reflexión}{59}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Desarrollo}{60}{subsection.7.3}%
+\contentsline {subsubsection}{\numberline {7.3.1}SGSI: Sistema de Gestión de Seguridad de la Información}{60}{subsubsection.7.3.1}%
+\contentsline {subsubsection}{\numberline {7.3.2}EGSI}{62}{subsubsection.7.3.2}%
+\contentsline {subsubsection}{\numberline {7.3.3}Niveles de seguridad: física, lógica, procedural y legal}{62}{subsubsection.7.3.3}%
+\contentsline {subsubsection}{\numberline {7.3.4}ISO/IEC 27000, 27001 y 27002}{63}{subsubsection.7.3.4}%
+\contentsline {subsubsection}{\numberline {7.3.5}NIST Cybersecurity Framework}{64}{subsubsection.7.3.5}%
+\contentsline {subsubsection}{\numberline {7.3.6}Comparación entre ISO/IEC 27002 y NIST Cybersecurity Framework}{65}{subsubsection.7.3.6}%
+\contentsline {subsubsection}{\numberline {7.3.7}MAGERIT}{67}{subsubsection.7.3.7}%
+\contentsline {subsection}{\numberline {7.4}Conclusión}{68}{subsection.7.4}%
+\contentsline {section}{\numberline {8}Semana 4 – Clase 8 (16/07/2026)}{68}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Objetivos de aprendizaje}{68}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Reflexión}{68}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Desarrollo}{69}{subsection.8.3}%
+\contentsline {subsubsection}{\numberline {8.3.1}CIS Controls}{69}{subsubsection.8.3.1}%
+\contentsline {subsubsection}{\numberline {8.3.2}Informática forense}{71}{subsubsection.8.3.2}%
+\contentsline {subsubsection}{\numberline {8.3.3}Detección y mitigación de ataques reales a redes IP}{71}{subsubsection.8.3.3}%
+\contentsline {subsubsection}{\numberline {8.3.4}Metasploit Framework}{73}{subsubsection.8.3.4}%
+\contentsline {subsubsection}{\numberline {8.3.5}CVE: Common Vulnerabilities and Exposures}{74}{subsubsection.8.3.5}%
+\contentsline {subsubsection}{\numberline {8.3.6}DVWA}{75}{subsubsection.8.3.6}%
+\contentsline {subsubsection}{\numberline {8.3.7}msfconsole}{76}{subsubsection.8.3.7}%
+\contentsline {subsubsection}{\numberline {8.3.8}OWASP ZAP}{76}{subsubsection.8.3.8}%
+\contentsline {subsubsection}{\numberline {8.3.9}OWASP Juice Shop}{77}{subsubsection.8.3.9}%
+\contentsline {subsection}{\numberline {8.4}Conclusión}{78}{subsection.8.4}%
+\contentsline {section}{\numberline {9}Semana 5 – Clase 9 (16/07/2026)}{78}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Objetivos de aprendizaje}{78}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Reflexión}{79}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Desarrollo}{80}{subsection.9.3}%
+\contentsline {subsubsection}{\numberline {9.3.1}Exposiciones como estrategia de aprendizaje}{80}{subsubsection.9.3.1}%
+\contentsline {subsubsection}{\numberline {9.3.2}Grupo 2: Inteligencia de amenazas}{81}{subsubsection.9.3.2}%
+\contentsline {subsubsection}{\numberline {9.3.3}Flujo de inteligencia de amenazas}{82}{subsubsection.9.3.3}%
+\contentsline {subsubsection}{\numberline {9.3.4}Grupo 1: Threat hunting automatizado}{83}{subsubsection.9.3.4}%
+\contentsline {subsubsection}{\numberline {9.3.5}Automatización y Machine Learning en threat hunting}{83}{subsubsection.9.3.5}%
+\contentsline {subsubsection}{\numberline {9.3.6}Grupo 3: Identity Posture Security}{84}{subsubsection.9.3.6}%
+\contentsline {subsubsection}{\numberline {9.3.7}Relación entre inteligencia de amenazas, threat hunting e identidad}{86}{subsubsection.9.3.7}%
+\contentsline {subsection}{\numberline {9.4}Conclusión}{87}{subsection.9.4}%
+\contentsline {section}{\numberline {10}Semana 5 – Clase 10 (16/07/2026)}{87}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Objetivos de aprendizaje}{87}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Reflexión}{87}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}Desarrollo}{88}{subsection.10.3}%
+\contentsline {subsubsection}{\numberline {10.3.1}Exposiciones como cierre de la unidad}{88}{subsubsection.10.3.1}%
+\contentsline {subsubsection}{\numberline {10.3.2}Seguridad de la información, ciberseguridad, ciberespacio y ciberdefensa}{90}{subsubsection.10.3.2}%
+\contentsline {subsubsection}{\numberline {10.3.3}Grupo 4: Threat hunting automatizado}{91}{subsubsection.10.3.3}%
+\contentsline {subsubsection}{\numberline {10.3.4}Grupo 5: Monitores de integridad de archivos}{92}{subsubsection.10.3.4}%
+\contentsline {subsubsection}{\numberline {10.3.5}Grupo 6: Seguridad en la nube y DevSecOps}{93}{subsubsection.10.3.5}%
+\contentsline {subsubsection}{\numberline {10.3.6}Grupo 7: Analizador de riesgos de dependencias en Python}{95}{subsubsection.10.3.6}%
+\contentsline {subsubsection}{\numberline {10.3.7}Grupo 8: Blockchain en votaciones}{96}{subsubsection.10.3.7}%
+\contentsline {subsubsection}{\numberline {10.3.8}Relación general entre los temas expuestos}{98}{subsubsection.10.3.8}%
+\contentsline {subsection}{\numberline {10.4}Conclusión}{98}{subsection.10.4}%

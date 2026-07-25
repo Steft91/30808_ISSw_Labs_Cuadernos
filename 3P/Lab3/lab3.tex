@@ -1,0 +1,674 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 3\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Configuración de TLS/SSL en un Servidor Web Apache en Entorno Virtual Controlado. \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\newpage
+
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+La seguridad en las comunicaciones web es un aspecto fundamental dentro de la protección de sistemas informáticos, ya que permite evitar que la información transmitida entre un cliente y un servidor pueda ser leída, modificada o interceptada por terceros. En este contexto, los protocolos TLS/SSL cumplen un papel importante al permitir conexiones seguras mediante cifrado, certificados digitales y mecanismos de autenticación.
+
+En esta práctica se configurará un servidor web Apache con soporte TLS/SSL dentro de un entorno virtual controlado. Para ello, se utilizará Metasploitable 2 como servidor, Ubuntu Desktop como cliente para comprobar el acceso seguro mediante HTTPS y Kali Linux como máquina de pruebas para verificar el estado del puerto 443 y analizar la configuración de seguridad de la conexión.
+
+El laboratorio permitirá comprender la diferencia entre una conexión HTTP tradicional y una conexión HTTPS protegida. Además, se trabajará con OpenSSL para la generación de un certificado autofirmado, el cual será utilizado por Apache para habilitar la comunicación cifrada. Aunque este tipo de certificado no es emitido por una autoridad certificadora confiable, resulta útil en entornos de prueba, desarrollo y aprendizaje.
+
+Finalmente, la práctica permitirá relacionar conceptos teóricos de TLS/SSL, certificados digitales, OpenSSL y pruebas de seguridad con un escenario práctico en Linux. De esta manera, se busca comprender cómo se configura, verifica y analiza una conexión web segura en un ambiente virtualizado.
+
+
+\section{Objetivos}
+
+\subsection{Objetivo General}
+
+Configurar y verificar una conexión web segura mediante TLS/SSL en un servidor Apache dentro de un entorno virtual controlado, utilizando OpenSSL, Ubuntu Desktop y Kali Linux para comprobar su funcionamiento y seguridad.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender los conceptos fundamentales de TLS/SSL y su relación con la seguridad en servidores web.
+    
+    \item Generar un certificado autofirmado mediante OpenSSL para habilitar HTTPS en un servidor Apache.
+    
+    \item Configurar Apache en Metasploitable 2 para utilizar el certificado y la clave privada generados.
+    
+    \item Verificar desde Ubuntu Desktop el acceso seguro al servidor mediante HTTPS.
+    
+    \item Realizar pruebas de seguridad desde Kali Linux para comprobar el estado del puerto 443 y la configuración TLS/SSL.
+    
+    \item Analizar la importancia, limitaciones y medidas de mejora asociadas al uso de TLS/SSL en servidores web.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrollará en un entorno virtual controlado compuesto por tres máquinas principales: Metasploitable 2, Ubuntu Desktop y Kali Linux. Cada una cumple una función específica dentro del laboratorio, permitiendo configurar el servidor, verificar la conexión segura y realizar pruebas de seguridad.
+
+\begin{table}[H]
+\centering
+\caption{Máquinas utilizadas en la práctica}
+\label{tab:maquinas_practica}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Máquina virtual} & \textbf{Función dentro de la práctica} \\ \hline
+Metasploitable 2 & Servidor web Apache donde se configurará TLS/SSL. \\ \hline
+Ubuntu Desktop & Cliente utilizado para probar el acceso seguro mediante HTTPS. \\ \hline
+Kali Linux & Máquina de auditoría utilizada para ejecutar pruebas con \texttt{nmap}, \texttt{sslscan} y análisis de tráfico. \\ \hline
+OpenSSL & Herramienta utilizada para generar la clave privada y el certificado autofirmado. \\ \hline
+\end{tabular}
+\end{table}
+
+
+
+\section{Marco Teórico}
+
+\subsection{TLS/SSL}
+
+TLS significa \textit{Transport Layer Security}, en español, Seguridad de la Capa de Transporte. SSL significa \textit{Secure Sockets Layer}, en español, Capa de Conexión Segura. Ambos hacen referencia a protocolos criptográficos utilizados para proteger comunicaciones en redes informáticas.
+
+SSL fue el protocolo antecesor de TLS. Actualmente, TLS es el estándar utilizado en comunicaciones seguras, mientras que SSL se considera obsoleto. Sin embargo, en la práctica ambos términos suelen mencionarse juntos como TLS/SSL para referirse a la protección de conexiones mediante cifrado y certificados digitales.
+
+Según \textcite{oppliger2023ssl}, ``TLS evolucionó desde las primeras versiones de SSL hasta TLS 1.3''. Esto significa que el protocolo ha cambiado con el tiempo para mejorar la seguridad, corregir debilidades y adaptarse a nuevas amenazas.
+
+TLS permite proteger la confidencialidad, integridad y autenticidad de los datos transmitidos entre cliente y servidor. Para ello, combina criptografía asimétrica, criptografía simétrica, certificados digitales y negociación de claves.
+
+Tal como se observa en la Figura \ref{fig:tls_ssl_funcionamiento}, TLS/SSL actúa como una capa de protección entre el cliente y el servidor, evitando que la información viaje en texto plano.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/tls_ssl_funcionamiento.png}
+    \caption{Funcionamiento general de TLS/SSL en una comunicación cliente-servidor.}
+    \label{fig:tls_ssl_funcionamiento}
+\end{figure}
+
+\subsection{HTTPS}
+
+HTTPS significa \textit{HyperText Transfer Protocol Secure}, en español, Protocolo Seguro de Transferencia de Hipertexto. Es la versión segura de HTTP y utiliza TLS para cifrar la comunicación entre el navegador y el servidor web.
+
+En una conexión HTTP tradicional, la información puede transmitirse sin cifrado. En cambio, HTTPS protege los datos para evitar que sean leídos o modificados durante el tránsito. Esto resulta importante en sitios web que manejan credenciales, formularios, pagos, sesiones o información personal.
+
+Según \textcite{naylor2014cost}, ``HTTPS agrega seguridad al tráfico web, pero también introduce costos''. Esto indica que el uso de HTTPS implica procesamiento adicional por cifrado y negociación TLS, aunque estos costos son aceptables frente a los beneficios de seguridad.
+
+Tal como se observa en la Figura \ref{fig:http_vs_https}, HTTP transmite la información sin una capa de protección criptográfica, mientras que HTTPS utiliza TLS para cifrar los datos enviados entre cliente y servidor.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/http_vs_https.png}
+    \caption{Comparación entre una conexión HTTP y una conexión HTTPS.}
+    \label{fig:http_vs_https}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Diferencia entre HTTP y HTTPS}
+\label{tab:http_https}
+\begin{tabular}{|p{0.25\linewidth}|p{0.32\linewidth}|p{0.33\linewidth}|}
+\hline
+\textbf{Característica} & \textbf{HTTP} & \textbf{HTTPS} \\ \hline
+Cifrado & No cifra la comunicación. & Cifra la comunicación mediante TLS. \\ \hline
+Puerto común & 80 & 443 \\ \hline
+Protección de datos & Baja, porque los datos pueden viajar en texto claro. & Mayor, porque protege confidencialidad e integridad. \\ \hline
+Certificado digital & No utiliza certificado. & Requiere certificado digital. \\ \hline
+Uso recomendado & No recomendado para datos sensibles. & Recomendado para servicios web actuales. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{OpenSSL}
+
+OpenSSL es una biblioteca y herramienta de línea de comandos utilizada para trabajar con funciones criptográficas, certificados digitales, claves privadas y protocolos TLS/SSL. En entornos Linux, se utiliza frecuentemente para generar certificados autofirmados, revisar certificados existentes y probar conexiones seguras.
+
+Según \textcite{viega2002openssl}, ``OpenSSL permite proteger comunicaciones basadas en TCP''. Esto significa que puede utilizarse para habilitar seguridad en servicios cliente-servidor que requieren cifrado y autenticación.
+
+En esta práctica, OpenSSL se utiliza para generar una clave privada y un certificado autofirmado. Estos archivos permiten que Apache pueda ofrecer una conexión HTTPS dentro del entorno virtual de laboratorio.
+
+Tal como se observa en la Figura \ref{fig:openssl_certificado}, OpenSSL genera dos elementos principales para la práctica: la clave privada del servidor y el certificado autofirmado que será configurado en Apache.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/openssl_certificado.png}
+    \caption{Generación de clave privada y certificado autofirmado mediante OpenSSL.}
+    \label{fig:openssl_certificado}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Archivos generados mediante OpenSSL}
+\label{tab:openssl_archivos}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Archivo} & \textbf{Función} \\ \hline
+\texttt{apache-selfsigned.key} & Clave privada utilizada por Apache para el proceso TLS. \\ \hline
+\texttt{apache-selfsigned.crt} & Certificado autofirmado presentado al cliente durante la conexión HTTPS. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Servidor web Apache}
+
+Apache es un servidor web ampliamente utilizado para publicar sitios y servicios web. Su configuración permite habilitar módulos, definir sitios virtuales, gestionar certificados y aplicar medidas de seguridad sobre las conexiones.
+
+Según \textcite{montoya2013apache}, ``Apache requiere configuraciones seguras para reducir riesgos''. Esto significa que no basta con instalar el servidor, sino que también es necesario revisar módulos, permisos, certificados, puertos y opciones de seguridad.
+
+En esta práctica, Apache será configurado para utilizar TLS/SSL mediante el sitio \texttt{default-ssl.conf}. Para ello, se deben indicar las rutas del certificado y de la clave privada generados con OpenSSL.
+
+\begin{table}[H]
+\centering
+\caption{Elementos de configuración SSL en Apache}
+\label{tab:apache_ssl}
+\begin{tabular}{|p{0.36\linewidth}|p{0.54\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Propósito} \\ \hline
+\texttt{default-ssl.conf} & Archivo de configuración del sitio seguro en Apache. \\ \hline
+\texttt{SSLCertificateFile} & Define la ruta del certificado digital. \\ \hline
+\texttt{SSLCertificateKeyFile} & Define la ruta de la clave privada del servidor. \\ \hline
+\texttt{a2enmod ssl} & Activa el módulo SSL en Apache. \\ \hline
+\texttt{a2ensite default-ssl.conf} & Activa el sitio seguro configurado. \\ \hline
+\texttt{systemctl restart apache2} & Reinicia Apache para aplicar los cambios. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Certificado autofirmado}
+
+Un certificado autofirmado es un certificado digital firmado por la misma entidad que lo genera, sin intervención de una autoridad certificadora externa. Esto significa que puede cifrar la conexión, pero el navegador no lo reconoce como plenamente confiable.
+
+En entornos de producción, se recomienda usar certificados emitidos por una CA, es decir, una \textit{Certificate Authority} o Autoridad Certificadora. En cambio, los certificados autofirmados son útiles en laboratorios, pruebas internas y ambientes de desarrollo.
+
+Según \textcite{oppliger2023ssl}, ``los certificados son parte esencial de TLS''. Esto se debe a que permiten asociar una clave pública con una identidad y ayudan al cliente a verificar con quién se está comunicando.
+
+Tal como se observa en la Figura \ref{fig:certificado_autofirmado}, un certificado autofirmado permite cifrar la conexión, pero genera una advertencia de confianza porque no fue emitido por una autoridad certificadora reconocida.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/certificado_autofirmado.png}
+    \caption{Uso de un certificado autofirmado en un entorno de prueba.}
+    \label{fig:certificado_autofirmado}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Certificado autofirmado frente a certificado emitido por una CA}
+\label{tab:certificado_autofirmado}
+\begin{tabular}{|p{0.28\linewidth}|p{0.31\linewidth}|p{0.31\linewidth}|}
+\hline
+\textbf{Característica} & \textbf{Autofirmado} & \textbf{Emitido por CA} \\ \hline
+Emisor & La misma entidad que lo crea. & Autoridad certificadora confiable. \\ \hline
+Uso común & Laboratorios y desarrollo. & Producción y servicios públicos. \\ \hline
+Confianza del navegador & Genera advertencia. & Normalmente es reconocido como confiable. \\ \hline
+Cifrado & Permite cifrar la conexión. & Permite cifrar y validar identidad. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Kali Linux y herramientas de prueba}
+
+Kali Linux es una distribución orientada a pruebas de seguridad, auditoría y análisis de vulnerabilidades. En esta práctica se utilizará para verificar el estado del puerto 443 y revisar la configuración TLS/SSL del servidor.
+
+Según \textcite{veloz2017ethical}, ``Kali Linux permite descubrir fallas de seguridad''. Esto se relaciona con el laboratorio porque Kali se utiliza como máquina de análisis para comprobar si el servicio HTTPS está activo y qué características presenta.
+
+Entre las herramientas principales se encuentran \texttt{nmap}, \texttt{sslscan} y Wireshark. \texttt{nmap} permite verificar si el puerto 443 está abierto; \texttt{sslscan} muestra información sobre certificados, protocolos y cifrados soportados; y Wireshark permite observar el tráfico de red para confirmar que la información viaja cifrada.
+
+Tal como se observa en la Figura \ref{fig:kali_pruebas_tls}, Kali Linux se utiliza como máquina de auditoría para analizar la conexión segura mediante herramientas de escaneo, revisión TLS y captura de tráfico.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/kali_pruebas_tls.png}
+    \caption{Herramientas utilizadas desde Kali Linux para analizar la conexión TLS/SSL.}
+    \label{fig:kali_pruebas_tls}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Herramientas de prueba utilizadas desde Kali Linux}
+\label{tab:herramientas_kali_tls}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Herramienta} & \textbf{Función en la práctica} \\ \hline
+\texttt{nmap} & Verifica si el puerto 443 se encuentra abierto. \\ \hline
+\texttt{sslscan} & Analiza protocolos TLS/SSL, cifrados y detalles del certificado. \\ \hline
+Wireshark & Permite observar el tráfico HTTPS y comprobar que no viaja en texto plano. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Seguridad en GNU/Linux}
+
+La configuración segura de servicios en GNU/Linux requiere controlar paquetes, servicios activos, permisos, certificados y exposición de puertos. Un servidor web mal configurado puede permitir acceso no autorizado, fuga de información o uso de protocolos inseguros.
+
+Según \textcite{felipeSeguridadLinux}, ``la seguridad en GNU/Linux requiere una configuración adecuada''. Esto significa que la protección del sistema no depende solo de instalar herramientas, sino de configurarlas correctamente y revisar su funcionamiento.
+
+En el contexto de esta práctica, la seguridad se evalúa mediante la correcta configuración de Apache, el uso de un certificado, la activación del puerto 443 y la verificación desde otras máquinas del entorno virtual.
+
+
+\section{Desarrollo}
+
+\subsection{Configuración del servidor web con TLS/SSL}
+
+La primera parte de la práctica consistió en configurar un servidor web Apache con soporte TLS/SSL en Metasploitable 2. Esta máquina fue utilizada como servidor, mientras que Kali Linux se empleó para realizar pruebas de conexión y análisis de seguridad.
+
+\subsubsection{Verificación de la dirección IP del servidor}
+
+Inicialmente, se verificó la dirección IP de Metasploitable 2 para identificar el servidor dentro del entorno virtual. Esta dirección fue utilizada posteriormente desde Kali Linux para realizar las pruebas de conexión y escaneo.
+
+\begin{verbatim}
+ifconfig
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ip_metasploitable.png}
+    \caption{Verificación de la dirección IP de Metasploitable 2.}
+    \label{fig:ip_metasploitable}
+\end{figure}
+
+\subsubsection{Verificación del servicio Apache}
+
+Luego, se revisó el funcionamiento del servidor Apache en Metasploitable 2. Debido a que el comando \texttt{service} no se encontraba disponible en el entorno, se utilizaron comandos directos mediante \texttt{/etc/init.d/apache2}.
+
+\begin{verbatim}
+apache2 -v
+sudo /etc/init.d/apache2 status
+sudo /etc/init.d/apache2 start
+ps aux | grep apache
+\end{verbatim}
+
+Esta verificación permitió comprobar que Apache se encontraba instalado y que podía ser iniciado desde Metasploitable 2.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/apache_estado.png}
+    \caption{Verificación del estado del servicio Apache en Metasploitable 2.}
+    \label{fig:apache_estado}
+\end{figure}
+
+\subsubsection{Creación del directorio para certificados}
+
+Posteriormente, se creó un directorio destinado a almacenar la clave privada y el certificado autofirmado que serían utilizados por Apache para habilitar la conexión segura.
+
+\begin{verbatim}
+sudo mkdir -p /etc/apache2/ssl
+ls -ld /etc/apache2/ssl
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/carpeta_ssl.png}
+    \caption{Creación del directorio para almacenar certificados SSL/TLS.}
+    \label{fig:carpeta_ssl}
+\end{figure}
+
+\subsubsection{Generación del certificado autofirmado}
+
+Se generó un certificado autofirmado mediante OpenSSL. Este certificado fue utilizado para intentar habilitar HTTPS en el servidor Apache dentro del entorno de laboratorio.
+
+\begin{verbatim}
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048
+-keyout /etc/apache2/ssl/apache-selfsigned.key
+-out /etc/apache2/ssl/apache-selfsigned.crt
+\end{verbatim}
+
+Durante la generación del certificado se completaron campos como país, provincia, ciudad, organización y nombre común. En el campo \textit{Common Name} se colocó la dirección IP del servidor Metasploitable 2.
+
+Después, se verificó la creación de los archivos generados.
+
+\begin{verbatim}
+ls -l /etc/apache2/ssl
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/certificado_autofirmado.png}
+    \caption{Generación del certificado autofirmado y clave privada mediante OpenSSL.}
+    \label{fig:certificado_autofirmado_desarrollo}
+\end{figure}
+
+\subsubsection{Configuración del sitio SSL en Apache}
+
+Al revisar el directorio de sitios disponibles de Apache, se observó que el archivo \texttt{default-ssl} no estaba configurado de forma directa. Por esta razón, se creó una copia del sitio por defecto para utilizarla como sitio seguro.
+
+\begin{verbatim}
+sudo cp /etc/apache2/sites-available/default 
+/etc/apache2/sites-available/default-ssl
+\end{verbatim}
+
+Luego, se editó el archivo \texttt{default-ssl} para configurar el sitio virtual en el puerto 443 y agregar las líneas correspondientes al motor SSL, el certificado y la clave privada.
+
+\begin{verbatim}
+sudo nano /etc/apache2/sites-available/default-ssl
+\end{verbatim}
+
+Dentro del archivo se configuraron las siguientes líneas principales:
+
+\begin{verbatim}
+<VirtualHost *:443>
+SSLEngine on
+SSLCertificateFile /etc/apache2/ssl/apache-selfsigned.crt
+SSLCertificateKeyFile /etc/apache2/ssl/apache-selfsigned.key
+\end{verbatim}
+
+Para comprobar la configuración aplicada, se utilizó el comando \texttt{grep}.
+
+\begin{verbatim}
+grep -E "VirtualHost|SSLEngine|SSLCertificate" 
+/etc/apache2/sites-available/default-ssl
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/default_ssl_config.png}
+    \caption{Configuración del sitio SSL de Apache con certificado y clave privada.}
+    \label{fig:default_ssl_config}
+\end{figure}
+
+\subsubsection{Activación del módulo SSL y verificación del puerto 443}
+
+Después de configurar el sitio seguro, se activó el módulo SSL de Apache y se habilitó el sitio correspondiente.
+
+\begin{verbatim}
+sudo a2enmod ssl
+sudo a2ensite default-ssl
+sudo /etc/init.d/apache2 restart
+\end{verbatim}
+
+Durante el reinicio del servicio se observaron advertencias relacionadas con la configuración de \texttt{VirtualHost}; sin embargo, Apache finalizó el reinicio correctamente con el estado \texttt{OK}. Posteriormente, se verificó que el puerto 443 se encontraba en escucha.
+
+\begin{verbatim}
+sudo netstat -tulnp | grep 443
+\end{verbatim}
+
+El resultado mostró que Apache estaba escuchando en \texttt{0.0.0.0:443}, lo cual confirmó que el puerto HTTPS se encontraba abierto en el servidor.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/apache_ssl_activado.png}
+    \caption{Verificación del puerto 443 activo en el servidor Apache.}
+    \label{fig:apache_ssl_activado}
+\end{figure}
+
+\subsection{Verificación de la conexión HTTPS desde Kali Linux}
+
+Después de activar el puerto 443, se intentó acceder al servidor desde el navegador de Kali Linux mediante la dirección HTTPS del servidor.
+
+\begin{verbatim}
+https://192.168.200.5
+\end{verbatim}
+
+Sin embargo, el navegador mostró el error \texttt{SSL\_ERROR\_RX\_RECORD\_TOO\_LONG}. Este error indica que el navegador esperaba recibir una respuesta TLS/SSL válida, pero la respuesta recibida no pudo interpretarse correctamente como una conexión segura.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/error_https_kali.png}
+    \caption{Error de conexión segura al intentar acceder al servidor mediante HTTPS desde Kali Linux.}
+    \label{fig:error_https_kali}
+\end{figure}
+
+Esta situación se documentó como una incidencia técnica de la práctica. Aunque el puerto 443 se encontraba abierto y asociado al proceso de Apache, la conexión HTTPS no se completó correctamente. Esto puede relacionarse con una configuración incompleta del sitio SSL, problemas de compatibilidad con la versión antigua de Apache en Metasploitable 2 o una negociación TLS/SSL no válida.
+
+\subsection{Pruebas de seguridad desde Kali Linux}
+
+La tercera parte de la práctica consistió en realizar pruebas de seguridad desde Kali Linux. Estas pruebas permitieron comprobar el estado del puerto 443 y analizar la respuesta TLS/SSL del servidor Apache.
+
+\subsubsection{Escaneo del puerto 443 con nmap}
+
+Primero, se utilizó \texttt{nmap} para verificar si el puerto 443 del servidor estaba abierto.
+
+\begin{verbatim}
+nmap -p 443 192.168.200.5
+\end{verbatim}
+
+El resultado permitió comprobar que el puerto 443 se encontraba abierto, lo que confirmó que Apache estaba escuchando conexiones en el puerto utilizado normalmente por HTTPS.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/kali_nmap_443.png}
+    \caption{Escaneo del puerto 443 del servidor mediante nmap desde Kali Linux.}
+    \label{fig:kali_nmap_443}
+\end{figure}
+
+\subsubsection{Análisis TLS/SSL con sslscan}
+
+Posteriormente, se utilizó la herramienta \texttt{sslscan} desde Kali Linux para revisar la configuración TLS/SSL del servidor Apache.
+
+\begin{verbatim}
+which sslscan
+sslscan 192.168.200.5
+\end{verbatim}
+
+El comando \texttt{which sslscan} permitió verificar que la herramienta se encontraba instalada en Kali Linux. Luego, al ejecutar \texttt{sslscan} contra la dirección IP del servidor, se observó que la herramienta logró conectarse al puerto 443.
+
+Sin embargo, el análisis no pudo recuperar correctamente la información del certificado. El resultado mostró mensajes como \texttt{Unable to parse certificate} y \texttt{Certificate information cannot be retrieved}. Esto indica que, aunque el servidor respondía en el puerto HTTPS, la negociación TLS/SSL o la presentación del certificado no se completó correctamente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/kali_sslscan.png}
+    \caption{Análisis de la configuración TLS/SSL mediante sslscan desde Kali Linux.}
+    \label{fig:kali_sslscan}
+\end{figure}
+
+Este resultado se relaciona con el error observado en el navegador, ya que ambos casos muestran que el puerto 443 estaba activo, pero la conexión segura no funcionó correctamente.
+
+\subsubsection{Captura de tráfico HTTPS}
+
+Finalmente, se realizó una captura de tráfico desde Kali Linux para observar la comunicación generada hacia el servidor. Para ello, se utilizó un filtro asociado al puerto 443.
+
+\begin{verbatim}
+tcp.port == 443
+\end{verbatim}
+
+La captura permitió observar tráfico dirigido al puerto HTTPS del servidor. Sin embargo, debido a que la conexión segura no se completó correctamente, la evidencia se interpretó como una prueba de intento de comunicación TLS/SSL y no como una conexión HTTPS completamente exitosa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/wireshark_https.png}
+    \caption{Captura de tráfico dirigido al puerto 443 del servidor Apache.}
+    \label{fig:wireshark_https}
+\end{figure}
+
+\section{Análisis de resultados}
+
+Durante la práctica se logró configurar parcialmente el servidor Apache en Metasploitable 2 para escuchar conexiones en el puerto 443. La generación del certificado autofirmado mediante OpenSSL y la configuración del archivo \texttt{default-ssl} permitieron asociar un certificado y una clave privada al sitio seguro.
+
+La verificación mediante \texttt{netstat} confirmó que Apache se encontraba escuchando en \texttt{0.0.0.0:443}, por lo que el puerto HTTPS estaba abierto. De igual manera, el escaneo con \texttt{nmap} desde Kali Linux permitió comprobar que el puerto 443 era visible desde otra máquina de la red virtual.
+
+No obstante, el acceso desde el navegador de Kali Linux no fue exitoso. El error \texttt{SSL\_ERROR\_RX\_RECORD\_TOO\_LONG} evidenció que la respuesta del servidor no fue interpretada como una conexión TLS/SSL válida. Por tanto, no se obtuvo la advertencia normal de certificado autofirmado, sino un error de negociación o configuración.
+
+El análisis con \texttt{sslscan} confirmó este comportamiento, ya que la herramienta logró conectarse al servidor en el puerto 443, pero no pudo recuperar correctamente la información del certificado. Los mensajes \texttt{Unable to parse certificate} y \texttt{Certificate information cannot be retrieved} demostraron que la configuración TLS/SSL no quedó completamente funcional.
+
+En general, la práctica permitió evidenciar que abrir el puerto 443 no garantiza por sí solo una conexión HTTPS correcta. Para que TLS/SSL funcione adecuadamente, Apache debe cargar correctamente el módulo SSL, el sitio virtual seguro, el certificado, la clave privada y una configuración compatible con el cliente. La incidencia encontrada se relaciona principalmente con la configuración SSL en una versión antigua de Apache dentro de Metasploitable 2.
+
+
+
+\section{Tareas adicionales}
+
+\subsection{Importancia de utilizar TLS/SSL en servidores web}
+
+El uso de TLS/SSL en servidores web es importante porque permite proteger la comunicación entre el cliente y el servidor. Sin este tipo de protección, la información puede viajar en texto plano y ser observada por terceros dentro de la red. Esto representa un riesgo cuando se transmiten credenciales, formularios, datos personales, sesiones o cualquier información sensible.
+
+TLS/SSL proporciona tres beneficios principales: confidencialidad, integridad y autenticidad. La confidencialidad permite que los datos sean cifrados durante la transmisión; la integridad ayuda a detectar modificaciones no autorizadas; y la autenticidad permite verificar la identidad del servidor mediante un certificado digital.
+
+En el contexto de la práctica, TLS/SSL se utilizó para intentar habilitar HTTPS en un servidor Apache. Aunque la conexión segura no se completó correctamente en el navegador, el laboratorio permitió comprobar que no basta con abrir el puerto 443, sino que también es necesario configurar correctamente el certificado, la clave privada, el módulo SSL y el sitio virtual seguro.
+
+\subsection{Limitaciones de un certificado autofirmado}
+
+Un certificado autofirmado permite cifrar la comunicación entre cliente y servidor, pero presenta limitaciones importantes. La principal limitación es que no es emitido ni validado por una autoridad certificadora confiable. Por esta razón, los navegadores suelen mostrar advertencias de seguridad cuando se intenta acceder a un sitio que utiliza este tipo de certificado.
+
+Otra limitación es que el certificado autofirmado no garantiza plenamente la identidad del servidor frente a usuarios externos. En un entorno de producción, un usuario no tendría una forma confiable de saber si el certificado pertenece realmente al servidor legítimo o si fue generado por un atacante.
+
+Además, este tipo de certificado puede generar problemas de compatibilidad, alertas en navegadores y dificultades para establecer confianza automática en los clientes. Por ello, su uso se recomienda principalmente en laboratorios, pruebas internas, desarrollo o entornos controlados.
+
+\begin{table}[H]
+\centering
+\caption{Limitaciones de un certificado autofirmado}
+\label{tab:limitaciones_certificado_autofirmado}
+\begin{tabular}{|p{0.32\linewidth}|p{0.58\linewidth}|}
+\hline
+\textbf{Limitación} & \textbf{Descripción} \\ \hline
+No es emitido por una CA & El navegador no lo reconoce como certificado confiable. \\ \hline
+Genera advertencias & El usuario debe aceptar manualmente el riesgo para continuar. \\ \hline
+Identidad no garantizada & No demuestra de forma confiable que el servidor pertenece a una entidad legítima. \\ \hline
+Uso limitado & Es recomendable para pruebas o desarrollo, no para producción pública. \\ \hline
+Compatibilidad & Puede causar errores o bloqueos en algunos clientes si la configuración no es correcta. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Medidas adicionales para mejorar la seguridad del servidor}
+
+Para mejorar la seguridad de un servidor Apache con TLS/SSL, no basta con habilitar el puerto 443. Es necesario aplicar configuraciones adicionales que fortalezcan la protección del servicio y reduzcan posibles riesgos.
+
+Una primera medida sería utilizar un certificado emitido por una autoridad certificadora confiable, especialmente si el servidor será usado en producción. Esto evita advertencias del navegador y permite validar mejor la identidad del servidor.
+
+También se recomienda deshabilitar protocolos inseguros u obsoletos, como SSLv2, SSLv3, TLS 1.0 y TLS 1.1. En un servidor moderno, se debería priorizar TLS 1.2 y TLS 1.3, junto con conjuntos de cifrado seguros.
+
+Otra medida importante consiste en mantener actualizado Apache, OpenSSL y el sistema operativo. Las versiones antiguas pueden presentar problemas de compatibilidad o vulnerabilidades conocidas. Además, se recomienda revisar periódicamente la configuración con herramientas como \texttt{nmap}, \texttt{sslscan} o analizadores de seguridad TLS.
+
+También es recomendable restringir puertos innecesarios, revisar permisos de archivos sensibles, proteger la clave privada del servidor y aplicar reglas de firewall para limitar la exposición del servicio.
+
+\begin{table}[H]
+\centering
+\caption{Medidas adicionales para fortalecer un servidor Apache con TLS/SSL}
+\label{tab:medidas_seguridad_tls}
+\begin{tabular}{|p{0.35\linewidth}|p{0.55\linewidth}|}
+\hline
+\textbf{Medida} & \textbf{Propósito} \\ \hline
+Usar certificado emitido por una CA & Evitar advertencias del navegador y validar la identidad del servidor. \\ \hline
+Deshabilitar protocolos inseguros & Reducir riesgos asociados a versiones antiguas de SSL/TLS. \\ \hline
+Priorizar TLS 1.2 o TLS 1.3 & Utilizar versiones actuales y más seguras del protocolo. \\ \hline
+Actualizar Apache y OpenSSL & Corregir vulnerabilidades y mejorar compatibilidad. \\ \hline
+Proteger la clave privada & Evitar que terceros puedan suplantar al servidor. \\ \hline
+Aplicar firewall & Limitar la exposición solo a puertos necesarios. \\ \hline
+Realizar pruebas periódicas & Detectar configuraciones débiles o errores de implementación. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Matriz paso a paso del funcionamiento del protocolo HTTPS}
+
+HTTPS funciona mediante una combinación de HTTP y TLS. Antes de intercambiar datos de la aplicación web, el cliente y el servidor realizan una negociación TLS para acordar parámetros de seguridad, verificar el certificado y establecer claves de sesión. Una vez finalizado este proceso, la comunicación HTTP viaja cifrada.
+
+\begin{table}[H]
+\centering
+\caption{Matriz paso a paso del funcionamiento del protocolo HTTPS}
+\label{tab:matriz_https}
+\begin{tabular}{|p{0.08\linewidth}|p{0.24\linewidth}|p{0.28\linewidth}|p{0.30\linewidth}|}
+\hline
+\textbf{Paso} & \textbf{Etapa} & \textbf{Participantes} & \textbf{Descripción} \\ \hline
+1 & Solicitud HTTPS & Cliente & El navegador solicita acceso al servidor mediante una dirección \texttt{https://}. \\ \hline
+2 & Inicio de negociación TLS & Cliente y servidor & El cliente inicia el proceso TLS para acordar una conexión segura. \\ \hline
+3 & Presentación del certificado & Servidor & El servidor envía su certificado digital al cliente. \\ \hline
+4 & Validación del certificado & Cliente & El navegador revisa si el certificado es válido, confiable y corresponde al servidor. \\ \hline
+5 & Acuerdo criptográfico & Cliente y servidor & Ambas partes negocian algoritmos y claves para cifrar la sesión. \\ \hline
+6 & Generación de clave de sesión & Cliente y servidor & Se establece una clave simétrica temporal para cifrar los datos transmitidos. \\ \hline
+7 & Comunicación cifrada & Cliente y servidor & Las solicitudes y respuestas HTTP viajan protegidas dentro del canal TLS. \\ \hline
+8 & Finalización de sesión & Cliente y servidor & La sesión puede cerrarse cuando termina la comunicación o expira la conexión. \\ \hline
+\end{tabular}
+\end{table}
+
+En la práctica realizada, este flujo no se completó correctamente, ya que el navegador no logró interpretar la respuesta del servidor como una conexión TLS válida. Sin embargo, el análisis permitió comprender que HTTPS requiere una configuración funcional del certificado, clave privada, módulo SSL y servidor web.
+
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender la importancia de TLS/SSL en servidores web, ya que este mecanismo busca proteger la comunicación entre cliente y servidor mediante cifrado, integridad y autenticación.
+
+    \item Se logró generar un certificado autofirmado y una clave privada mediante OpenSSL, los cuales fueron almacenados en el directorio \texttt{/etc/apache2/ssl}. Esto permitió reconocer el proceso básico necesario para habilitar HTTPS en Apache.
+
+    \item Se configuró el sitio SSL de Apache en Metasploitable 2 y se verificó que el puerto 443 quedó activo mediante \texttt{netstat}. Esto evidenció que el servidor sí estaba escuchando conexiones en el puerto utilizado comúnmente por HTTPS.
+
+    \item El escaneo realizado con \texttt{nmap} desde Kali Linux permitió comprobar que el puerto 443 se encontraba abierto. Esto confirmó la conectividad entre la máquina atacante o de auditoría y el servidor configurado.
+
+    \item La prueba desde el navegador de Kali Linux no permitió establecer una conexión HTTPS válida, ya que se presentó el error \texttt{SSL\_ERROR\_RX\_RECORD\_TOO\_LONG}. Este resultado mostró que abrir el puerto 443 no garantiza por sí solo una configuración TLS/SSL funcional.
+
+    \item El análisis con \texttt{sslscan} permitió identificar que el servidor respondía en el puerto 443, pero no entregaba correctamente la información del certificado. Los mensajes \texttt{Unable to parse certificate} y \texttt{Certificate information cannot be retrieved} evidenciaron una incidencia en la negociación TLS/SSL.
+
+    \item En general, la práctica permitió relacionar la teoría de TLS/SSL, certificados digitales, Apache y herramientas de análisis con un entorno real de laboratorio. Además, la incidencia encontrada permitió comprender la importancia de revisar no solo la apertura del puerto, sino también la correcta configuración del módulo SSL, el certificado, la clave privada y el sitio virtual seguro.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Verificar previamente la versión de Apache, OpenSSL y el sistema operativo utilizado, ya que Metasploitable 2 es una máquina antigua y puede presentar problemas de compatibilidad con navegadores o herramientas actuales.
+
+    \item Comprobar que el archivo \texttt{default-ssl} tenga correctamente configurado el puerto 443, la directiva \texttt{SSLEngine on}, el certificado y la clave privada antes de reiniciar Apache.
+
+    \item Revisar los archivos de configuración de Apache, especialmente \texttt{ports.conf} y los sitios disponibles, para evitar conflictos entre \texttt{NameVirtualHost}, \texttt{VirtualHost} y los puertos configurados.
+
+    \item Utilizar los registros de Apache, como \texttt{/var/log/apache2/error.log}, para identificar errores de configuración cuando el navegador no logra establecer una conexión segura.
+
+    \item En un entorno de producción, evitar el uso de certificados autofirmados y utilizar certificados emitidos por una autoridad certificadora confiable, ya que estos permiten validar mejor la identidad del servidor.
+
+    \item Deshabilitar protocolos inseguros u obsoletos y priorizar versiones actuales como TLS 1.2 o TLS 1.3, siempre que la versión del servidor y del sistema operativo lo permitan.
+
+    \item Complementar la verificación del navegador con herramientas como \texttt{nmap}, \texttt{sslscan} y Wireshark, ya que estas permiten identificar si el puerto está abierto, si el certificado se presenta correctamente y si existe tráfico hacia el servicio HTTPS.
+
+    \item Para repetir la práctica con mejores resultados, se recomienda utilizar una máquina Ubuntu Server más reciente como servidor Apache, manteniendo Kali Linux como máquina de auditoría.
+\end{itemize}
+
+
+\printbibliography
+
+
+\end{document}

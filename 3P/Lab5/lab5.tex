@@ -1,0 +1,575 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 5\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Configuración de un Firewall en un Entorno Virtual Controlado con Linux.
+
+ \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\newpage
+
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+La configuración de firewalls es una actividad fundamental dentro de la seguridad de sistemas y redes, ya que permite controlar el tráfico que entra y sale de un equipo según reglas previamente definidas. En entornos Linux, estas reglas ayudan a proteger servicios activos, limitar accesos no autorizados y reducir la exposición frente a ataques o escaneos realizados desde otras máquinas de la red.
+
+En esta práctica se configurará un firewall dentro de un entorno virtual controlado utilizando herramientas nativas de Linux. Para ello, se empleará UFW en Ubuntu Desktop como una herramienta sencilla para la administración de reglas, e iptables en Ubuntu Server como una alternativa más avanzada y granular para el filtrado de tráfico.
+
+Además, se utilizará Kali Linux para realizar pruebas de seguridad contra el servidor configurado. Estas pruebas permitirán comprobar si los puertos permitidos y bloqueados responden de acuerdo con las reglas aplicadas. De esta manera, se podrá validar la efectividad de la configuración del firewall mediante herramientas como Nmap, Nikto y hping3.
+
+El laboratorio permitirá relacionar la teoría sobre filtrado de tráfico, puertos, reglas de firewall y pruebas de penetración con una implementación práctica en Linux. Asimismo, se analizará la importancia de permitir únicamente el tráfico necesario y bloquear servicios que no deben estar expuestos.
+
+
+\section{Objetivos}
+
+\subsection{Objetivo General}
+
+Configurar y evaluar reglas de firewall en un entorno virtual controlado con Linux, utilizando UFW e iptables para permitir o bloquear tráfico de red y verificar su efectividad mediante pruebas desde Kali Linux.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el funcionamiento básico de un firewall en sistemas Linux.
+    
+    \item Configurar reglas básicas de filtrado mediante UFW en Ubuntu Desktop.
+    
+    \item Implementar reglas de firewall mediante iptables en Ubuntu Server.
+    
+    \item Permitir únicamente tráfico legítimo hacia servicios específicos como HTTP, HTTPS y SSH.
+    
+    \item Realizar pruebas de escaneo y validación desde Kali Linux utilizando herramientas como \texttt{nmap}, \texttt{nikto} y \texttt{hping3}.
+    
+    \item Analizar la efectividad de las reglas configuradas a partir de los resultados obtenidos en las pruebas de seguridad.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrollará en un entorno virtual controlado compuesto por Ubuntu Desktop, Ubuntu Server y Kali Linux. Cada máquina cumple una función específica dentro del laboratorio, permitiendo configurar reglas de firewall, exponer servicios controlados y realizar pruebas de seguridad desde una máquina de auditoría.
+
+\begin{table}[H]
+\centering
+\caption{Máquinas y herramientas utilizadas en la práctica}
+\label{tab:maquinas_firewall}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Máquina o herramienta} & \textbf{Función dentro de la práctica} \\ \hline
+Ubuntu Desktop & Máquina cliente donde se configurará UFW y se probarán reglas básicas de firewall. \\ \hline
+Metasploitable 2 & Servidor Linux utilizado para configurar reglas de firewall mediante iptables. \\ \hline
+Kali Linux & Máquina utilizada para realizar pruebas de seguridad, escaneo de puertos y simulación de tráfico. \\ \hline
+UFW & Herramienta utilizada para administrar reglas de firewall de forma sencilla en Ubuntu. \\ \hline
+iptables & Herramienta utilizada para configurar reglas de filtrado de tráfico de forma más granular. \\ \hline
+Nmap & Herramienta utilizada para escanear puertos y verificar el estado de los servicios. \\ \hline
+Nikto & Herramienta utilizada para realizar pruebas básicas de vulnerabilidades sobre servicios web. \\ \hline
+hping3 & Herramienta utilizada para generar tráfico de prueba y validar la respuesta del firewall. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\section{Marco Teórico}
+
+\subsection{Firewall en Linux}
+
+Un firewall, o cortafuegos, es un mecanismo de seguridad encargado de controlar el tráfico de red que entra y sale de un sistema. Su función principal es permitir o bloquear conexiones según reglas previamente definidas, con el objetivo de proteger servicios, aplicaciones y recursos del sistema.
+
+En Linux, los firewalls pueden configurarse mediante diferentes herramientas, desde interfaces sencillas como UFW hasta mecanismos más avanzados como iptables. Estas herramientas permiten definir reglas sobre puertos, protocolos, direcciones IP y tipos de tráfico.
+
+Según \textcite{molina2009firewall}, ``un firewall controla el tráfico entre redes mediante reglas de seguridad''. Esto significa que el firewall funciona como una barrera que decide qué comunicaciones son aceptadas y cuáles deben ser rechazadas.
+
+En esta práctica, el firewall se utilizará para permitir servicios específicos como HTTP, HTTPS y SSH, mientras se bloquean otros accesos no autorizados. Esto permite aplicar el principio de mínimo privilegio, ya que solo se habilita el tráfico necesario para el funcionamiento del servidor.
+
+Tal como se observa en la Figura \ref{fig:firewall_funcionamiento}, el firewall se ubica entre el origen del tráfico y el sistema protegido, filtrando las conexiones de acuerdo con las reglas configuradas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/firewall_funcionamiento.png}
+    \caption{Funcionamiento general de un firewall en una red.}
+    \label{fig:firewall_funcionamiento}
+\end{figure}
+
+\subsection{Filtrado de tráfico y puertos}
+
+El filtrado de tráfico consiste en permitir, bloquear o rechazar paquetes de red según criterios definidos por el administrador. Estos criterios pueden incluir el puerto de destino, el protocolo utilizado, la dirección IP de origen, la dirección IP de destino o el estado de la conexión.
+
+Los puertos permiten identificar servicios específicos dentro de un sistema. Por ejemplo, el puerto 80 se asocia comúnmente con HTTP, el puerto 443 con HTTPS y el puerto 22 con SSH. Al configurar un firewall, estos puertos pueden ser permitidos o bloqueados según las necesidades de seguridad del servidor.
+
+Según \textcite{alvarezEndianFirewall}, ``el filtrado de tráfico permite controlar comunicaciones en GNU/Linux''. Esto se relaciona con la práctica porque las reglas del firewall se usarán para decidir qué servicios estarán disponibles y cuáles serán restringidos.
+
+\begin{table}[H]
+\centering
+\caption{Puertos comunes utilizados en la práctica}
+\label{tab:puertos_firewall}
+\begin{tabular}{|p{0.15\linewidth}|p{0.20\linewidth}|p{0.40\linewidth}|}
+\hline
+\textbf{Puerto} & \textbf{Servicio} & \textbf{Uso común} \\ \hline
+22 & SSH & Administración remota del servidor. \\ \hline
+80 & HTTP & Acceso a sitios web sin cifrado. \\ \hline
+443 & HTTPS & Acceso a sitios web mediante conexión segura. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:filtrado_puertos}, el firewall evalúa el tráfico dirigido a distintos puertos y decide si debe permitirlo o bloquearlo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/filtrado_puertos.png}
+    \caption{Filtrado de tráfico por puertos en un firewall Linux.}
+    \label{fig:filtrado_puertos}
+\end{figure}
+
+\subsection{UFW}
+
+UFW significa \textit{Uncomplicated Firewall}, en español, Firewall no Complicado. Es una herramienta diseñada para simplificar la administración de reglas de firewall en sistemas Ubuntu. UFW funciona como una interfaz más amigable para gestionar reglas que internamente se relacionan con el filtrado de tráfico de Linux.
+
+Su uso es común cuando se requiere configurar reglas básicas sin escribir comandos extensos de iptables. Permite activar o desactivar el firewall, permitir puertos específicos, bloquear servicios y revisar el estado de las reglas configuradas.
+
+Según \textcite{khazaei2025ufw}, ``UFW permite administrar reglas de firewall de forma ligera''. Esto significa que puede utilizarse para proteger sistemas sin requerir una configuración demasiado compleja.
+
+En el laboratorio, UFW se utilizará en Ubuntu Desktop para permitir tráfico HTTP mediante el puerto 80 y bloquear tráfico SSH mediante el puerto 22. Estos comandos permiten comprobar cómo una herramienta sencilla puede aplicar reglas básicas de acceso.
+
+\begin{table}[H]
+\centering
+\caption{Comandos básicos de UFW}
+\label{tab:comandos_ufw}
+\begin{tabular}{|p{0.42\linewidth}|p{0.48\linewidth}|}
+\hline
+\textbf{Comando} & \textbf{Función} \\ \hline
+\texttt{sudo ufw enable} & Activa el firewall. \\ \hline
+\texttt{sudo ufw status} & Muestra el estado y reglas actuales. \\ \hline
+\texttt{sudo ufw allow 80/tcp} & Permite tráfico HTTP. \\ \hline
+\texttt{sudo ufw deny 22/tcp} & Bloquea tráfico SSH. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:ufw_firewall}, UFW permite crear reglas de firewall de forma más directa, facilitando la administración de tráfico permitido y bloqueado.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/ufw_firewall.png}
+    \caption{Gestión básica de reglas de firewall mediante UFW.}
+    \label{fig:ufw_firewall}
+\end{figure}
+
+\subsection{iptables}
+
+iptables es una herramienta de administración de firewall en Linux que permite definir reglas de filtrado con mayor nivel de detalle. A diferencia de UFW, iptables ofrece un control más granular sobre cadenas, tablas, protocolos, puertos y acciones aplicadas a los paquetes.
+
+En iptables, las reglas suelen trabajar con cadenas como \texttt{INPUT}, \texttt{OUTPUT} y \texttt{FORWARD}. La cadena \texttt{INPUT} controla el tráfico que entra al sistema, \texttt{OUTPUT} controla el tráfico que sale y \texttt{FORWARD} se relaciona con tráfico reenviado entre interfaces.
+
+Según \textcite{hoffman2003iptables}, ``iptables permite probar reglas de filtrado en Linux''. Esto significa que sus reglas pueden evaluarse para comprobar si el tráfico se acepta, se rechaza o se bloquea según la configuración aplicada.
+
+En esta práctica, iptables será configurado en Ubuntu Server para permitir tráfico HTTP y bloquear tráfico SSH. Además, en la tarea adicional se configurarán reglas para permitir únicamente HTTP, HTTPS y SSH, bloqueando el resto del tráfico no autorizado.
+
+\begin{table}[H]
+\centering
+\caption{Cadenas principales de iptables}
+\label{tab:cadenas_iptables}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Cadena} & \textbf{Función} \\ \hline
+\texttt{INPUT} & Controla paquetes que ingresan al sistema. \\ \hline
+\texttt{OUTPUT} & Controla paquetes generados por el sistema hacia la red. \\ \hline
+\texttt{FORWARD} & Controla paquetes que atraviesan el sistema hacia otra red. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:iptables_cadenas}, iptables organiza el filtrado mediante cadenas que definen cómo se tratan los paquetes según su dirección dentro del sistema.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/iptables_cadenas.png}
+    \caption{Cadenas principales utilizadas por iptables para filtrar tráfico.}
+    \label{fig:iptables_cadenas}
+\end{figure}
+
+\subsection{Pruebas de seguridad con Kali Linux}
+
+Kali Linux es una distribución orientada a pruebas de seguridad, auditoría y análisis de vulnerabilidades. En esta práctica se utilizará como máquina de pruebas para verificar si las reglas de firewall aplicadas en Ubuntu Server y Ubuntu Desktop funcionan correctamente.
+
+Según \textcite{veloz2017ethical}, ``Kali Linux permite descubrir fallas de seguridad''. Esto se relaciona con el laboratorio porque Kali se usará para ejecutar escaneos y pruebas controladas contra el servidor.
+
+Además, \textcite{antaryami2021kali} señala que ``Kali Linux integra herramientas para seguridad de redes''. Esto permite utilizar una misma distribución para escaneo de puertos, análisis de vulnerabilidades y generación de tráfico de prueba.
+
+En el laboratorio, Kali Linux se empleará para ejecutar herramientas como \texttt{nmap}, \texttt{nikto} y \texttt{hping3}. Estas pruebas permiten validar si los puertos abiertos y bloqueados coinciden con las reglas configuradas en el firewall.
+
+Tal como se observa en la Figura \ref{fig:kali_pruebas_firewall}, Kali Linux actúa como máquina de auditoría para comprobar la respuesta del firewall ante escaneos y tráfico de prueba.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/kali_pruebas_firewall.png}
+    \caption{Pruebas de seguridad desde Kali Linux hacia un servidor protegido por firewall.}
+    \label{fig:kali_pruebas_firewall}
+\end{figure}
+
+\subsection{Nmap, Nikto y hping3}
+
+Nmap es una herramienta utilizada para escanear redes y puertos. En esta práctica, se utilizará para verificar si los puertos 80, 443 y 22 aparecen abiertos, filtrados o bloqueados después de aplicar reglas de firewall.
+
+Nikto es una herramienta orientada al análisis de servidores web. Permite identificar configuraciones inseguras, archivos expuestos o posibles problemas comunes en servicios HTTP. En el contexto del laboratorio, se puede utilizar para comprobar cómo responde el servidor web ante una revisión básica.
+
+hping3 es una herramienta que permite generar paquetes personalizados. Puede utilizarse para enviar tráfico TCP, UDP o ICMP y simular comportamientos asociados a pruebas de carga o ataques DoS dentro de un entorno controlado.
+
+Según \textcite{trianaNethserverFirewall}, ``un cortafuegos en GNU/Linux debe probarse después de configurarse''. Esto significa que no basta con crear reglas; también es necesario verificar su comportamiento mediante pruebas reales o simuladas.
+
+\begin{table}[H]
+\centering
+\caption{Herramientas de prueba utilizadas desde Kali Linux}
+\label{tab:herramientas_kali_firewall}
+\begin{tabular}{|p{0.26\linewidth}|p{0.64\linewidth}|}
+\hline
+\textbf{Herramienta} & \textbf{Función en la práctica} \\ \hline
+\texttt{nmap} & Escanear puertos y verificar si están abiertos, cerrados o filtrados. \\ \hline
+\texttt{nikto} & Analizar configuraciones y posibles vulnerabilidades en servicios web. \\ \hline
+\texttt{hping3} & Generar tráfico de prueba para validar la respuesta del firewall. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:herramientas_nmap_nikto_hping3}, estas herramientas permiten comprobar la efectividad de las reglas configuradas en el firewall desde una máquina externa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/herramientas_nmap_nikto_hping3.png}
+    \caption{Herramientas utilizadas para validar reglas de firewall desde Kali Linux.}
+    \label{fig:herramientas_nmap_nikto_hping3}
+\end{figure}
+
+\subsection{Buenas prácticas en configuración de firewall}
+
+La configuración de un firewall debe realizarse siguiendo buenas prácticas de seguridad. Una de las más importantes es permitir únicamente el tráfico necesario y bloquear todos los demás puertos. Esto reduce la superficie de ataque y evita que servicios innecesarios queden expuestos.
+
+También es recomendable documentar las reglas aplicadas, revisar el estado del firewall después de cada cambio y realizar pruebas desde otra máquina para comprobar que la configuración funciona como se espera. Además, las reglas deben mantenerse persistentes para que no se pierdan después de reiniciar el sistema.
+
+Según \textcite{molina2009firewall}, ``los firewalls ayudan a proteger redes y sistemas informáticos''. Esto significa que su efectividad depende tanto de la herramienta utilizada como de la correcta definición de reglas.
+
+En esta práctica, las buenas prácticas se aplican al permitir únicamente puertos específicos como 80, 443 y 22, bloquear tráfico no autorizado y validar los resultados mediante herramientas de análisis desde Kali Linux.
+
+\section{Desarrollo}
+
+\subsection{Preparación del entorno virtual}
+
+La primera parte de la práctica consistió en preparar el entorno virtual compuesto por Ubuntu Desktop, Ubuntu Server y Kali Linux. Cada máquina cumplió una función específica dentro del laboratorio: Ubuntu Desktop se utilizó para configurar reglas básicas con UFW, Ubuntu Server para aplicar reglas mediante iptables y Kali Linux para ejecutar pruebas de seguridad.
+
+Inicialmente, se verificaron las direcciones IP de las máquinas virtuales para comprobar que existiera comunicación dentro de la red.
+
+\begin{verbatim}
+ip a
+\end{verbatim}
+
+\subsection{Configuración del firewall con UFW en Ubuntu Desktop}
+
+La segunda parte de la práctica consistió en configurar UFW en Ubuntu Desktop. UFW permitió administrar reglas de firewall de forma sencilla mediante comandos básicos.
+
+\subsubsection{Instalación de UFW}
+
+Primero, se actualizó el sistema y se instaló UFW en Ubuntu Desktop.
+
+\begin{verbatim}
+sudo apt-get update
+sudo apt-get install ufw -y
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ufw_instalacion.png}
+    \caption{Instalación de UFW en Ubuntu Desktop.}
+    \label{fig:ufw_instalacion}
+\end{figure}
+
+\subsubsection{Configuración de reglas básicas en UFW}
+
+Después de instalar UFW, se configuraron reglas para permitir tráfico HTTP por el puerto 80 y bloquear tráfico SSH por el puerto 22. Luego, se activó el firewall y se verificó su estado.
+
+\begin{verbatim}
+sudo ufw allow 80/tcp
+sudo ufw deny 22/tcp
+sudo ufw enable
+sudo ufw status
+\end{verbatim}
+
+El resultado permitió observar que UFW estaba activo y que las reglas configuradas se encontraban aplicadas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ufw_reglas_estado.png}
+    \caption{Reglas configuradas y estado de UFW en Ubuntu Desktop.}
+    \label{fig:ufw_reglas_estado}
+\end{figure}
+
+\subsection{Configuración del firewall con iptables en Ubuntu Server}
+
+La tercera parte de la práctica consistió en configurar reglas de firewall mediante iptables en Ubuntu Server. A diferencia de UFW, iptables permite un control más detallado del tráfico de entrada, salida y reenvío.
+
+\subsubsection{Instalación de iptables}
+
+Primero, se verificó la disponibilidad de iptables y se instaló en caso de ser necesario.
+
+\begin{verbatim}
+sudo apt-get update
+sudo apt-get install iptables -y
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/iptables_instalacion.png}
+    \caption{Instalación de iptables en Ubuntu Server.}
+    \label{fig:iptables_instalacion}
+\end{figure}
+
+\subsubsection{Configuración de reglas básicas de filtrado}
+
+Posteriormente, se configuraron reglas básicas para permitir tráfico HTTP y bloquear tráfico SSH. Estas reglas se aplicaron sobre la cadena \texttt{INPUT}, ya que controlan paquetes entrantes hacia el servidor.
+
+\begin{verbatim}
+sudo iptables -A INPUT -p tcp --dport 80 
+-j ACCEPT
+sudo iptables -A INPUT -p tcp --dport 22 
+-j REJECT
+sudo iptables -L -n -v
+\end{verbatim}
+
+El comando \texttt{iptables -L -n -v} permitió visualizar las reglas activas y comprobar que el puerto 80 estaba permitido, mientras que el puerto 22 estaba rechazado.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/iptables_reglas_basicas.png}
+    \caption{Reglas básicas configuradas con iptables en Ubuntu Server.}
+    \label{fig:iptables_reglas_basicas}
+\end{figure}
+
+\subsubsection{Persistencia de reglas}
+
+Después de configurar las reglas, se guardaron para que puedan mantenerse después de un reinicio del sistema.
+
+\begin{verbatim}
+sudo mkdir -p /etc/iptables
+sudo iptables-save | sudo tee /etc/iptables/rules.v4
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/iptables_reglas_persistentes.png}
+    \caption{Guardado de reglas iptables para mantener la configuración del firewall.}
+    \label{fig:iptables_reglas_persistentes}
+\end{figure}
+
+\subsection{Simulación de pruebas desde Kali Linux}
+
+La cuarta parte de la práctica consistió en realizar pruebas desde Kali Linux para comprobar si las reglas configuradas en el firewall funcionaban correctamente.
+
+\subsubsection{Escaneo de puertos con Nmap}
+
+Primero, se utilizó Nmap para escanear los puertos 80 y 22 del Ubuntu Server.
+
+\begin{verbatim}
+nmap -p 80,22 IP_UBUNTU_SERVER
+\end{verbatim}
+
+Este escaneo permitió comprobar si el puerto HTTP permanecía accesible y si el puerto SSH era bloqueado o filtrado por las reglas de firewall.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/nmap_puertos_firewall.png}
+    \caption{Escaneo de puertos 80 y 22 desde Kali Linux mediante Nmap.}
+    \label{fig:nmap_puertos_firewall}
+\end{figure}
+
+\subsubsection{Análisis del servidor web con Nikto}
+
+Luego, se utilizó Nikto para realizar una revisión básica del servicio web expuesto en el servidor.
+
+\begin{verbatim}
+nikto -h http://IP_UBUNTU_SERVER
+\end{verbatim}
+
+Esta herramienta permitió observar la respuesta del servidor web y validar si el puerto HTTP se encontraba accesible después de aplicar las reglas de firewall.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/nikto_servidor.png}
+    \caption{Análisis del servidor web mediante Nikto desde Kali Linux.}
+    \label{fig:nikto_servidor}
+\end{figure}
+
+\subsubsection{Generación de tráfico con hping3}
+
+Finalmente, se utilizó hping3 para generar tráfico TCP hacia el puerto 80 del servidor. Esta prueba permitió validar la respuesta del firewall ante tráfico dirigido a un puerto permitido.
+
+\begin{verbatim}
+sudo hping3 -S -p 80 IP_UBUNTU_SERVER -c 10
+\end{verbatim}
+
+El parámetro \texttt{-S} envía paquetes SYN, \texttt{-p 80} define el puerto de destino y \texttt{-c 10} limita la cantidad de paquetes enviados.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/hping3_dos.png}
+    \caption{Generación de tráfico hacia el puerto 80 mediante hping3.}
+    \label{fig:hping3_dos}
+\end{figure}
+
+\subsection{Configuración adicional de reglas en iptables}
+
+Como parte de la tarea adicional, se configuró Ubuntu Server para permitir únicamente tráfico HTTP, HTTPS y SSH, bloqueando el resto de conexiones entrantes.
+
+Primero, se limpiaron las reglas anteriores y se definieron políticas por defecto.
+
+\begin{verbatim}
+sudo iptables -F
+sudo iptables -P INPUT DROP
+sudo iptables -P FORWARD DROP
+sudo iptables -P OUTPUT ACCEPT
+\end{verbatim}
+
+Luego, se permitió el tráfico de conexiones ya establecidas, la interfaz local y los puertos 80, 443 y 22.
+
+\begin{verbatim}
+sudo iptables -A INPUT -m state 
+--state ESTABLISHED,RELATED -j ACCEPT
+sudo iptables -A INPUT -i lo -j 
+ACCEPT
+sudo iptables -A INPUT -p tcp --dport 80 
+-j ACCEPT
+sudo iptables -A INPUT -p tcp --dport 443 
+-j ACCEPT
+sudo iptables -A INPUT -p tcp --dport 22 
+-j ACCEPT
+sudo iptables -L -n -v
+\end{verbatim}
+
+Finalmente, se guardaron las reglas para mantenerlas después del reinicio.
+
+\begin{verbatim}
+sudo iptables-save | sudo tee 
+/etc/iptables/rules.v4
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/iptables_reglas_tarea.png}
+    \caption{Reglas adicionales de iptables para permitir únicamente HTTP, HTTPS y SSH.}
+    \label{fig:iptables_reglas_tarea}
+\end{figure}
+
+\section{Análisis de resultados}
+
+Durante la práctica se configuraron reglas de firewall utilizando UFW e iptables dentro de un entorno virtual controlado. UFW permitió aplicar reglas básicas de manera sencilla en Ubuntu Desktop, mientras que iptables permitió establecer reglas más específicas en Ubuntu Server.
+
+La configuración de UFW permitió observar cómo se pueden permitir o denegar puertos mediante comandos simples. En este caso, se permitió el tráfico HTTP y se bloqueó el tráfico SSH, cumpliendo con el objetivo de restringir servicios no deseados.
+
+En Ubuntu Server, iptables permitió controlar el tráfico entrante mediante reglas aplicadas a la cadena \texttt{INPUT}. La regla para el puerto 80 permitió el acceso al servicio HTTP, mientras que la regla para el puerto 22 rechazó conexiones SSH según la configuración inicial.
+
+Las pruebas desde Kali Linux permitieron validar el comportamiento de las reglas. Mediante Nmap se pudo observar el estado de los puertos configurados, mientras que Nikto permitió comprobar la disponibilidad del servicio web. Por su parte, hping3 permitió generar tráfico de prueba hacia el servidor para observar la respuesta del firewall.
+
+La tarea adicional permitió reforzar la configuración de iptables al permitir únicamente los puertos 80, 443 y 22, bloqueando el resto de tráfico entrante. Esta configuración se relaciona con una política de mínimo privilegio, ya que solo se habilitan los servicios necesarios para el funcionamiento del servidor.
+
+En general, la práctica demostró que un firewall correctamente configurado permite reducir la exposición de servicios y controlar el tráfico de red. Sin embargo, también se evidenció que las reglas deben probarse después de aplicarlas para confirmar que el comportamiento real coincide con la política de seguridad esperada.
+
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender la importancia de los firewalls en sistemas Linux, ya que estos permiten controlar el tráfico de red mediante reglas que aceptan, rechazan o bloquean conexiones hacia servicios específicos.
+
+    \item Se configuraron reglas básicas mediante UFW en Ubuntu Desktop, lo cual permitió observar una forma sencilla de administrar el firewall. Esta herramienta facilitó la activación del firewall, la autorización del tráfico HTTP y el bloqueo del tráfico SSH.
+
+    \item Debido a que no se disponía de Ubuntu Server, se utilizó Metasploitable 2 como servidor Linux para aplicar reglas mediante \texttt{iptables}. Esta adaptación permitió cumplir el objetivo principal de la práctica, ya que se pudo trabajar con reglas de filtrado en un entorno Linux controlado.
+
+    \item La configuración de \texttt{iptables} permitió aplicar reglas sobre la cadena \texttt{INPUT}, aceptando tráfico HTTP y rechazando tráfico SSH. Esto evidenció que \texttt{iptables} ofrece un control más detallado sobre el tráfico entrante hacia el servidor.
+
+    \item Las pruebas realizadas desde Kali Linux permitieron validar el comportamiento del firewall. Mediante \texttt{nmap} se pudo revisar el estado de los puertos configurados, mientras que herramientas como \texttt{nikto} y \texttt{hping3} permitieron analizar la respuesta del servidor frente a pruebas de seguridad.
+
+    \item La tarea adicional permitió reforzar el principio de mínimo privilegio, ya que se configuraron reglas para permitir únicamente los puertos necesarios, como HTTP, HTTPS y SSH, bloqueando el resto de conexiones entrantes.
+
+    \item En general, la práctica demostró que una configuración adecuada de firewall ayuda a reducir la exposición de servicios y a proteger los sistemas frente a accesos no autorizados. Sin embargo, también se evidenció que las reglas deben probarse después de aplicarlas para comprobar que el comportamiento real coincide con la política de seguridad definida.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Verificar previamente las direcciones IP de cada máquina virtual antes de aplicar reglas o ejecutar pruebas desde Kali Linux, ya que una IP incorrecta puede generar resultados erróneos en los escaneos.
+
+    \item Documentar cualquier adaptación realizada en el entorno de laboratorio. En este caso, se recomienda aclarar que Metasploitable 2 fue utilizado como reemplazo de Ubuntu Server para configurar reglas mediante \texttt{iptables}.
+
+    \item Revisar el estado del firewall después de cada cambio utilizando comandos como \texttt{sudo ufw status} o \texttt{sudo iptables -L -n -v}, para confirmar que las reglas fueron aplicadas correctamente.
+
+    \item Aplicar primero reglas de permiso para servicios necesarios antes de establecer políticas restrictivas como \texttt{DROP}, especialmente si se administra el servidor mediante SSH. Esto evita perder acceso remoto al sistema.
+
+    \item Guardar las reglas de \texttt{iptables} después de configurarlas, ya que de lo contrario pueden perderse al reiniciar el sistema.
+
+    \item Validar la configuración desde una máquina externa, como Kali Linux, porque esto permite comprobar cómo se comporta realmente el firewall desde el punto de vista de un cliente o atacante.
+
+    \item Utilizar herramientas como \texttt{nmap}, \texttt{nikto} y \texttt{hping3} únicamente en entornos controlados y autorizados, ya que pueden generar tráfico de prueba que afecte a sistemas reales si se usan de manera incorrecta.
+
+    \item Mantener una política de mínimo privilegio, permitiendo únicamente los puertos y servicios necesarios para el funcionamiento del sistema y bloqueando todo tráfico que no sea requerido.
+\end{itemize}
+
+\printbibliography[title={Referencias Bibliográficas}]
+
+\end{document}

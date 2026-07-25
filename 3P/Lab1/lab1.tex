@@ -1,0 +1,671 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 1\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Perfiles de Usuario y Control de Acceso en Linux. \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\newpage
+
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+La seguridad en sistemas operativos es un elemento fundamental para garantizar
+la protección de la información y limitar el acceso no autorizado a los recursos
+del sistema.
+
+Linux implementa diferentes mecanismos de seguridad orientados a la gestión de
+usuarios, asignación de permisos y aplicación de políticas de control de acceso.
+
+En esta práctica se analizará la administración de perfiles de usuario, permisos
+sobre archivos y directorios, listas de control de acceso (ACL) y el mecanismo
+Security-Enhanced Linux (SELinux), mediante un entorno virtualizado compuesto
+por diferentes máquinas Linux.
+
+\section{Objetivos}
+
+\subsection{Objetivo General}
+
+Analizar los mecanismos de control de acceso en sistemas Linux mediante la
+gestión de usuarios, permisos, ACL y SELinux dentro de un entorno virtualizado.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+
+\item Crear y administrar usuarios en diferentes sistemas Linux.
+
+\item Configurar permisos de lectura, escritura y ejecución sobre archivos y
+directorios.
+
+\item Implementar listas de control de acceso (ACL) para asignar permisos
+específicos.
+
+\item Aplicar políticas de seguridad mediante SELinux.
+
+\item Comparar los modelos DAC, MAC y RBAC utilizados en sistemas Linux.
+
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica fue desarrollada mediante un entorno virtualizado compuesto por
+tres máquinas Linux utilizadas para la creación de usuarios, configuración de
+permisos y auditoría de accesos.
+
+
+\begin{itemize}
+
+\item \textbf{Metasploitable 2:}
+utilizada como máquina principal para creación de usuarios y configuración de
+permisos.
+
+\item \textbf{Ubuntu Desktop:}
+utilizada para validar accesos y administrar usuarios mediante interfaz gráfica.
+
+\item \textbf{Kali Linux:}
+utilizada para realizar pruebas de acceso y auditoría de seguridad.
+
+\end{itemize}
+
+
+\section{Marco Teórico}
+
+\subsection{Perfiles de usuario en Linux}
+
+En Linux, un perfil de usuario representa una cuenta que permite a una persona, servicio o proceso interactuar con el sistema operativo. Cada usuario posee identificadores propios, como UID y GID, además de un directorio personal, una shell asignada y una pertenencia a uno o varios grupos.
+
+UID significa \textit{User Identifier}, en español, identificador de usuario. Este valor permite que el sistema reconozca internamente a cada cuenta. GID significa \textit{Group Identifier}, en español, identificador de grupo. Este valor permite asociar usuarios con grupos para facilitar la administración de permisos.
+
+Según \textcite{pons2016linux}, Linux organiza el trabajo del usuario mediante cuentas, permisos y comandos del sistema. Esto significa que la administración de usuarios no solo permite iniciar sesión, sino también definir qué acciones puede realizar cada cuenta dentro del sistema.
+
+La información de usuarios y grupos se almacena en archivos del sistema. Entre los más importantes se encuentran \texttt{/etc/passwd}, \texttt{/etc/shadow} y \texttt{/etc/group}. El archivo \texttt{/etc/passwd} contiene información general del usuario; \texttt{/etc/shadow} almacena contraseñas cifradas y políticas de expiración; y \texttt{/etc/group} define los grupos existentes en el sistema.
+
+Tal como se observa en la Figura \ref{fig:usuarios_linux}, la gestión de usuarios en Linux se relaciona con identificadores, grupos, archivos de configuración y permisos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/usuarios_linux.png}
+    \caption{Elementos principales de la gestión de usuarios en Linux.}
+    \label{fig:usuarios_linux}
+\end{figure}
+
+\subsection{Control de acceso}
+
+El control de acceso se refiere al conjunto de mecanismos que determinan qué usuario, proceso o servicio puede acceder a un recurso y qué acciones puede realizar sobre él. En sistemas Linux, este control es esencial para proteger archivos, directorios, comandos administrativos y servicios del sistema.
+
+Según \textcite{sanchez2007control}, ``las políticas son reglas que gobiernan el comportamiento de un sistema''. Esto significa que el control de acceso no depende únicamente de usuarios y contraseñas, sino también de reglas que definen operaciones permitidas o restringidas.
+
+En la práctica, el control de acceso permite aplicar el principio de mínimo privilegio, donde cada usuario o proceso recibe solo los permisos necesarios para cumplir su función. Este principio reduce el impacto de errores, accesos indebidos o posibles ataques.
+
+\subsection{Principio de mínimo privilegio}
+
+El principio de mínimo privilegio indica que una cuenta, proceso o servicio debe contar únicamente con los permisos estrictamente necesarios para realizar sus tareas. En Linux, este principio se aplica mediante usuarios no privilegiados, grupos, permisos sobre archivos, uso controlado de \texttt{sudo} y políticas de seguridad.
+
+Según \textcite{castillaSeguridadLinux}, la seguridad en GNU/Linux requiere configurar adecuadamente usuarios, servicios y permisos del sistema. Esto permite reducir riesgos y limitar el alcance de una cuenta comprometida.
+
+Este principio es importante porque evita que todos los usuarios trabajen como administradores. Por ejemplo, una cuenta destinada solo a leer archivos no debería tener permisos para modificar configuraciones del sistema.
+
+\subsection{Modelo DAC: Discretionary Access Control / Control de Acceso Discrecional}
+
+DAC significa \textit{Discretionary Access Control}, en español, Control de Acceso Discrecional. Es un modelo en el que el propietario de un recurso puede decidir qué permisos asignar a otros usuarios o grupos.
+
+En Linux, este modelo se observa en los permisos clásicos de archivos y directorios. Cada recurso posee permisos para tres categorías: propietario, grupo y otros. Estos permisos se representan mediante las letras \texttt{r}, \texttt{w} y \texttt{x}.
+
+\begin{table}[H]
+\centering
+\caption{Permisos básicos en Linux}
+\label{tab:permisos_basicos_linux}
+\begin{tabular}{|p{0.18\linewidth}|p{0.32\linewidth}|p{0.40\linewidth}|}
+\hline
+\textbf{Permiso} & \textbf{Significado} & \textbf{Función} \\ \hline
+\texttt{r} & Read / Lectura & Permite leer el contenido de un archivo o listar un directorio. \\ \hline
+\texttt{w} & Write / Escritura & Permite modificar un archivo o crear/eliminar contenido en un directorio. \\ \hline
+\texttt{x} & Execute / Ejecución & Permite ejecutar un archivo o ingresar a un directorio. \\ \hline
+\end{tabular}
+\end{table}
+
+Los comandos más utilizados para gestionar este modelo son \texttt{chmod}, \texttt{chown} y \texttt{chgrp}. El comando \texttt{chmod} cambia permisos, \texttt{chown} cambia propietario y \texttt{chgrp} modifica el grupo asociado a un archivo o directorio.
+
+Tal como se observa en la Figura \ref{fig:permisos_linux}, el modelo DAC se basa en propietario, grupo, otros y permisos de lectura, escritura y ejecución.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/permisos_linux.png}
+    \caption{Estructura de permisos básicos en el modelo DAC de Linux.}
+    \label{fig:permisos_linux}
+\end{figure}
+
+\subsection{ACL: Access Control List / Lista de Control de Acceso}
+
+ACL significa \textit{Access Control List}, en español, Lista de Control de Acceso. Es un mecanismo que permite asignar permisos más específicos que los permisos tradicionales de Linux.
+
+Mientras el modelo DAC clásico solo diferencia entre propietario, grupo y otros, las ACL permiten otorgar permisos concretos a usuarios o grupos adicionales. Esto resulta útil cuando un archivo o directorio debe ser compartido con varios usuarios que requieren permisos diferentes.
+
+Según \textcite{castanoSeguridadLinux}, la seguridad en GNU/Linux puede fortalecerse mediante configuraciones específicas de acceso y servicios. En este contexto, las ACL permiten una administración más detallada de permisos.
+
+Los comandos principales para administrar ACL son \texttt{setfacl} y \texttt{getfacl}. El comando \texttt{setfacl} permite asignar o modificar permisos, mientras que \texttt{getfacl} permite visualizar las reglas configuradas.
+
+\begin{table}[H]
+\centering
+\caption{Comandos principales para ACL en Linux}
+\label{tab:comandos_acl}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Comando} & \textbf{Función} \\ \hline
+\texttt{setfacl} & Configura o modifica permisos ACL sobre archivos y directorios. \\ \hline
+\texttt{getfacl} & Muestra las ACL configuradas sobre un archivo o directorio. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:acl_linux}, las ACL permiten asignar permisos personalizados a usuarios específicos sin depender únicamente de propietario, grupo y otros.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{img/acl_linux.png}
+    \caption{Funcionamiento general de las listas de control de acceso en Linux.}
+    \label{fig:acl_linux}
+\end{figure}
+
+\subsection{Modelo MAC: Mandatory Access Control / Control de Acceso Obligatorio}
+
+MAC significa \textit{Mandatory Access Control}, en español, Control de Acceso Obligatorio. A diferencia de DAC, en este modelo los permisos no dependen únicamente del propietario del archivo, sino de políticas de seguridad definidas por el sistema.
+
+En MAC, incluso un usuario con privilegios elevados puede estar limitado por reglas de seguridad. Esto permite aplicar controles más estrictos sobre procesos, archivos, servicios y recursos críticos.
+
+Según \textcite{mayer2006selinux}, SELinux aplica controles de seguridad mediante políticas y contextos. Esto significa que el acceso no se decide solo por permisos tradicionales, sino también por etiquetas y reglas centralizadas.
+
+MAC es recomendable en entornos donde se requiere mayor control, como servidores, sistemas institucionales, servicios expuestos a red o ambientes donde una cuenta comprometida no debe tener acceso total al sistema.
+
+\subsection{SELinux: Security-Enhanced Linux / Linux con Seguridad Mejorada}
+
+SELinux significa \textit{Security-Enhanced Linux}, en español, Linux con Seguridad Mejorada. Es una implementación del modelo MAC que permite aplicar políticas de seguridad sobre usuarios, procesos, archivos y servicios.
+
+SELinux trabaja con contextos de seguridad. Cada archivo, proceso o recurso posee una etiqueta que indica cómo puede interactuar con otros elementos del sistema. Por esta razón, un acceso puede ser denegado aunque los permisos tradicionales parezcan correctos.
+
+Según \textcite{mayer2006selinux}, SELinux permite aplicar una capa adicional de seguridad sobre el sistema Linux. Esto resulta importante porque limita acciones no autorizadas incluso cuando un proceso tiene permisos elevados.
+
+SELinux puede operar en diferentes modos. En modo \textit{Enforcing}, las políticas se aplican y los accesos no permitidos son bloqueados. En modo \textit{Permissive}, las violaciones se registran, pero no se bloquean. En modo \textit{Disabled}, SELinux permanece desactivado.
+
+\begin{table}[H]
+\centering
+\caption{Modos de funcionamiento de SELinux}
+\label{tab:modos_selinux}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Modo} & \textbf{Descripción} \\ \hline
+Enforcing & Aplica políticas y bloquea accesos no autorizados. \\ \hline
+Permissive & Registra eventos, pero no bloquea accesos. \\ \hline
+Disabled & Desactiva el control de SELinux. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:selinux}, SELinux agrega una capa de control basada en políticas y contextos de seguridad.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{img/selinux.png}
+    \caption{Funcionamiento general de SELinux como modelo de control obligatorio.}
+    \label{fig:selinux}
+\end{figure}
+
+\subsection{Modelo RBAC: Role-Based Access Control / Control de Acceso Basado en Roles}
+
+RBAC significa \textit{Role-Based Access Control}, en español, Control de Acceso Basado en Roles. Este modelo asigna permisos a roles y luego vincula usuarios con esos roles. De esta manera, el acceso depende de la función que cumple una persona o proceso dentro del sistema.
+
+Según \textcite{sandhu1998dacroles}, RBAC permite relacionar permisos con roles en lugar de asignarlos de forma individual a cada usuario. Esto facilita la administración cuando existen muchos usuarios con funciones similares.
+
+En Linux, RBAC puede aplicarse de forma práctica mediante grupos, reglas de \texttt{sudo} o herramientas como \texttt{policykit}. Por ejemplo, un grupo llamado \texttt{auditores} podría tener permiso para revisar logs del sistema, pero no para modificar archivos de configuración.
+
+El modelo RBAC resulta útil en entornos organizacionales porque permite ordenar los permisos según responsabilidades. Así, un administrador, auditor, usuario común o desarrollador puede tener permisos distintos sin configurar cada acción de manera individual.
+
+\subsection{Comparación entre DAC, MAC y RBAC}
+
+Los modelos DAC, MAC y RBAC permiten controlar el acceso a recursos, pero se diferencian en la forma en que asignan permisos y toman decisiones de seguridad.
+
+\begin{table}[H]
+\centering
+\caption{Comparación entre modelos de control de acceso}
+\label{tab:comparacion_dac_mac_rbac}
+\begin{tabular}{|p{0.14\linewidth}|p{0.30\linewidth}|p{0.28\linewidth}|p{0.15\linewidth}|}
+\hline
+\textbf{Modelo} & \textbf{Significado} & \textbf{Funcionamiento} & \textbf{Ejemplo en Linux} \\ \hline
+DAC & Discretionary Access Control / Control de Acceso Discrecional & El propietario define permisos sobre sus recursos. & \texttt{chmod}, \texttt{chown} \\ \hline
+MAC & Mandatory Access Control / Control de Acceso Obligatorio & El sistema aplica políticas centralizadas de seguridad. & SELinux \\ \hline
+RBAC & Role-Based Access Control / Control de Acceso Basado en Roles & Los permisos se asignan según roles o funciones. & \texttt{sudo}, grupos, \texttt{policykit} \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:modelos_acceso}, cada modelo organiza el acceso de forma diferente. DAC se basa en propietarios, MAC en políticas obligatorias y RBAC en roles definidos dentro de una organización.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{img/modelos_acceso.png}
+    \caption{Comparación visual entre los modelos DAC, MAC y RBAC.}
+    \label{fig:modelos_acceso}
+\end{figure}
+
+En esta práctica, DAC se aplicará mediante permisos tradicionales sobre el directorio \texttt{/data}; ACL permitirá asignar permisos específicos; SELinux representará el modelo MAC; y RBAC se analizará mediante el uso de grupos, \texttt{sudo} o \texttt{policykit}.
+
+
+\section{Desarrollo}
+
+\subsection{Creación de perfiles de usuario}
+
+La primera parte de la práctica consistió en crear perfiles de usuario en las máquinas virtuales utilizadas. Para ello, se trabajó con Metasploitable 2, Ubuntu Desktop y Kali Linux. Esta actividad permitió observar que Linux permite administrar usuarios mediante terminal y también mediante interfaz gráfica, dependiendo de la distribución utilizada.
+
+\subsubsection{Creación de usuario en Metasploitable 2}
+
+En Metasploitable 2 se creó el usuario \texttt{user1} mediante terminal. Posteriormente, se intentó asignar privilegios administrativos al usuario agregándolo al grupo correspondiente y se verificó su pertenencia a grupos.
+
+\begin{verbatim}
+sudo adduser user1
+sudo usermod -aG sudo user1
+groups user1
+\end{verbatim}
+
+El comando \texttt{groups user1} permitió comprobar los grupos asociados al usuario creado.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/user1_metasploitable.png}
+    \caption{Creación del usuario user1 y verificación de grupos en Metasploitable 2.}
+    \label{fig:user1_metasploitable}
+\end{figure}
+
+\subsubsection{Creación de usuario en Ubuntu Desktop}
+
+En Ubuntu Desktop se creó el usuario \texttt{user2} mediante la interfaz gráfica del sistema. Para ello, se ingresó a la sección de configuración de usuarios, se desbloquearon los permisos de administración y se añadió una nueva cuenta.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/user2_ubuntu.png}
+    \caption{Creación del usuario user2 mediante la interfaz gráfica de Ubuntu Desktop.}
+    \label{fig:user2_ubuntu}
+\end{figure}
+
+\subsubsection{Creación de usuario en Kali Linux}
+
+En Kali Linux se creó el usuario \texttt{user3} desde la terminal. Luego, se verificó su creación mediante el comando \texttt{groups}.
+
+\begin{verbatim}
+sudo adduser user3
+groups user3
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/user3_kali.png}
+    \caption{Creación del usuario user3 y verificación de grupos en Kali Linux.}
+    \label{fig:user3_kali}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Usuarios creados durante la práctica}
+\label{tab:usuarios_creados}
+\begin{tabular}{|p{0.32\linewidth}|p{0.22\linewidth}|p{0.36\linewidth}|}
+\hline
+\textbf{Máquina} & \textbf{Usuario} & \textbf{Método de creación} \\ \hline
+Metasploitable 2 & \texttt{user1} & Terminal \\ \hline
+Ubuntu Desktop & \texttt{user2} & Interfaz gráfica \\ \hline
+Kali Linux & \texttt{user3} & Terminal \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Asignación de permisos y grupos}
+
+La segunda parte de la práctica consistió en crear un directorio protegido llamado \texttt{/data} en Metasploitable 2. Posteriormente, se configuraron permisos para permitir el acceso únicamente al propietario y al grupo asignado.
+
+\subsubsection{Creación y configuración del directorio /data}
+
+Se ejecutaron los siguientes comandos para crear el directorio, asignar permisos y modificar el propietario:
+
+\begin{verbatim}
+sudo mkdir /data
+sudo chmod 770 /data
+sudo chown user1:sudo /data
+ls -ld /data
+\end{verbatim}
+
+El permiso \texttt{770} indica que el propietario y el grupo tienen permisos de lectura, escritura y ejecución, mientras que otros usuarios no tienen permisos sobre el directorio.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/permisos_data.png}
+    \caption{Configuración de permisos y propietario del directorio /data.}
+    \label{fig:permisos_data}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Interpretación del permiso 770 aplicado al directorio /data}
+\label{tab:permiso_770}
+\begin{tabular}{|p{0.25\linewidth}|p{0.25\linewidth}|p{0.40\linewidth}|}
+\hline
+\textbf{Categoría} & \textbf{Permiso} & \textbf{Interpretación} \\ \hline
+Propietario & 7 & Lectura, escritura y ejecución. \\ \hline
+Grupo & 7 & Lectura, escritura y ejecución. \\ \hline
+Otros & 0 & Sin permisos. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Prueba de acceso con usuario no autorizado}
+
+Después de configurar los permisos, se intentó acceder al directorio \texttt{/data} con un usuario que no tenía permisos asignados. Esta prueba permitió comprobar que los permisos tradicionales de Linux restringen el acceso cuando el usuario no pertenece al propietario ni al grupo autorizado.
+
+\begin{verbatim}
+su - user3
+ls -ld /data
+cd /data
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/acceso_user3_denegado.png}
+    \caption{Intento de acceso al directorio /data con un usuario sin permisos autorizados.}
+    \label{fig:acceso_user3_denegado}
+\end{figure}
+
+Esta prueba evidenció el funcionamiento del modelo DAC, en el cual el acceso depende de los permisos definidos para el propietario, el grupo y otros usuarios.
+
+\subsection{Verificación de SELinux}
+
+La tercera parte de la práctica solicitaba habilitar y verificar SELinux en el sistema. SELinux representa un mecanismo de control de acceso obligatorio, ya que aplica políticas de seguridad definidas por el sistema y no únicamente permisos tradicionales.
+
+Para cumplir esta parte, se intentó instalar el paquete \texttt{selinux-utils} en Metasploitable 2. Primero se ejecutó el comando sin privilegios administrativos, lo que generó un error de permisos sobre el bloqueo de \texttt{dpkg}. Luego, se repitió el proceso con \texttt{sudo}; sin embargo, la instalación no pudo completarse debido a errores de descarga desde los repositorios antiguos del sistema.
+
+\begin{verbatim}
+apt-get install selinux-utils
+sudo apt-get install selinux-utils
+\end{verbatim}
+
+El resultado mostró errores como \texttt{Permission denied} y \texttt{404 Not Found}. Por esta razón, no fue posible instalar las herramientas necesarias para ejecutar comandos como \texttt{sestatus}, \texttt{setenforce} o \texttt{chcon}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/selinux_no_disponible.png}
+    \caption{Intento fallido de instalación de selinux-utils en Metasploitable 2.}
+    \label{fig:selinux_no_disponible}
+\end{figure}
+
+Debido a esta limitación técnica, no fue posible activar SELinux ni aplicar contextos de seguridad sobre el directorio \texttt{/data}. Esta situación fue documentada como una limitación del entorno virtual, ya que Metasploitable 2 está basado en una versión antigua de Ubuntu y puede presentar repositorios no disponibles.
+
+\subsection{Verificación de auditoría con auditd}
+
+La guía de laboratorio también solicitaba realizar una auditoría de acceso sobre el directorio \texttt{/data} mediante herramientas como \texttt{auditd}. Para ello, se intentó verificar e instalar las herramientas necesarias.
+
+\begin{verbatim}
+which auditctl
+which ausearch
+sudo apt-get install auditd
+\end{verbatim}
+
+Sin embargo, al igual que con SELinux, la instalación de \texttt{auditd} no pudo completarse debido a errores \texttt{404 Not Found} en los repositorios de Metasploitable 2. Esto impidió utilizar comandos como \texttt{auditctl} y \texttt{ausearch} para registrar accesos sobre el directorio protegido.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/auditd_no_disponible.png}
+    \caption{Intento fallido de instalación de auditd en Metasploitable 2.}
+    \label{fig:auditd_no_disponible}
+\end{figure}
+
+A pesar de no poder ejecutar la auditoría en la práctica, se identificó que este tipo de herramienta permite registrar eventos de acceso, escritura, ejecución y cambios de atributos sobre archivos o directorios. Por tanto, su uso sería útil para complementar mecanismos de control de acceso en entornos Linux.
+
+\subsection{Control de acceso con ACL}
+
+La cuarta parte de la práctica consistía en aplicar listas de control de acceso sobre el directorio \texttt{/data}. Las ACL permiten asignar permisos específicos a usuarios o grupos sin depender únicamente del esquema tradicional de propietario, grupo y otros.
+
+Para realizar esta actividad, se intentó instalar el paquete \texttt{acl} en Metasploitable 2 mediante \texttt{apt-get}. El sistema inició el proceso de instalación y mostró que el paquete podía ser instalado, pero no logró completar el procedimiento debido a restricciones de autenticación y limitaciones de los repositorios antiguos.
+
+\begin{verbatim}
+sudo apt-get install acl
+which setfacl
+which getfacl
+\end{verbatim}
+
+Después del intento de instalación, se verificó la disponibilidad de los comandos \texttt{setfacl} y \texttt{getfacl}. Al no obtener una ruta de ejecución, se comprobó que las herramientas ACL no quedaron instaladas correctamente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/acl_no_disponible.png}
+    \caption{Intento fallido de instalación y verificación de herramientas ACL en Metasploitable 2.}
+    \label{fig:acl_no_disponible}
+\end{figure}
+
+Debido a esta limitación técnica, no fue posible aplicar ACL de forma práctica sobre el directorio \texttt{/data}. Sin embargo, el procedimiento permitió evidenciar que este mecanismo depende de la disponibilidad del paquete \texttt{acl} y de repositorios funcionales para instalar las herramientas necesarias.
+
+A nivel conceptual, las ACL permiten otorgar permisos puntuales a usuarios o grupos específicos sin modificar completamente los permisos generales del modelo DAC. Por esta razón, resultan útiles cuando se requiere mayor granularidad en el control de acceso.
+
+\section{Análisis de resultados}
+
+Durante la práctica se comprobó que Linux permite administrar el acceso a recursos mediante diferentes mecanismos. La creación de usuarios en Metasploitable 2, Ubuntu Desktop y Kali Linux permitió observar la gestión básica de perfiles en distintos entornos Linux.
+
+El modelo DAC se evidenció mediante la creación del directorio \texttt{/data} y la aplicación de permisos tradicionales con \texttt{chmod}, \texttt{chown} y \texttt{ls -ld}. Al utilizar el permiso \texttt{770}, se restringió el acceso a usuarios no autorizados, demostrando que el propietario y el grupo cumplen un rol importante en el control de acceso de archivos y directorios.
+
+En el caso de SELinux, la implementación no pudo completarse porque el paquete \texttt{selinux-utils} no logró instalarse en Metasploitable 2. El sistema presentó errores de permisos inicialmente y luego errores \texttt{404 Not Found} al intentar descargar paquetes desde los repositorios. Por esta razón, no fue posible ejecutar \texttt{sestatus}, activar el modo \textit{Enforcing} ni aplicar contextos de seguridad.
+
+De forma similar, la auditoría con \texttt{auditd} no pudo ejecutarse debido a que las herramientas necesarias no estuvieron disponibles y la instalación presentó errores asociados a los repositorios antiguos. Esto impidió registrar eventos de acceso sobre \texttt{/data}, aunque se identificó su utilidad conceptual para monitoreo de seguridad.
+
+Las ACL tampoco pudieron aplicarse de forma práctica, ya que el paquete \texttt{acl} no quedó instalado correctamente y los comandos \texttt{setfacl} y \texttt{getfacl} no estuvieron disponibles después del intento de instalación. Esta situación también se atribuyó a las limitaciones del entorno Metasploitable 2.
+
+\begin{table}[H]
+\centering
+\caption{Resultados obtenidos durante la práctica}
+\label{tab:resultados_practica}
+\begin{tabular}{|p{0.24\linewidth}|p{0.34\linewidth}|p{0.32\linewidth}|}
+\hline
+\textbf{Actividad} & \textbf{Resultado} & \textbf{Observación} \\ \hline
+Creación de usuarios & Completada & Se crearon usuarios en Metasploitable 2, Ubuntu Desktop y Kali Linux. \\ \hline
+Permisos DAC & Completada & Se configuró el directorio \texttt{/data} con permisos \texttt{770}. \\ \hline
+SELinux & No completada & Error \texttt{404 Not Found} al instalar \texttt{selinux-utils}. \\ \hline
+Auditoría auditd & No completada & Error \texttt{404 Not Found} al intentar instalar herramientas de auditoría. \\ \hline
+ACL & No completada & El paquete \texttt{acl} no quedó instalado y no se encontraron \texttt{setfacl} ni \texttt{getfacl}. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Comparación entre DAC, MAC y RBAC}
+
+DAC significa \textit{Discretionary Access Control}, en español, Control de Acceso Discrecional. En este modelo, el propietario del recurso decide qué permisos asignar. En Linux se implementa mediante permisos tradicionales y comandos como \texttt{chmod}, \texttt{chown} y \texttt{chgrp}.
+
+MAC significa \textit{Mandatory Access Control}, en español, Control de Acceso Obligatorio. En este modelo, el acceso se controla mediante políticas definidas por el sistema. SELinux es un ejemplo de implementación MAC en Linux, aunque en esta práctica no pudo aplicarse por limitaciones del entorno.
+
+RBAC significa \textit{Role-Based Access Control}, en español, Control de Acceso Basado en Roles. Este modelo asigna permisos según roles o funciones. En Linux puede relacionarse con grupos, reglas de \texttt{sudo} o herramientas como \texttt{policykit}.
+
+\begin{table}[H]
+\centering
+\caption{Comparación entre DAC, MAC y RBAC}
+\label{tab:dac_mac_rbac_desarrollo}
+\begin{tabular}{|p{0.12\linewidth}|p{0.30\linewidth}|p{0.15\linewidth}|p{0.23\linewidth}|}
+\hline
+\textbf{Modelo} & \textbf{Descripción} & \textbf{Ejemplo Linux} & \textbf{Uso recomendado} \\ \hline
+DAC & El propietario define permisos. & \texttt{chmod}, \texttt{chown} & Archivos y directorios comunes. \\ \hline
+MAC & El sistema aplica políticas obligatorias. & SELinux & Servidores o recursos críticos. \\ \hline
+RBAC & Los permisos dependen del rol asignado. & \texttt{sudo}, grupos & Organizaciones con funciones definidas. \\ \hline
+\end{tabular}
+\end{table}
+
+MAC sería más recomendable que DAC en servidores o sistemas críticos, porque no depende únicamente de la decisión del propietario del archivo. Por ejemplo, en un servidor web, SELinux puede impedir que un proceso comprometido acceda a directorios fuera de su contexto autorizado, incluso si los permisos tradicionales parecen permitirlo.
+
+Un ejemplo de RBAC en Linux sería crear un grupo llamado \texttt{auditores} y permitirle revisar archivos de registro mediante una regla de \texttt{sudo}, sin otorgarle permisos completos de administrador. De esta manera, los usuarios reciben permisos de acuerdo con su función y no de forma individual para cada recurso.
+
+
+
+
+\section{Tarea para el estudiante}
+
+\subsection{Comparación entre los modelos DAC, MAC y RBAC en entornos Linux}
+
+Los modelos de control de acceso permiten definir cómo se otorgan, restringen y administran los permisos sobre archivos, directorios, procesos o servicios dentro de un sistema operativo. En Linux, estos modelos pueden observarse mediante permisos tradicionales, políticas de seguridad, grupos y privilegios administrativos.
+
+\subsubsection{Diferencia conceptual y práctica entre DAC, MAC y RBAC}
+
+DAC significa \textit{Discretionary Access Control}, en español, Control de Acceso Discrecional. En este modelo, el propietario de un archivo o directorio puede decidir qué permisos asignar a otros usuarios o grupos. En la práctica, este modelo se aplica en Linux mediante permisos tradicionales de lectura, escritura y ejecución.
+
+MAC significa \textit{Mandatory Access Control}, en español, Control de Acceso Obligatorio. En este modelo, el acceso no depende únicamente del propietario del recurso, sino de políticas de seguridad definidas por el sistema. En la práctica, este modelo se puede aplicar mediante SELinux, ya que permite restringir acciones incluso cuando los permisos tradicionales parecen permitirlas.
+
+RBAC significa \textit{Role-Based Access Control}, en español, Control de Acceso Basado en Roles. En este modelo, los permisos se asignan según el rol o función del usuario dentro de una organización. En la práctica, Linux puede aplicar este enfoque mediante grupos, reglas de \texttt{sudo} o herramientas como \texttt{policykit}.
+
+\begin{table}[H]
+\centering
+\caption{Diferencia conceptual y práctica entre DAC, MAC y RBAC}
+\label{tab:diferencia_dac_mac_rbac}
+\begin{tabular}{|p{0.15\linewidth}|p{0.28\linewidth}|p{0.28\linewidth}|p{0.19\linewidth}|}
+\hline
+\textbf{Modelo} & \textbf{Concepto} & \textbf{Aplicación práctica} & \textbf{Ejemplo en Linux} \\ \hline
+DAC & El propietario decide los permisos del recurso. & Se asignan permisos a propietario, grupo y otros. & \texttt{chmod}, \texttt{chown}, \texttt{chgrp} \\ \hline
+MAC & El sistema aplica políticas obligatorias de seguridad. & El acceso depende de etiquetas, contextos y reglas centralizadas. & SELinux \\ \hline
+RBAC & Los permisos se asignan según roles o funciones. & Los usuarios reciben privilegios según el grupo o rol asignado. & \texttt{sudo}, grupos, \texttt{policykit} \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Herramientas o mecanismos que implementan estos modelos en Linux}
+
+En Linux, el modelo DAC se implementa principalmente mediante permisos tradicionales. Estos permisos se observan con comandos como \texttt{ls -l} y se modifican mediante \texttt{chmod}, \texttt{chown} y \texttt{chgrp}. Además, las ACL pueden complementar este modelo cuando se requieren permisos más específicos para usuarios o grupos particulares.
+
+El modelo MAC puede implementarse mediante SELinux. Este mecanismo utiliza políticas y contextos de seguridad para controlar las acciones de usuarios, procesos y servicios. A diferencia de los permisos tradicionales, SELinux no depende únicamente del propietario del archivo, sino de reglas definidas a nivel del sistema.
+
+El modelo RBAC puede aplicarse mediante grupos de usuarios, reglas en el archivo \texttt{/etc/sudoers} o herramientas como \texttt{policykit}. Este enfoque permite que los permisos se asignen de acuerdo con la función del usuario, por ejemplo, administrador, auditor, operador o usuario común.
+
+\begin{table}[H]
+\centering
+\caption{Herramientas asociadas a los modelos de control de acceso en Linux}
+\label{tab:herramientas_modelos_acceso}
+\begin{tabular}{|p{0.2\linewidth}|p{0.20\linewidth}|p{0.40\linewidth}|}
+\hline
+\textbf{Modelo} & \textbf{Herramienta o mecanismo} & \textbf{Función} \\ \hline
+DAC & \texttt{chmod} & Cambia permisos de lectura, escritura y ejecución. \\ \hline
+DAC & \texttt{chown} & Cambia el propietario de un archivo o directorio. \\ \hline
+DAC & \texttt{chgrp} & Cambia el grupo asociado a un recurso. \\ \hline
+DAC / ACL & \texttt{setfacl}, \texttt{getfacl} & Configura y visualiza permisos específicos. \\ \hline
+MAC & SELinux & Aplica políticas obligatorias mediante contextos de seguridad. \\ \hline
+RBAC & \texttt{sudo} & Otorga privilegios según usuario o grupo autorizado. \\ \hline
+RBAC & \texttt{policykit} & Controla permisos para acciones administrativas en entornos gráficos o servicios. \\ \hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Casos en los que es recomendable usar MAC en lugar de DAC}
+
+MAC es recomendable cuando se necesita un control más estricto que el ofrecido por permisos tradicionales. En DAC, el propietario puede modificar permisos y compartir recursos, lo que puede generar riesgos si la cuenta se compromete o si se asignan permisos de forma incorrecta. En cambio, MAC aplica políticas centralizadas que no dependen únicamente de la decisión del propietario.
+
+Un caso recomendable para usar MAC sería un servidor web. Por ejemplo, aunque el proceso del servidor tenga permisos para leer archivos de su directorio principal, SELinux puede impedir que acceda a directorios sensibles como \texttt{/etc/shadow} o carpetas fuera de su contexto autorizado. Esto reduce el impacto de un ataque, porque un proceso comprometido no tendría libertad completa dentro del sistema.
+
+También sería recomendable usar MAC en servidores institucionales, sistemas que almacenan información sensible, entornos bancarios, servicios expuestos a Internet o infraestructuras donde un error de configuración puede afectar la confidencialidad, integridad o disponibilidad de los datos.
+
+\subsubsection{Ejemplo técnico de RBAC usando sudo}
+
+Un ejemplo de RBAC en Linux puede implementarse mediante grupos y reglas de \texttt{sudo}. Supóngase que una organización necesita un grupo de usuarios encargado de revisar archivos de registro, pero sin concederles permisos completos de administrador.
+
+Primero se podría crear un grupo llamado \texttt{auditores}:
+
+\begin{verbatim}
+sudo groupadd auditores
+\end{verbatim}
+
+Luego se agrega un usuario al grupo:
+
+\begin{verbatim}
+sudo usermod -aG auditores usuario1
+\end{verbatim}
+
+Después, se configura una regla en \texttt{/etc/sudoers} mediante \texttt{visudo} para permitir que los usuarios del grupo \texttt{auditores} puedan revisar logs, pero no modificar todo el sistema:
+
+\begin{verbatim}
+%auditores ALL=(ALL) /usr/bin/less /var/log/syslog
+\end{verbatim}
+
+Con esta configuración, los usuarios del grupo \texttt{auditores} cumplen un rol específico: revisar registros del sistema. Sin embargo, no reciben permisos administrativos completos. Esto representa un ejemplo de RBAC, porque los privilegios se entregan según la función del usuario y no de manera individual para cada persona.
+
+\subsection{Síntesis de la tarea}
+
+La comparación entre DAC, MAC y RBAC permite comprender que Linux puede aplicar varios niveles de control de acceso. DAC es útil para permisos básicos sobre archivos y directorios; MAC es recomendable para entornos críticos donde se requieren políticas obligatorias; y RBAC facilita la administración de permisos según funciones organizacionales. En conjunto, estos modelos permiten fortalecer la seguridad del sistema y aplicar el principio de mínimo privilegio.
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender la importancia de la gestión de usuarios en Linux como base para el control de acceso. La creación de usuarios en Metasploitable 2, Ubuntu Desktop y Kali Linux evidenció que cada sistema puede administrar perfiles mediante terminal o interfaz gráfica.
+
+    \item La configuración del directorio \texttt{/data} permitió aplicar permisos tradicionales del modelo DAC mediante comandos como \texttt{chmod} y \texttt{chown}. El uso del permiso \texttt{770} demostró que Linux puede restringir el acceso a usuarios no autorizados, permitiendo únicamente el ingreso al propietario y al grupo asignado.
+
+    \item El intento de implementación de SELinux permitió identificar una limitación técnica del entorno Metasploitable 2. Debido a errores \texttt{404 Not Found} en los repositorios, no fue posible instalar \texttt{selinux-utils}, ejecutar \texttt{sestatus} ni aplicar políticas de control obligatorio.
+
+    \item La auditoría mediante \texttt{auditd} tampoco pudo completarse debido a las mismas limitaciones de repositorios antiguos. Sin embargo, se reconoció que este tipo de herramienta es útil para registrar eventos de acceso, escritura, ejecución y cambios sobre recursos protegidos.
+
+    \item La aplicación práctica de ACL no pudo realizarse porque el paquete \texttt{acl} no quedó instalado correctamente y los comandos \texttt{setfacl} y \texttt{getfacl} no estuvieron disponibles. Aun así, se comprendió que las ACL permiten asignar permisos más específicos que el esquema tradicional de propietario, grupo y otros.
+
+    \item La comparación entre DAC, MAC y RBAC permitió diferenciar sus enfoques principales. DAC se basa en permisos definidos por el propietario, MAC aplica políticas obligatorias del sistema y RBAC asigna permisos según roles o funciones.
+
+    \item En general, la práctica permitió relacionar la administración de usuarios, permisos, grupos y modelos de control de acceso con el principio de mínimo privilegio. Además, las fallas encontradas en la instalación de paquetes demostraron la importancia de considerar la compatibilidad del entorno y el estado de los repositorios antes de ejecutar prácticas de seguridad en máquinas antiguas.
+\end{itemize}
+
+\clearpage
+\printbibliography[title={Referencias Bibliográficas}]
+
+\end{document}

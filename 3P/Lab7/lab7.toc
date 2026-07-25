@@ -1,0 +1,32 @@
+\contentsline {section}{\numberline {I}Introducción}{1}{section.1}%
+\contentsline {section}{\numberline {II}Objetivos}{1}{section.2}%
+\contentsline {subsection}{\numberline {\mbox {II-A}}Objetivo General}{1}{subsection.2.1}%
+\contentsline {subsection}{\numberline {\mbox {II-B}}Objetivos Específicos}{1}{subsection.2.2}%
+\contentsline {section}{\numberline {III}Topología de Prueba}{1}{section.3}%
+\contentsline {section}{\numberline {IV}Marco Teórico}{1}{section.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-A}}Vulnerabilidades en sistemas informáticos}{1}{subsection.4.1}%
+\contentsline {subsection}{\numberline {\mbox {IV-B}}Exploit}{2}{subsection.4.2}%
+\contentsline {subsection}{\numberline {\mbox {IV-C}}CVE}{2}{subsection.4.3}%
+\contentsline {subsection}{\numberline {\mbox {IV-D}}Metasploit Framework}{2}{subsection.4.4}%
+\contentsline {subsection}{\numberline {\mbox {IV-E}}Metasploitable 2}{3}{subsection.4.5}%
+\contentsline {subsection}{\numberline {\mbox {IV-F}}Módulos auxiliares y reconocimiento}{3}{subsection.4.6}%
+\contentsline {subsection}{\numberline {\mbox {IV-G}}Ética en pruebas de seguridad ofensiva}{4}{subsection.4.7}%
+\contentsline {subsection}{\numberline {\mbox {IV-H}}Plataformas de entrenamiento en ciberseguridad ofensiva}{4}{subsection.4.8}%
+\contentsline {section}{\numberline {V}Desarrollo}{4}{section.5}%
+\contentsline {subsection}{\numberline {\mbox {V-A}}Preparación del entorno controlado}{4}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}1}Verificación de direcciones IP}{4}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {\mbox {V-A}2}Comprobación de conectividad}{5}{subsubsection.5.1.2}%
+\contentsline {subsection}{\numberline {\mbox {V-B}}Inicio de Metasploit Framework}{5}{subsection.5.2}%
+\contentsline {subsection}{\numberline {\mbox {V-C}}Búsqueda de exploits por nombre o CVE}{5}{subsection.5.3}%
+\contentsline {subsection}{\numberline {\mbox {V-D}}Análisis de un exploit}{5}{subsection.5.4}%
+\contentsline {subsection}{\numberline {\mbox {V-E}}Reutilización de un exploit en entorno controlado}{6}{subsection.5.5}%
+\contentsline {subsubsection}{\numberline {\mbox {V-E}1}Verificación del puerto FTP con Nmap}{6}{subsubsection.5.5.1}%
+\contentsline {subsection}{\numberline {\mbox {V-F}}Automatización del análisis con módulos auxiliares}{6}{subsection.5.6}%
+\contentsline {subsection}{\numberline {\mbox {V-G}}Discusión ética}{6}{subsection.5.7}%
+\contentsline {subsection}{\numberline {\mbox {V-H}}Actividad de investigación: comparación de plataformas}{7}{subsection.5.8}%
+\contentsline {section}{\numberline {VI}Análisis de resultados}{7}{section.6}%
+\contentsline {subsection}{\numberline {\mbox {VI-A}}Discusión ética}{7}{subsection.6.1}%
+\contentsline {section}{\numberline {VII}Actividad de investigación}{8}{section.7}%
+\contentsline {subsection}{\numberline {\mbox {VII-A}}Comparación de plataformas de entrenamiento en ciberseguridad ofensiva}{8}{subsection.7.1}%
+\contentsline {section}{\numberline {VIII}Conclusiones}{8}{section.8}%
+\contentsline {section}{\numberline {IX}Recomendaciones}{8}{section.9}%

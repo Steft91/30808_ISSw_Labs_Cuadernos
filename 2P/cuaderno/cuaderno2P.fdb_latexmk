@@ -1,13 +1,13 @@
 # Fdb version 4
-["biber cuaderno2P"] 0 "cuaderno2P.bcf" "cuaderno2P.bbl" "cuaderno2P" 1781388554.68197 -1
-  "cuaderno2P.bcf" 1781388554.58288 137243 ca084510314e9a48a94b998550a33148 "pdflatex"
+["biber cuaderno2P"] 0 "cuaderno2P.bcf" "cuaderno2P.bbl" "cuaderno2P" 1781666805.10823 -1
+  "cuaderno2P.bcf" 1781666805.01017 137243 ca084510314e9a48a94b998550a33148 "pdflatex"
   "ref.bib" 1781386179.06071 8003 6f85e11a2caaadb000360b289ecbaf21 ""
   (generated)
   "cuaderno2P.bbl"
   "cuaderno2P.blg"
   (rewritten before read)
-["pdflatex"] 1781388552.90226 "/home/effy/7moSemestre/ISSW/2P/cuaderno/cuaderno2P.tex" "cuaderno2P.pdf" "cuaderno2P" 1781388554.6824 0
-  "/home/effy/7moSemestre/ISSW/2P/cuaderno/cuaderno2P.tex" 1781388549.0113 81245 37250145d88d3fbf5f50f59a9fa74667 ""
+["pdflatex"] 1781666803.29747 "/home/effy/7moSemestre/ISSW/2P/cuaderno/cuaderno2P.tex" "cuaderno2P.pdf" "cuaderno2P" 1781666805.10887 0
+  "/home/effy/7moSemestre/ISSW/2P/cuaderno/cuaderno2P.tex" 1781666803.09368 81251 e2e86654b5e6b9e705d9688b2a561d8f ""
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1775415801 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/share/texmf-dist/fonts/map/fontname/texfonts.map" 1775415801 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texmf-dist/fonts/tfm/jknappen/ec/tcbx1200.tfm" 1775415801 1536 c09172c8f235393e6235bb4758357c41 ""
@@ -107,12 +107,12 @@
   "/usr/share/texmf-dist/web2c/texmf.cnf" 1775415801 43569 fd570f2fa160877d211e859f687312ba ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1778033508 5385779 47c0c393a77fd4a098bacfd57d66b88a ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1778093806 2349412 b47c65c196115720e32a6a40f1841c30 ""
-  "cuaderno2P.aux" 1781388554.57388 36575 a5c92b7648d1088d5f30a1d6696a3601 "pdflatex"
+  "cuaderno2P.aux" 1781666805.00117 36575 a5c92b7648d1088d5f30a1d6696a3601 "pdflatex"
   "cuaderno2P.bbl" 1781388287.66411 82024 12f77a7b2cef9dedcb4626233dbf5f87 "biber cuaderno2P"
-  "cuaderno2P.out" 1781388554.58088 16329 c9464345adf95205afe666059e461870 "pdflatex"
-  "cuaderno2P.run.xml" 1781388554.58488 2394 bc6ac7dafea390e0eb6b00b136495e91 "pdflatex"
-  "cuaderno2P.tex" 1781388549.0113 81245 37250145d88d3fbf5f50f59a9fa74667 ""
-  "cuaderno2P.toc" 1781388554.58488 8200 29b2cb1d8566315619fe639132aa6f15 "pdflatex"
+  "cuaderno2P.out" 1781666805.00817 16329 c9464345adf95205afe666059e461870 "pdflatex"
+  "cuaderno2P.run.xml" 1781666805.01123 2394 bc6ac7dafea390e0eb6b00b136495e91 "pdflatex"
+  "cuaderno2P.tex" 1781666803.09368 81251 e2e86654b5e6b9e705d9688b2a561d8f ""
+  "cuaderno2P.toc" 1781666805.01123 8200 29b2cb1d8566315619fe639132aa6f15 "pdflatex"
   "img/aplicaciones_criptografia.png" 1781404352 44868 f83643ca3f23cac153a2677271e991d6 ""
   "img/certificado_x509.png" 1781404352 50238 64ba93caeea80982830e9f18cea5b31c ""
   "img/codigo_cesar.png" 1781404352 50708 28c1fa3f249d32038cb01b8fa98fd393 ""

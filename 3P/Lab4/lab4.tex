@@ -1,0 +1,590 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{csquotes}
+
+
+\usepackage[style=apa,backend=biber]{biblatex}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{hyperref}
+
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber]{biblatex}
+
+\addbibresource{ref.bib}
+
+\usetikzlibrary{positioning, shapes, arrows}
+
+% --- INICIO DEL DOCUMENTO ---
+\begin{document}
+
+% --- INICIO DE LA CARÁTULA ---
+
+\begin{titlepage}
+    \centering
+      \includegraphics[width=0.3\linewidth]{img/espe.png}
+    
+    \par
+    \vspace{1cm}
+    {\Huge \bfseries Universidad de las Fuerzas Armadas - ESPE\par}
+    \vspace{0.5cm}
+    {\LARGE \bfseries Departamento de Ciencias de la Computación\par}
+    \vspace{2.5cm}
+    {\Huge \bfseries Práctica de Laboratorio No. 4\par}
+    \vspace{1.5cm}
+    {\LARGE \bfseries Tema:\par}
+    {\LARGE Instalación y Configuración de un IDS/IPS en un Entorno Controlado en Linux.
+ \par}
+    \vspace{2cm}
+
+    \begin{minipage}{0.8\textwidth} 
+        \begin{flushleft} \large
+            \textbf{Integrantes:} \\
+            \begin{itemize}
+                \item Díaz Antun Stefany Maricela
+
+            \end{itemize}
+            \vspace{0.5cm}
+
+            \textbf{Carrera / Asignatura:} \\
+            Ingeniería de Software / Ingeniería de Seguridad del Software \\
+            \vspace{0.5cm}
+
+            \textbf{NRC:} 30808
+            \vspace{0.5cm}
+
+            \textbf{Nombre del profesor:} \\
+            Walter Fuertes, PhD \\
+        \end{flushleft}
+    \end{minipage}
+
+    \vfill
+    {\large \bfseries Fecha de presentación: \today}
+\end{titlepage}
+% --- FIN DE LA CARÁTULA ---
+
+\onecolumn
+
+\pagenumbering{roman} 
+\tableofcontents
+\vspace{2cm}
+\newpage
+
+\listoffigures 
+
+\twocolumn
+
+\pagenumbering{arabic}
+\newpage
+
+\section{Introducción}
+
+La detección y prevención de intrusiones es una parte fundamental dentro de la seguridad de redes, ya que permite identificar comportamientos sospechosos, ataques o intentos de acceso no autorizado dentro de un entorno informático. En este contexto, los sistemas IDS e IPS cumplen un papel importante para monitorear el tráfico de red, generar alertas y, en ciertos casos, bloquear actividades maliciosas.
+
+Un IDS, o \textit{Intrusion Detection System}, en español, Sistema de Detección de Intrusos, se encarga principalmente de analizar el tráfico y generar alertas cuando identifica patrones asociados a ataques. Por otro lado, un IPS, o \textit{Intrusion Prevention System}, en español, Sistema de Prevención de Intrusos, no solo detecta amenazas, sino que también puede aplicar acciones de bloqueo o prevención según las reglas configuradas.
+
+En esta práctica se instalará y configurará Snort en Ubuntu Server como herramienta IDS/IPS dentro de un entorno virtual controlado. Además, se utilizará Kali Linux para generar tráfico malicioso mediante Metasploit y Ubuntu Desktop para analizar el tráfico de red con Wireshark. De esta manera, se podrá observar cómo una herramienta de detección puede identificar eventos relacionados con ataques o comportamientos anómalos.
+
+El laboratorio permitirá relacionar conceptos teóricos sobre IDS, IPS, reglas de detección, tráfico malicioso y análisis de paquetes con una implementación práctica en Linux. Asimismo, se evaluará la efectividad de la configuración aplicada mediante la revisión de alertas, logs y capturas de red.
+
+\section{Objetivos}
+
+\subsection{Objetivo General}
+
+Instalar y configurar un sistema IDS/IPS mediante Snort en un entorno controlado en Linux, con el fin de detectar tráfico malicioso generado desde Kali Linux y analizar los resultados mediante Wireshark.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Comprender el funcionamiento básico de un IDS y un IPS dentro de una red.
+    
+    \item Instalar y configurar Snort en Ubuntu Server para monitorear tráfico de red.
+    
+    \item Crear reglas personalizadas en Snort para detectar eventos sospechosos o tráfico malicioso.
+    
+    \item Generar tráfico malicioso desde Kali Linux utilizando Metasploit.
+    
+    \item Analizar el tráfico de red mediante Wireshark en Ubuntu Desktop.
+    
+    \item Evaluar la efectividad de Snort a partir de las alertas generadas y los eventos registrados.
+\end{itemize}
+
+\section{Topología de Prueba}
+
+La práctica se desarrollará en un entorno virtual controlado compuesto por Ubuntu Server, Kali Linux y Ubuntu Desktop. Cada máquina cumple una función específica dentro del laboratorio, permitiendo configurar el sistema IDS/IPS, generar tráfico de prueba y analizar los paquetes capturados en la red.
+
+\begin{table}[H]
+\centering
+\caption{Máquinas y herramientas utilizadas en la práctica}
+\label{tab:maquinas_ids_ips}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Máquina o herramienta} & \textbf{Función dentro de la práctica} \\ \hline
+Ubuntu Server & Máquina donde se instalará y configurará Snort como IDS/IPS. \\ \hline
+Kali Linux & Máquina utilizada para generar tráfico malicioso mediante Metasploit. \\ \hline
+Ubuntu Desktop & Máquina utilizada para analizar el tráfico de red mediante Wireshark. \\ \hline
+Snort & Herramienta IDS/IPS utilizada para detectar tráfico sospechoso o malicioso. \\ \hline
+Metasploit & Framework utilizado para generar tráfico malicioso de prueba. \\ \hline
+Wireshark & Herramienta utilizada para capturar y analizar paquetes de red. \\ \hline
+\end{tabular}
+\end{table}
+
+
+
+\section{Marco Teórico}
+
+\subsection{IDS e IPS}
+
+IDS significa \textit{Intrusion Detection System}, en español, Sistema de Detección de Intrusos. Un IDS se encarga de monitorear el tráfico de red o la actividad de un sistema para identificar comportamientos sospechosos, ataques o intentos de acceso no autorizado.
+
+IPS significa \textit{Intrusion Prevention System}, en español, Sistema de Prevención de Intrusos. A diferencia de un IDS, un IPS no solo detecta eventos sospechosos, sino que también puede ejecutar acciones de bloqueo o prevención según las reglas configuradas.
+
+Según \textcite{gonzalez2016idsips}, ``los IDS/IPS permiten analizar el tráfico para identificar amenazas''. Esto significa que estas herramientas ayudan a reconocer patrones de ataque y a fortalecer la seguridad de una red.
+
+En la práctica, Snort se utilizará como herramienta IDS/IPS para observar tráfico malicioso generado desde Kali Linux. Esto permitirá comprobar si las reglas configuradas son capaces de detectar eventos relacionados con ataques o comportamientos anómalos.
+
+Tal como se observa en la Figura \ref{fig:ids_ips_funcionamiento}, un IDS se enfoca principalmente en detectar y alertar, mientras que un IPS puede intervenir para prevenir o bloquear tráfico malicioso.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/ids_ips_funcionamiento.png}
+    \caption{Diferencia general entre un IDS y un IPS dentro de una red.}
+    \label{fig:ids_ips_funcionamiento}
+\end{figure}
+
+\subsection{Snort como herramienta IDS/IPS}
+
+Snort es una herramienta de código abierto utilizada para la detección de intrusiones en redes. Puede analizar paquetes en tiempo real, comparar el tráfico con reglas de detección y generar alertas cuando encuentra patrones sospechosos.
+
+Según \textcite{caswell2003snort}, ``Snort permite realizar detección de intrusiones basada en reglas''. Esto quiere decir que la herramienta identifica amenazas comparando el tráfico capturado con firmas o patrones previamente definidos.
+
+En el laboratorio, Snort será instalado en Ubuntu Server y se configurará para escuchar el tráfico de una interfaz de red. Su función principal será detectar eventos generados desde Kali Linux mediante herramientas de prueba como Metasploit.
+
+Snort puede funcionar en diferentes modos, como sniffer, registro de paquetes o IDS. En esta práctica se utilizará principalmente como IDS, ya que se buscará observar alertas relacionadas con tráfico sospechoso.
+
+Tal como se observa en la Figura \ref{fig:snort_arquitectura}, Snort analiza el tráfico de red, aplica reglas de detección y genera alertas cuando identifica coincidencias con patrones definidos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/snort_arquitectura.png}
+    \caption{Arquitectura general de Snort para la detección de tráfico sospechoso.}
+    \label{fig:snort_arquitectura}
+\end{figure}
+
+\subsection{Reglas de detección en Snort}
+
+Las reglas de Snort son instrucciones que permiten definir qué tipo de tráfico debe ser detectado. Estas reglas pueden identificar paquetes ICMP, conexiones TCP, intentos de escaneo, inyecciones SQL, fuerza bruta, patrones HTTP sospechosos y otros eventos de seguridad.
+
+Una regla de Snort suele incluir una acción, un protocolo, direcciones IP, puertos y opciones de detección. Por ejemplo, una regla puede indicar que se genere una alerta cuando se detecte tráfico ICMP o cuando una solicitud HTTP contenga una cadena sospechosa.
+
+En la guía de laboratorio se propone agregar una regla para detectar tráfico ICMP asociado a un posible ataque tipo \textit{Ping of Death}. También se incluyen reglas adicionales para identificar intentos de inyección SQL y escaneo de vulnerabilidades web. :contentReference[oaicite:1]{index=1}
+
+\begin{table}[H]
+\centering
+\caption{Elementos básicos de una regla de Snort}
+\label{tab:elementos_regla_snort}
+\begin{tabular}{|p{0.28\linewidth}|p{0.62\linewidth}|}
+\hline
+\textbf{Elemento} & \textbf{Función} \\ \hline
+Acción & Indica qué hacer cuando se detecta una coincidencia, por ejemplo \texttt{alert}. \\ \hline
+Protocolo & Define el tipo de tráfico analizado, como TCP, UDP o ICMP. \\ \hline
+Dirección y puerto origen & Especifican desde dónde proviene el tráfico. \\ \hline
+Dirección y puerto destino & Especifican hacia dónde se dirige el tráfico. \\ \hline
+Mensaje & Texto que aparecerá en la alerta generada. \\ \hline
+SID & Identificador único de la regla. \\ \hline
+Opciones & Condiciones adicionales como contenido, tipo ICMP o expresiones regulares. \\ \hline
+\end{tabular}
+\end{table}
+
+Tal como se observa en la Figura \ref{fig:reglas_snort}, una regla de Snort permite relacionar condiciones de tráfico con una alerta generada por el sistema.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/reglas_snort.png}
+    \caption{Estructura general de una regla de detección en Snort.}
+    \label{fig:reglas_snort}
+\end{figure}
+
+\subsection{Tráfico malicioso y ataques DoS}
+
+El tráfico malicioso hace referencia a paquetes o conexiones generadas con la intención de afectar la confidencialidad, integridad o disponibilidad de un sistema. Este tráfico puede incluir escaneos de puertos, intentos de explotación, fuerza bruta, inyección SQL o ataques de denegación de servicio.
+
+DoS significa \textit{Denial of Service}, en español, Denegación de Servicio. Este tipo de ataque busca afectar la disponibilidad de un sistema, servicio o red mediante el envío de grandes cantidades de tráfico o solicitudes maliciosas.
+
+Según \textcite{uvidia2017trafico}, ``las herramientas de tráfico malicioso permiten simular ataques en redes virtualizadas''. Esto se relaciona con la práctica porque se utilizará un entorno controlado para generar tráfico de prueba y analizar su detección.
+
+En el laboratorio, Kali Linux será utilizado para generar tráfico malicioso mediante Metasploit. Luego, Snort deberá identificar eventos sospechosos y Wireshark permitirá observar los paquetes transmitidos.
+
+Tal como se observa en la Figura \ref{fig:trafico_malicioso_dos}, el atacante genera tráfico hacia el servidor, mientras las herramientas de monitoreo permiten analizar si el comportamiento corresponde a una amenaza.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/trafico_malicioso_dos.png}
+    \caption{Generación de tráfico malicioso hacia un servidor en una red controlada.}
+    \label{fig:trafico_malicioso_dos}
+\end{figure}
+
+\subsection{Metasploit Framework}
+
+Metasploit Framework es una herramienta utilizada en pruebas de penetración y auditorías de seguridad. Permite ejecutar módulos de explotación, auxiliares, escaneo y pruebas controladas sobre sistemas vulnerables o entornos de laboratorio.
+
+Según \textcite{raj2020metasploit}, ``Metasploit se utiliza desde el escaneo hasta la explotación de sistemas''. Esto significa que la herramienta permite simular fases de una prueba de penetración, siempre dentro de un entorno autorizado.
+
+En esta práctica, Metasploit se empleará desde Kali Linux para generar tráfico de prueba hacia el servidor. La guía propone utilizar el módulo \texttt{auxiliary/dos/tcp/synflood}, el cual permite simular tráfico relacionado con denegación de servicio. :contentReference[oaicite:2]{index=2}
+
+El uso de Metasploit en este laboratorio no tiene como finalidad comprometer sistemas reales, sino generar tráfico observable para evaluar la respuesta de Snort.
+
+Tal como se observa en la Figura \ref{fig:metasploit_flujo}, Metasploit permite seleccionar un módulo, definir el objetivo, configurar parámetros y ejecutar una prueba contra un sistema dentro del laboratorio.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/metasploit_flujo.png}
+    \caption{Flujo general de uso de Metasploit para generar tráfico de prueba.}
+    \label{fig:metasploit_flujo}
+\end{figure}
+
+\subsection{Análisis de tráfico con Wireshark}
+
+Wireshark es una herramienta utilizada para capturar y analizar paquetes de red. Permite observar protocolos, direcciones IP, puertos, tiempos de comunicación y contenido de paquetes cuando no está cifrado.
+
+Según \textcite{lamping2004wireshark}, ``Wireshark permite capturar paquetes desde una interfaz de red''. Esto significa que puede utilizarse para observar el comportamiento del tráfico generado durante una prueba de seguridad.
+
+En el laboratorio, Wireshark será utilizado en Ubuntu Desktop para analizar el tráfico generado desde Kali Linux y compararlo con las alertas producidas por Snort. Esta comparación permite evaluar si las detecciones del IDS coinciden con los paquetes observados en la red.
+
+Tal como se observa en la Figura \ref{fig:wireshark_analisis}, Wireshark permite capturar paquetes, aplicar filtros y analizar el tráfico asociado a protocolos como ICMP o TCP.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/wireshark_analisis.png}
+    \caption{Análisis de tráfico de red mediante Wireshark.}
+    \label{fig:wireshark_analisis}
+\end{figure}
+
+\subsection{Falsos positivos y falsos negativos}
+
+En un sistema IDS/IPS, un falso positivo ocurre cuando la herramienta genera una alerta sobre una actividad que no representa realmente una amenaza. Por ejemplo, un tráfico legítimo podría ser interpretado como ataque si coincide con una regla demasiado general.
+
+Un falso negativo ocurre cuando el sistema no detecta una actividad maliciosa real. Esto puede suceder si no existe una regla adecuada, si el ataque utiliza una variante diferente o si el tráfico no pasa por la interfaz que está siendo monitoreada.
+
+Según \textcite{sosaRoaSeguridad}, ``la seguridad requiere identificar riesgos y aplicar controles adecuados''. En el contexto de un IDS/IPS, esto significa que las reglas deben revisarse y ajustarse para reducir errores de detección.
+
+Estos conceptos son importantes para el análisis de resultados, porque Snort puede detectar tráfico sospechoso si sus reglas coinciden con el evento observado. Sin embargo, una mala configuración puede provocar alertas innecesarias o permitir que ciertos ataques no sean detectados.
+
+Tal como se observa en la Figura \ref{fig:falsos_positivos_negativos}, la efectividad de un IDS/IPS depende de reducir falsos positivos y falsos negativos mediante reglas más precisas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.88\linewidth]{img/falsos_positivos_negativos.png}
+    \caption{Relación entre detecciones correctas, falsos positivos y falsos negativos en un IDS/IPS.}
+    \label{fig:falsos_positivos_negativos}
+\end{figure}
+
+\section{Desarrollo}
+
+\subsection{Instalación y configuración de Snort en Ubuntu Server}
+
+La primera parte de la práctica consistió en instalar y configurar Snort en Ubuntu Server. Esta máquina fue utilizada como sistema IDS/IPS dentro del entorno controlado, con el fin de monitorear el tráfico generado desde Kali Linux y analizar posibles eventos sospechosos.
+
+\subsubsection{Verificación de dirección IP e interfaz de red}
+
+Inicialmente, se verificó la dirección IP y la interfaz de red de Ubuntu Server. Esta información fue necesaria para configurar correctamente la red interna que Snort debía monitorear.
+
+\begin{verbatim}
+ip a
+\end{verbatim}
+
+La interfaz identificada fue utilizada posteriormente en los comandos de ejecución de Snort.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ip_ubuntu_server.png}
+    \caption{Verificación de dirección IP e interfaz de red en Ubuntu Server.}
+    \label{fig:ip_ubuntu_server}
+\end{figure}
+
+\subsubsection{Instalación de Snort}
+
+Luego, se actualizó el sistema y se instaló Snort mediante el gestor de paquetes de Ubuntu Server.
+
+\begin{verbatim}
+sudo apt update
+sudo apt install snort -y
+\end{verbatim}
+
+Durante la instalación, se configuró la interfaz de escucha de acuerdo con la red virtual utilizada. Esta interfaz permite que Snort analice los paquetes que circulan por el entorno de laboratorio.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/snort_instalacion.png}
+    \caption{Instalación de Snort en Ubuntu Server.}
+    \label{fig:snort_instalacion}
+\end{figure}
+
+\subsubsection{Configuración de red en Snort}
+
+Después de instalar Snort, se editó el archivo principal de configuración para definir la red interna mediante la variable \texttt{HOME\_NET}. Esta variable indica qué red será considerada como protegida por el IDS/IPS.
+
+\begin{verbatim}
+sudo nano /etc/snort/snort.conf
+\end{verbatim}
+
+Dentro del archivo se configuró la red interna del laboratorio y se verificó que las reglas locales estuvieran incluidas.
+
+\begin{verbatim}
+ipvar HOME_NET 192.168.200.0/24
+include $RULE_PATH/local.rules
+\end{verbatim}
+
+Para verificar la configuración aplicada, se ejecutó el siguiente comando:
+
+\begin{verbatim}
+grep -E "HOME_NET|local.rules" /etc/snort/snort.conf
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/snort_conf_home_net.png}
+    \caption{Configuración de la red interna y reglas locales en Snort.}
+    \label{fig:snort_conf_home_net}
+\end{figure}
+
+\subsubsection{Creación de regla local ICMP}
+
+Posteriormente, se agregó una regla personalizada en el archivo \texttt{local.rules}. Esta regla permitió detectar tráfico ICMP, específicamente solicitudes de tipo echo request, comúnmente asociadas al comando \texttt{ping}.
+
+\begin{verbatim}
+sudo nano /etc/snort/rules/local.rules
+\end{verbatim}
+
+La regla agregada fue la siguiente:
+
+\begin{verbatim}
+alert icmp any any -> any any 
+(msg:"ICMP Ping Detectado"; itype:8; sid:1000001; rev:1;)
+\end{verbatim}
+
+Luego, se verificó el contenido del archivo de reglas locales.
+
+\begin{verbatim}
+cat /etc/snort/rules/local.rules
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/snort_local_rules.png}
+    \caption{Creación de una regla local en Snort para detectar tráfico ICMP.}
+    \label{fig:snort_local_rules}
+\end{figure}
+
+\subsubsection{Prueba de configuración y ejecución de Snort}
+
+Antes de iniciar la detección, se verificó que el archivo de configuración de Snort no presentara errores.
+
+\begin{verbatim}
+sudo snort -T -c /etc/snort/snort.conf -i ens33
+\end{verbatim}
+
+Posteriormente, se ejecutó Snort en modo consola para observar alertas en tiempo real.
+
+\begin{verbatim}
+sudo snort -A console -q -c /etc/snort/snort.conf -i ens33
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/snort_modo_consola.png}
+    \caption{Ejecución de Snort en modo consola para monitoreo de tráfico.}
+    \label{fig:snort_modo_consola}
+\end{figure}
+
+\subsection{Generación de tráfico desde Kali Linux}
+
+La segunda parte de la práctica consistió en generar tráfico desde Kali Linux hacia Ubuntu Server. Esta máquina fue utilizada como origen del tráfico de prueba, con el fin de comprobar si Snort detectaba los eventos definidos en sus reglas.
+
+\subsubsection{Verificación de dirección IP de Kali Linux}
+
+Primero, se verificó la dirección IP de Kali Linux para identificar el origen del tráfico dentro de la red virtual.
+
+\begin{verbatim}
+ip a
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/ip_kali.png}
+    \caption{Verificación de dirección IP de Kali Linux.}
+    \label{fig:ip_kali}
+\end{figure}
+
+\subsubsection{Generación de tráfico ICMP}
+
+Para comprobar el funcionamiento inicial de Snort, se generó tráfico ICMP desde Kali Linux hacia Ubuntu Server mediante el comando \texttt{ping}.
+
+\begin{verbatim}
+ping -c 4 IP_UBUNTU_SERVER
+\end{verbatim}
+
+Esta prueba permitió validar que la regla local configurada en Snort detectara solicitudes ICMP dirigidas al servidor.
+
+\subsubsection{Generación de tráfico malicioso con Metasploit}
+
+Después de la prueba ICMP, se utilizó Metasploit Framework en Kali Linux para generar tráfico asociado a una prueba de denegación de servicio.
+
+\begin{verbatim}
+msfconsole
+use auxiliary/dos/tcp/synflood
+set RHOST IP_UBUNTU_SERVER
+set RPORT 80
+run
+\end{verbatim}
+
+El módulo utilizado permitió enviar tráfico TCP hacia el puerto 80 del servidor, con el objetivo de simular un comportamiento anómalo dentro del entorno controlado.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/metasploit_synflood.png}
+    \caption{Generación de tráfico mediante Metasploit desde Kali Linux.}
+    \label{fig:metasploit_synflood}
+\end{figure}
+
+\subsection{Análisis de tráfico con Wireshark}
+
+La tercera parte de la práctica consistió en analizar el tráfico de red mediante Wireshark desde Ubuntu Desktop. Esta herramienta permitió observar los paquetes generados durante las pruebas realizadas desde Kali Linux.
+
+\subsubsection{Captura y filtrado de paquetes}
+
+En Ubuntu Desktop se abrió Wireshark y se seleccionó la interfaz de red correspondiente. Luego, se aplicaron filtros para observar tráfico ICMP o TCP relacionado con las pruebas.
+
+\begin{verbatim}
+icmp
+tcp.port == 80
+ip.addr == IP_KALI && ip.addr == IP_UBUNTU_SERVER
+\end{verbatim}
+
+La captura permitió visualizar los paquetes generados durante las pruebas y compararlos con las alertas producidas por Snort.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/wireshark_trafico.png}
+    \caption{Análisis del tráfico generado mediante Wireshark.}
+    \label{fig:wireshark_trafico}
+\end{figure}
+
+\subsection{Observación de alertas y logs en Snort}
+
+Después de generar tráfico desde Kali Linux, se revisaron las alertas mostradas por Snort en Ubuntu Server. La salida en consola permitió comprobar si las reglas configuradas generaban eventos al detectar tráfico sospechoso.
+
+\begin{verbatim}
+sudo tail -f /var/log/snort/alert
+sudo tail -f /var/log/snort/snort.log
+\end{verbatim}
+
+En caso de existir alertas registradas, estas permiten relacionar los eventos detectados por Snort con el tráfico observado en Wireshark.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/snort_alertas.png}
+    \caption{Alertas generadas por Snort durante el monitoreo de tráfico.}
+    \label{fig:snort_alertas}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/snort_logs.png}
+    \caption{Revisión de logs generados por Snort en Ubuntu Server.}
+    \label{fig:snort_logs}
+\end{figure}
+
+\subsection{Configuración de reglas adicionales}
+
+Como parte de la tarea adicional, se agregaron reglas personalizadas para mejorar la detección de eventos relacionados con servicios web y SSH. Estas reglas permiten identificar intentos de inyección SQL, escaneo web mediante Nikto y conexiones SSH.
+
+\begin{verbatim}
+sudo nano /etc/snort/rules/local.rules
+\end{verbatim}
+
+Las reglas agregadas fueron las siguientes:
+
+\begin{verbatim}
+alert tcp any any -> any 80 
+(msg:"Posible intento de SQL Injection"; 
+flow:to_server,established; 
+content:"' OR 1=1"; nocase; sid:1000002; 
+rev:1;)
+
+alert tcp any any -> any 80 
+(msg:"Posible escaneo web Nikto"; 
+flow:to_server,established; 
+content:"User-Agent|3A| Nikto"; nocase;
+ sid:1000003; rev:1;)
+
+alert tcp any any -> any 22 
+(msg:"Intento de conexion SSH detectado"; 
+flags:S; sid:1000004; rev:1;)
+\end{verbatim}
+
+Después de agregar las reglas, se verificó nuevamente el archivo de reglas locales.
+
+\begin{verbatim}
+cat /etc/snort/rules/local.rules
+\end{verbatim}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\linewidth]{img/reglas_http_ssh.png}
+    \caption{Reglas adicionales configuradas en Snort para HTTP y SSH.}
+    \label{fig:reglas_http_ssh}
+\end{figure}
+
+\section{Análisis de resultados}
+
+Durante la práctica se instaló y configuró Snort en Ubuntu Server como sistema IDS/IPS dentro de un entorno virtual controlado. La configuración de la variable \texttt{HOME\_NET} permitió definir la red interna que debía ser monitoreada, mientras que el archivo \texttt{local.rules} permitió agregar reglas personalizadas.
+
+La regla ICMP permitió validar el funcionamiento inicial del sistema, ya que generó alertas ante tráfico de tipo \texttt{ping}. Esto demostró que Snort podía capturar paquetes desde la interfaz configurada y compararlos con las reglas definidas.
+
+El uso de Metasploit desde Kali Linux permitió generar tráfico de prueba hacia Ubuntu Server. Esta actividad permitió simular un escenario controlado de tráfico sospechoso, útil para observar la respuesta de Snort y comparar los eventos con las capturas obtenidas en Wireshark.
+
+Wireshark permitió complementar el análisis, ya que facilitó la visualización de paquetes ICMP y TCP generados durante la práctica. La comparación entre el tráfico observado en Wireshark y las alertas registradas por Snort permitió evaluar si las detecciones coincidían con los eventos generados.
+
+Finalmente, la creación de reglas adicionales para HTTP y SSH permitió comprender cómo Snort puede adaptarse a diferentes tipos de amenazas mediante reglas personalizadas. Sin embargo, la efectividad del IDS/IPS depende de que las reglas estén correctamente diseñadas, que la interfaz monitoreada sea la adecuada y que el tráfico pase realmente por el punto de observación.
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item La práctica permitió comprender el funcionamiento general de un sistema IDS/IPS mediante la instalación y configuración de Snort en Ubuntu Server. Esta herramienta permitió monitorear tráfico de red y generar alertas a partir de reglas configuradas.
+
+    \item La configuración de la variable \texttt{HOME\_NET} fue importante para definir la red interna que Snort debía proteger. Esto permitió delimitar el entorno de análisis y orientar la detección hacia el tráfico generado dentro de la red virtual.
+
+    \item La creación de reglas locales permitió evidenciar que Snort funciona mediante patrones de detección. La regla ICMP configurada permitió comprobar el monitoreo de tráfico básico, mientras que las reglas adicionales para HTTP y SSH ampliaron la capacidad de detección frente a posibles eventos sospechosos.
+
+    \item El uso de Kali Linux permitió generar tráfico de prueba hacia Ubuntu Server. Esto facilitó la validación del entorno IDS/IPS y permitió observar cómo Snort responde ante paquetes que coinciden con las reglas configuradas.
+
+    \item Wireshark permitió complementar el análisis realizado por Snort, ya que facilitó la visualización del tráfico de red generado durante la práctica. Esto permitió comparar los paquetes capturados con las alertas generadas por el IDS.
+
+    \item La práctica demostró que la efectividad de un IDS/IPS depende de una correcta configuración de la interfaz de red, de reglas bien definidas y de que el tráfico pase realmente por el punto de monitoreo. Una mala configuración puede generar falsos positivos, falsos negativos o ausencia de alertas.
+
+    \item En general, el laboratorio permitió relacionar el uso de Snort, Metasploit y Wireshark dentro de un entorno controlado, demostrando la importancia del monitoreo de red para detectar comportamientos maliciosos o anómalos.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+    \item Verificar previamente la dirección IP y la interfaz de red de cada máquina virtual antes de ejecutar Snort, Metasploit o Wireshark, ya que una interfaz incorrecta puede impedir la detección del tráfico.
+
+    \item Comprobar que la variable \texttt{HOME\_NET} esté configurada de acuerdo con la red interna del laboratorio, para que Snort analice correctamente el tráfico esperado.
+
+    \item Validar la configuración de Snort antes de ejecutarlo en modo consola mediante el comando \texttt{snort -T}, ya que esto permite identificar errores en reglas o archivos de configuración.
+
+    \item Utilizar identificadores \texttt{sid} únicos en cada regla personalizada para evitar conflictos entre reglas locales y reglas existentes.
+
+    \item Revisar los archivos de alerta de Snort, como \texttt{snort.alert}, \texttt{snort.alert.fast} o \texttt{snort.log}, según los archivos generados en el sistema.
+
+    \item Complementar siempre el análisis de Snort con Wireshark, debido a que las capturas de paquetes permiten verificar si el tráfico realmente llegó al servidor y si coincide con las alertas generadas.
+
+    \item Ejecutar herramientas como Metasploit únicamente en entornos controlados y autorizados, ya que su uso fuera de un laboratorio puede afectar sistemas reales o redes de terceros.
+
+    \item Para mejorar la práctica, se recomienda probar reglas adicionales para detectar escaneos de puertos, intentos de fuerza bruta SSH, inyecciones SQL y tráfico HTTP sospechoso.
+\end{itemize}
+
+\printbibliography[title={Referencias Bibliográficas}]
+
+\end{document}
